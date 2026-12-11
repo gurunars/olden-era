@@ -52,7 +52,7 @@ export const HeroFacts = ({ hero }: { readonly hero: Hero }) => (
           </span>
           Специализация: {hero.specialty.name}
         </h3>
-        <span className="specialty-kind">Тип: {specialtyKindOfHero(hero).name}</span>
+        {specialtyKindOfHero(hero) && <span className="specialty-kind">Тип: {specialtyKindOfHero(hero)?.name}</span>}
         <p>{hero.specialty.description}</p>
       </section>
     )}

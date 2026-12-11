@@ -21,6 +21,11 @@ interface Props {
   readonly onClose: () => void;
 }
 
+const metaNote = (castle: string, kind: string | null) =>
+  kind === null
+    ? `Играя им, соперник платит ещё цену замка «${castle}».`
+    : `Играя им, соперник платит ещё цену замка «${castle}» и мета-цену «${kind}».`;
+
 const PickButton = ({ phase, hero, onPick }: { readonly phase: Phase; readonly hero: string; readonly onPick: (hero: string) => void }) =>
   phase.kind !== "picking" ? null : (
     <button type="button" className="primary" disabled={phase.banned.includes(hero)} onClick={() => onPick(hero)}>
@@ -45,7 +50,7 @@ export const OpenedDialog = ({ roster, target, board, phase, moreHref, onMore, o
       onClose={onClose}
     >
       <HeroDetails hero={hero} heroClass={heroClass} />
-      <PriceSection title="Цена героя" target={target} note={`Играя им, соперник платит ещё цену замка «${castle.name}» и мета-цену «${specialtyKindOfHero(hero).name}».`} {...shared} />
+      <PriceSection title="Цена героя" target={target} note={metaNote(castle.name, specialtyKindOfHero(hero)?.name ?? null)} {...shared} />
       <PickButton phase={phase} hero={hero.id} onPick={onPick} />
     </DetailDialog>
   ) : (

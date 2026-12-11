@@ -54,11 +54,13 @@ export const spent = (roster: Roster, prices: Prices, terms: Terms): number =>
 
 export const withinBudget = (roster: Roster, prices: Prices, terms: Terms): boolean => spent(roster, prices, terms) <= terms.budget;
 
+const metaPrice = (prices: Prices, kind: string | null) => (kind === null ? 0 : priceOf(prices, { kind: "specialty", id: kind }));
+
 /** What playing this hero costs under these prices: the castle's price, the hero's own, and the meta price on its specialty's kind. */
 export const charge = (prices: Prices, hero: Hero): number =>
   priceOf(prices, { kind: "castle", id: hero.castle }) +
   priceOf(prices, { kind: "hero", id: hero.id }) +
-  priceOf(prices, { kind: "specialty", id: specialtyKindOf(hero) });
+  metaPrice(prices, specialtyKindOf(hero));
 
 /** Whether a price may be set: it keeps penalties within the budget, or at least spends no more than now. */
 export const affordable = (roster: Roster, prices: Prices, terms: Terms, target: Target, amount: number): boolean => {
