@@ -182,8 +182,15 @@
 
 .hero-price {
   position: absolute;
-  top: 3px;
-  right: 3px;
+  top: 2px;
+  right: 2px;
+}
+
+.hero-price .amount {
+  font-size: 0.82rem;
+  box-shadow:
+    0 0 0 2px var(--ground),
+    0 2px 6px rgb(0 0 0 / 0.7);
 }
 
 .hero-mark {
@@ -252,6 +259,31 @@
 .facts p {
   font-size: 0.85rem;
   white-space: pre-line;
+}
+
+.spells {
+  list-style: none;
+  margin: 0.25rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.spells li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.85rem;
+}
+
+.spell-icon {
+  flex: none;
+  width: 2.5rem;
+  font-size: 0.7rem;
+}
+
+.spell-icon .portrait {
+  border: 1px solid #8a6a2a;
 }
 
 .stats {

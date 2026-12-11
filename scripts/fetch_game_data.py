@@ -8,6 +8,7 @@ A picture in public/portraits/, named by hero id (aeos.png) or as the wiki names
 Text on the wiki is CC BY-SA; portraits are the game publisher's art.
 """
 
+import difflib
 import json
 import re
 import sys
@@ -20,6 +21,7 @@ ENGLISH = "https://mightandmagic.fandom.com/api.php"
 RUSSIAN = "https://mightandmagic.fandom.com/ru/api.php"
 PORTRAIT_TYPES = (".webp", ".png", ".jpg")
 PORTRAIT_WIDTH = 256
+SPELL_ICON_WIDTH = 96
 
 # Castles in the game's own order; each has one might class and one magic class.
 CASTLES = [
@@ -54,8 +56,8 @@ def pages(api, titles, **params):
     ]
 
 
-def category_pages(category):
-    members = call(ENGLISH, action="query", list="categorymembers", cmtitle=f"Category:{category}", cmlimit=500, cmnamespace=0)
+def category_pages(category, namespace=0):
+    members = call(ENGLISH, action="query", list="categorymembers", cmtitle=f"Category:{category}", cmlimit=500, cmnamespace=namespace)
     return [member["title"] for member in members["query"]["categorymembers"]]
 
 
@@ -69,9 +71,26 @@ def russian_titles(titles):
     return {page["title"]: page["langlinks"][0]["*"] for page in found if page.get("langlinks")}
 
 
-def linked_portraits(files):
-    found = pages(ENGLISH, [f"File:{name}" for name in files], prop="imageinfo", iiprop="url", iiurlwidth=PORTRAIT_WIDTH)
+def linked_images(files, width):
+    found = pages(ENGLISH, [f"File:{name}" for name in files], prop="imageinfo", iiprop="url", iiurlwidth=width)
     return {page["title"].removeprefix("File:"): page["imageinfo"][0]["thumburl"] for page in found if "imageinfo" in page}
+
+
+def letters(text):
+    return re.sub(r"[^a-z0-9]", "", text.lower())
+
+
+def spell_icons():
+    """Links to the wiki's spell icons, keyed by the letters of the spell's English name."""
+    files = [title.removeprefix("File:") for title in category_pages("Olden Era spell icons", namespace=6)]
+    links = linked_images(files, SPELL_ICON_WIDTH)
+    return {letters(name.removeprefix("Spell ").removesuffix(".png").removesuffix(" OE")): link for name, link in links.items()}
+
+
+def spell_icon(icons, english_name):
+    """The icon of the spell; the wiki spells a few names differently on hero pages than on icon files."""
+    closest = difflib.get_close_matches(letters(english_name), list(icons), n=1, cutoff=0.8)
+    return icons[closest[0]] if closest else None
 
 
 def local_portrait(folder, hero_id, wiki_file):
@@ -140,6 +159,11 @@ def english_background(wikitext):
     return plain(texts[0]) if texts else None
 
 
+def english_spells(wikitext):
+    named = re.findall(r"[Ss]tarts with the [\"“]?(\[\[[^\]]+\]\]|[^\"”]+)[\"”]? spell", wikitext)
+    return [plain(name).strip('"“” ').removeprefix("Masterful ") for name in named]
+
+
 def english_hero(title, wikitext, castle_id, class_id):
     return {
         "id": slug(title),
@@ -150,6 +174,7 @@ def english_hero(title, wikitext, castle_id, class_id):
         "specialty": english_specialty(wikitext),
         "background": english_background(wikitext),
         "portraitFile": infobox_field(wikitext, "image"),
+        "englishSpells": english_spells(wikitext),
     }
 
 
@@ -188,9 +213,12 @@ def from_russian_page(wikitext):
     return {field: value for field, value in fields.items() if value}
 
 
-def spells(hero):
+def spells(hero, icons):
+    """The spells the specialty grants, each with its icon where the English page names the same spell."""
     described = (hero["specialty"] or {}).get("description") or ""
-    return re.findall(r"заклинани\w+ «([^»]+)»", described)
+    names = re.findall(r"заклинани\w+ «([^»]+)»", described)
+    english = hero["englishSpells"] + [None] * len(names)
+    return [{"name": name, "icon": english[index] and spell_icon(icons, english[index])} for index, name in enumerate(names)]
 
 
 def class_stats(wikitext):
@@ -223,14 +251,17 @@ def main(root):
     russian_texts = wikitexts(RUSSIAN, list(russian.values()))
     by_hand = json.loads((root / "scripts" / "roster_ru.json").read_text())
     portraits = root / "public" / "portraits"
-    linked = linked_portraits([hero["portraitFile"] for hero in heroes if hero["portraitFile"]])
+    linked = linked_images([hero["portraitFile"] for hero in heroes if hero["portraitFile"]], PORTRAIT_WIDTH)
+    icons = spell_icons()
 
     def in_russian(hero):
         page = from_russian_page(russian_texts.get(russian.get(titles[hero["id"]])))
         translated = {**hero, **by_hand.get(hero["id"], {}), **page}
         wiki_file = hero["portraitFile"]
         portrait = local_portrait(portraits, hero["id"], wiki_file) or linked.get((wiki_file or "").replace("_", " "))
-        return {**translated, "spells": spells(translated), "portrait": portrait}
+        granted = spells(translated, icons)
+        del translated["englishSpells"]
+        return {**translated, "spells": granted, "portrait": portrait}
 
     roster = {
         "source": "https://mightandmagic.fandom.com (text CC BY-SA)",

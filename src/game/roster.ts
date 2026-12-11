@@ -23,6 +23,12 @@ export interface HeroClass {
   readonly stats: Stats;
 }
 
+export interface Spell {
+  readonly name: string;
+  /** Address of the spell's icon, or null when there is none. */
+  readonly icon: string | null;
+}
+
 export interface Hero {
   readonly id: string;
   readonly name: string;
@@ -31,7 +37,7 @@ export interface Hero {
   readonly startingSkills: string | null;
   readonly specialty: { readonly name: string | null; readonly description: string | null } | null;
   /** Spells the hero knows from the start. */
-  readonly spells: readonly string[];
+  readonly spells: readonly Spell[];
   readonly background: string | null;
   /** Address of the picture, on this site or another, or null when there is none. */
   readonly portrait: string | null;

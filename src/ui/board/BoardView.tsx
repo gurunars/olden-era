@@ -49,8 +49,6 @@ export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, href
   const [shown, setShown] = useState<PriceList>("theirs");
   const theirPrices = "theirPrices" in phase ? phase.theirPrices : null;
   const prices = theirPrices && shown === "theirs" ? theirPrices : board.draft;
-  // While pricing, a hero shows the price set on the hero alone; once both lists are open, the whole cost of playing them.
-  const heroAmount = (hero: Hero) => (theirPrices ? charge(prices, hero) : priceOf(prices, { kind: "hero", id: hero.id }));
   return (
     <main className="board">
       <header className="board-head">
@@ -84,7 +82,7 @@ export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, href
             castleHref={hrefOf({ kind: "castle", id: castle.id })}
             castleAmount={priceOf(prices, { kind: "castle", id: castle.id })}
             heroHref={(hero) => hrefOf({ kind: "hero", id: hero.id })}
-            heroAmount={heroAmount}
+            heroAmount={(hero) => charge(prices, hero)}
             heroMark={(hero) => markOf(phase, hero)}
             onPoint={(hero, anchor) => setPointed(anchor && { hero, anchor })}
           />

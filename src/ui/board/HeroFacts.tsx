@@ -1,4 +1,6 @@
 import type { Hero, HeroClass } from "../../game/roster";
+import { Portrait } from "../leaf/Portrait";
+import { toneOf } from "./tones";
 
 interface Props {
   readonly hero: Hero;
@@ -41,7 +43,16 @@ export const HeroFacts = ({ hero, heroClass }: Props) => (
     {hero.spells.length > 0 && (
       <section>
         <h3>Заклинания</h3>
-        <p>{hero.spells.join(", ")}</p>
+        <ul className="spells">
+          {hero.spells.map((spell) => (
+            <li key={spell.name}>
+              <span className="spell-icon">
+                <Portrait src={spell.icon} name={spell.name} tone={toneOf(hero.castle)} />
+              </span>
+              {spell.name}
+            </li>
+          ))}
+        </ul>
       </section>
     )}
   </div>
