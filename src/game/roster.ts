@@ -30,7 +30,21 @@ export interface Ability {
   readonly icon: string | null;
 }
 
-export interface Hero {
+/** One stack of creatures a hero starts with. */
+export interface Troop {
+  readonly name: string;
+  /** How many there may be, as the game gives it: a range such as "14–20". */
+  readonly count: string;
+  readonly icon: string | null;
+}
+
+/** Morale and luck a hero starts with; both are 0 unless a starting skill raises them. */
+export interface Spirit {
+  readonly morale: number;
+  readonly luck: number;
+}
+
+export interface Hero extends Spirit {
   readonly id: string;
   readonly name: string;
   readonly castle: string;
@@ -39,6 +53,8 @@ export interface Hero {
   readonly specialty: { readonly name: string | null; readonly description: string | null; readonly icon: string | null } | null;
   /** Spells the hero knows from the start. */
   readonly spells: readonly Ability[];
+  /** Creatures the hero starts with, or none where no source lists them. */
+  readonly army: readonly Troop[];
   readonly background: string | null;
   /** Address of the picture, on this site or another, or null when there is none. */
   readonly portrait: string | null;

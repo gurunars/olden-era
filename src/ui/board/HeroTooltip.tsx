@@ -23,7 +23,7 @@ export const HeroTooltip = ({ anchor, hero, heroClass, castle }: Props) => (
         <span>
           {heroClass.name}, {castle.name}
         </span>
-        <StatLine stats={heroClass.stats} />
+        <StatLine stats={heroClass.stats} spirit={hero} />
       </div>
     </header>
     <HeroFacts hero={hero} />

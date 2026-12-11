@@ -38,7 +38,7 @@ export const CastleColumn = ({ castle, groups, castleHref, castleAmount, heroHre
           <h3>
             {kinds[heroClass.kind]} <span>{heroClass.name}</span>
           </h3>
-          <StatLine stats={heroClass.stats} />
+          <StatLine stats={heroClass.stats} spirit={null} />
         </div>
         <ul className="heroes">
           {heroes.map((hero) => (

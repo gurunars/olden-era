@@ -1,5 +1,5 @@
 {
-  "source": "https://mightandmagic.fandom.com (text CC BY-SA)",
+  "source": "https://mightandmagic.fandom.com (text CC BY-SA); starting armies: https://heroes-olden-era.com",
   "castles": [
     {
       "id": "temple",
@@ -196,6 +196,25 @@
       "background": "Девиз: «Солнце поцеловало её в щеку — любой её поступок благословлён, и неважно, верите ли вы в это».\n\nКогда Рой напал на деревню Эос и сжёг её лицо, с небес сошёл луч света. Деревня была спасена, но свет лишил её обычного зрения и дара речи. Однако он же открыл ей Правду: Солнце избрало её для священной миссии.\n\nЦерковь Солнца признала эту истину, официально причислив Эос к лику святых. Каждое её слово и каждый её поступок — благословенны. И не сомневайтесь в этом.",
       "portraitFile": "AeosTheExalted.png",
       "spells": [],
+      "morale": 2,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Мечник",
+          "count": "14–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fesquire.png&w=96&q=75"
+        },
+        {
+          "name": "Арбалетчик",
+          "count": "10–14",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fcrossbowman.png&w=96&q=75"
+        },
+        {
+          "name": "Грифон",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/9/9c/AeosTheExalted.png/revision/latest?cb=20241101222019&path-prefix=en"
     },
     {
@@ -221,6 +240,25 @@
       "background": "Девиз: «Философский камень вернёт ему лицо, жену, жизнь. Он все вернёт. Он просто обязан».\n\nАвис был прославленным рыцарем, впереди — жизнь, полная чести и любви. Но всё исчезло в пламени: страшный пожар изуродовал его, а его невеста погибла. Не дождавшись помощи от Церкви, он надел маску, скрыв шрамы, и пустился на поиски Философского камня — чудесного средства, способного исцелить тело и обратить время вспять.\n\nСколько бы он ни искал, Камень остаётся недостижимым. Быть может, он — всего лишь миф? Но у Ависа, похоже, нет иного пути.",
       "portraitFile": "HereticAvis.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Мечник",
+          "count": "14–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fesquire.png&w=96&q=75"
+        },
+        {
+          "name": "Арбалетчик",
+          "count": "10–14",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fcrossbowman.png&w=96&q=75"
+        },
+        {
+          "name": "Грифон",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/d/de/HereticAvis.png/revision/latest?cb=20241102190223&path-prefix=en"
     },
     {
@@ -242,6 +280,25 @@
       "background": "Девиз: «Храм учит: совершенства достигают упорством. Остальные просто старались недостаточно».\n\nДля лорда Эдгара слава — всё. Годы тренировок у величайших мастеров сделали его воином почти без изъяна. На поле боя — да и вне его — он заботится лишь о себе. Его удары точны, его техника безупречна.\n\nПроблема лишь в одном: все остальные для него — просто фон.",
       "portraitFile": "LordEdgar.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Мечник",
+          "count": "14–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fesquire.png&w=96&q=75"
+        },
+        {
+          "name": "Арбалетчик",
+          "count": "10–14",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fcrossbowman.png&w=96&q=75"
+        },
+        {
+          "name": "Грифон",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/d/d0/LordEdgar.png/revision/latest/scale-to-width-down/256?cb=20251017155102&path-prefix=en"
     },
     {
@@ -267,6 +324,25 @@
       "background": "Девиз: «Без души — и в самом деле. Теперь он скитается по свету, пытаясь вернуть свой заблудший дух».\n\n«Истр» не имя, а лишь его осколок, как и сам он сам не человек, а тень того, кем был.\n\nКогда‑то могущественный маг, он возжелал отделить душу от бренного тела. Ритуал удался — душа обрела свободу. Но тело не умерло. Оно осталось, потерянное, неполное... и продолжило бродить по Энроту.\n\nТеперь Истр — пустая оболочка с отголосками воли. Он бездумно блуждает, надеясь однажды вновь найти свою душу — и вторую часть своего имени.",
       "portraitFile": "Ister.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Мечник",
+          "count": "14–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fesquire.png&w=96&q=75"
+        },
+        {
+          "name": "Арбалетчик",
+          "count": "10–14",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fcrossbowman.png&w=96&q=75"
+        },
+        {
+          "name": "Грифон",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/2/21/Ister.png/revision/latest?cb=20241102190237&path-prefix=en"
     },
     {
@@ -292,6 +368,25 @@
       "background": "Девиз: «Просто воин».\n\nДо кампании у Воронова Берега Джон был простым солдатом. Всё изменилось, когда он вынес раненого командира с поля боя и повёл отряд к спасению. За проявленную отвагу он поднялся по служебной лестнице, как генерал, сражающийся плечом к плечу со своими людьми.\n\nИх верность была непоколебима — даже перед лицом дракона. Когда они вместе одолели чудовище, Джон был последним, кто поверил в победу. Он всё ещё считает себя простым воином. Герой он или нет — его величайшие подвиги, возможно, ещё впереди.",
       "portraitFile": "JohnJohnson.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Мечник",
+          "count": "11–16",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fesquire.png&w=96&q=75"
+        },
+        {
+          "name": "Мечник",
+          "count": "11–16",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fesquire.png&w=96&q=75"
+        },
+        {
+          "name": "Мечник",
+          "count": "11–16",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fesquire.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/0/05/JohnJohnson.png/revision/latest/scale-to-width-down/256?cb=20251017154819&path-prefix=en"
     },
     {
@@ -317,6 +412,20 @@
       "background": "Девиз: «Думай быстро. Скачи ещё быстрее».\n\nСкорость и сообразительность всегда были её союзниками, пока во время одной из экспедиций она не столкнулась с Марлом. Когда взгляд этого уродливого создания упал на неё, земля под ногами поплыла, словно зыбучие пески. И ноги подвели её.\n\nВ тот миг Кеандра поняла: одного только мужества и ловкости недостаточно. Ей нужна сила, лучшие доспехи и кони — скакуны, чьим ногам можно доверять. Так она стала кавалерист‑девицей и поклялась, что больше никогда не даст почувствовать себя беспомощной.",
       "portraitFile": "Keandra.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Мечник",
+          "count": "14–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fesquire.png&w=96&q=75"
+        },
+        {
+          "name": "Кавалерия",
+          "count": "2–3",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fsunlight_cavalry.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/4/4f/Keandra.png/revision/latest/scale-to-width-down/256?cb=20251017154646&path-prefix=en"
     },
     {
@@ -342,6 +451,25 @@
       "background": "Девиз: «Не пытайся её впечатлить. Всё равно не получится».\n\nКогда‑то она была бандиткой, подельницей Леона. Однажды они оказались в деревне, стоявшей на пути армии Кель‑Гуля. Местные просили о помощи, но не умели ни держать меч, ни стоять строем. Никто не готовил их к войне. И Пустельга не смогла просто уйти. Осталась — и начала учить.\n\nДля Леона это стало предательством их свободной жизни. Но, возможно, единственный способ сохранить свободу — это добровольно ею пожертвовать.",
       "portraitFile": "Kestrel.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Арбалетчик",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fcrossbowman.png&w=96&q=75"
+        },
+        {
+          "name": "Арбалетчик",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fcrossbowman.png&w=96&q=75"
+        },
+        {
+          "name": "Арбалетчик",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fcrossbowman.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/7/70/Kestrel.png/revision/latest/scale-to-width-down/256?cb=20251018182508&path-prefix=en"
     },
     {
@@ -367,6 +495,25 @@
       "background": "Девиз: «Он знал местность как свои пять ловких пальцев — но всё равно оказался на цепи».\n\nКогда‑то Леон был самым неуловимым бандитом, водившим за нос и чиновников, и рыцарей. Но даже он не смог уйти от Инквизиции. Вместо казни ему предложили сделку: служи Церкви Солнца, используй свои непревзойдённые навыки проводника ей на благо — и взамен останешься в живых.\n\nНабожные души не боятся смерти. Но Леон далёк от набожности — и потому согласился на магические оковы. Может быть, однажды он сумеет их снять.",
       "portraitFile": "LeonSticky-Fingers.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Мечник",
+          "count": "14–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fesquire.png&w=96&q=75"
+        },
+        {
+          "name": "Арбалетчик",
+          "count": "10–14",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fcrossbowman.png&w=96&q=75"
+        },
+        {
+          "name": "Грифон",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/a/a0/LeonSticky-Fingers.png/revision/latest?cb=20241102190320&path-prefix=en"
     },
     {
@@ -392,6 +539,25 @@
       "background": "Девиз: «Воин извлекает уроки из прошлого — и из побед, и из поражений».\n\nЛорд Мандалл всегда был воином с душой архивариуса. Пока товарищи с нетерпением ждали новых сражений, он предпочитал изучать хроники древних битв в тишине библиотек. «Нет смысла бросаться в бой, — рассуждал он. — Пусть битва сама придёт к тебе».\n\nГоворят, со смертью у него всё так же: он ждёт встречи, но она лишь ускользает... вот уже больше века.",
       "portraitFile": "OldLordMandall.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Мечник",
+          "count": "14–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fesquire.png&w=96&q=75"
+        },
+        {
+          "name": "Арбалетчик",
+          "count": "10–14",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fcrossbowman.png&w=96&q=75"
+        },
+        {
+          "name": "Грифон",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/9/9a/OldLordMandall.png/revision/latest/scale-to-width-down/256?cb=20251018190011&path-prefix=en"
     },
     {
@@ -417,6 +583,9 @@
       "background": "Дочь высокопоставленного генерала Храма, Валентина разочаровалась в честолюбии и фанатизме. Одни говорят, что она отвергла доктрину; сама она утверждает, что постигла её истинный смысл. Избрав путь рыцаря — не скромный и не славный, — она уравновешивает долг и веру и без лишних слов чтит свою семью. Возможно, ей никогда не вознестись так, как мечтают фанатики, но она чувствует себя ближе к Чаше, чем большинство её проповедников.",
       "portraitFile": "Valentina.png",
       "spells": [],
+      "morale": 2,
+      "luck": 1,
+      "army": [],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/9/90/Valentina.png/revision/latest/scale-to-width-down/256?cb=20260502014900&path-prefix=en"
     },
     {
@@ -447,6 +616,25 @@
           "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/4f/Spell_Arinas_Touch_OE.png/revision/latest/scale-to-width-down/96?cb=20251027213743&path-prefix=en"
         }
       ],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Мечник",
+          "count": "12–17",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fesquire.png&w=96&q=75"
+        },
+        {
+          "name": "Арбалетчик",
+          "count": "8–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fcrossbowman.png&w=96&q=75"
+        },
+        {
+          "name": "Грифон",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/7/72/AnastasiaTheMeek.png/revision/latest?cb=20241102190343&path-prefix=en"
     },
     {
@@ -472,6 +660,25 @@
       "background": "Девиз: «Воины и маги внушают страх. Но ничто не сравнится с разъярённым сборщиком податей».\n\nКларисса не воин и не маг. Она нечто куда более устрашающее: чиновник. Образованная в магии, богословии и военном деле, она прежде всего заботится о строгом соблюдении всех процедур. Всё должно быть именно так, как расписано в талмудах уставов и инструкций.\n\nТем не менее, её показатели по сбору податей неизменно выше, чем у коллег, столь же «принципиальных». Возможно, она действительно благословенна.",
       "portraitFile": "Clarissa.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Мечник",
+          "count": "12–17",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fesquire.png&w=96&q=75"
+        },
+        {
+          "name": "Арбалетчик",
+          "count": "8–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fcrossbowman.png&w=96&q=75"
+        },
+        {
+          "name": "Грифон",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/f/f4/Clarissa.png/revision/latest/scale-to-width-down/256?cb=20251017155301&path-prefix=en"
     },
     {
@@ -497,6 +704,25 @@
       "background": "Девиз: «Но что есть совершенный человек? Не совершенна ли благодать, что нисходит на нас после пятой чарки?».\n\nЧто такое самосовершенствование, если не стремление к совершенному счастью — которое, как известно, обитает на дне стакана... а лучше — пяти?\n\nИногда кажется, что Илай вступил в Церковь исключительно из соображений удобства. И всё же судьба наградила его телом, что выдерживает любые возлияния, и духом, который с каждой чаркой лишь крепнет. Чем больше он пьёт — тем сильнее его магия.\n\nВоистину, возлияния раскрывают глубину души!",
       "portraitFile": "MerryElias.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Мечник",
+          "count": "12–17",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fesquire.png&w=96&q=75"
+        },
+        {
+          "name": "Арбалетчик",
+          "count": "8–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fcrossbowman.png&w=96&q=75"
+        },
+        {
+          "name": "Грифон",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/6/6d/MerryElias.png/revision/latest?cb=20241102190410&path-prefix=en"
     },
     {
@@ -527,6 +753,25 @@
           "icon": "https://static.wikia.nocookie.net/mightandmagic/images/b/bf/Spell_Healing_Water_OE.png/revision/latest/scale-to-width-down/96?cb=20251027213437&path-prefix=en"
         }
       ],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Мечник",
+          "count": "12–17",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fesquire.png&w=96&q=75"
+        },
+        {
+          "name": "Арбалетчик",
+          "count": "8–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fcrossbowman.png&w=96&q=75"
+        },
+        {
+          "name": "Грифон",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/d/de/Julius.png/revision/latest/scale-to-width-down/256?cb=20251018190500&path-prefix=en"
     },
     {
@@ -552,6 +797,25 @@
       "background": "Девиз: «Душа людская безгранична. Тот, кто поднимется в иерархии Церкви, сможет сможет сбросить и оковы тела».\n\nЛия полностью посвятила себя самосовершенствованию. Её лицо со временем исчезло, уступив место мерцающему силуэту. Её душа вырвалась на свободу, отбросив плоть и форму. В отличие от других, кто достиг подобного, Лия не скрывается под маской. Она уверена: люди отворачиваются не от страха, а потому, что её сияние — ослепительно.\n\nЕё восхождение даровало ей непревзойдённое мастерство магии дня — ведь трудно бороться с тем, на что даже смотреть невозможно.",
       "portraitFile": "LiaTheUntetheredOne.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Мечник",
+          "count": "12–17",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fesquire.png&w=96&q=75"
+        },
+        {
+          "name": "Арбалетчик",
+          "count": "8–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fcrossbowman.png&w=96&q=75"
+        },
+        {
+          "name": "Грифон",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/38/LiaTheUntetheredOne.png/revision/latest/scale-to-width-down/256?cb=20251017155452&path-prefix=en"
     },
     {
@@ -582,6 +846,25 @@
           "icon": "https://static.wikia.nocookie.net/mightandmagic/images/5/55/Spell_Vulnerability_OE.png/revision/latest/scale-to-width-down/96?cb=20251028020528&path-prefix=en"
         }
       ],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Мечник",
+          "count": "12–17",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fesquire.png&w=96&q=75"
+        },
+        {
+          "name": "Арбалетчик",
+          "count": "8–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fcrossbowman.png&w=96&q=75"
+        },
+        {
+          "name": "Грифон",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/d/d0/Nadir.png/revision/latest?cb=20241102190420&path-prefix=en"
     },
     {
@@ -607,6 +890,25 @@
       "background": "Девиз: «У безымянного деревенского паренька был всего один шанс научиться читать. Теперь мир для него — открытая книга».\n\nКогда свита лорда Эдгара попала в засаду бандитов, Пип и его мать — пара простых крестьян — приютили раненого воина. Эдгар, каким бы тщеславным он ни был, ценил упорство и смекалку, и взял мальчишку в услужение.\n\nТак Пип впервые получил доступ к книгам. Вскоре он понял, что знание — это сила, а слова могут быть острее меча. Он до сих пор помнит, какой тусклой была жизнь до встречи с чудесами письменного слова.",
       "portraitFile": "Pip.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Мечник",
+          "count": "12–17",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fesquire.png&w=96&q=75"
+        },
+        {
+          "name": "Арбалетчик",
+          "count": "8–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fcrossbowman.png&w=96&q=75"
+        },
+        {
+          "name": "Грифон",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/2/2b/Pip.png/revision/latest?cb=20241102190439&path-prefix=en"
     },
     {
@@ -637,6 +939,25 @@
           "icon": "https://static.wikia.nocookie.net/mightandmagic/images/b/b9/Spell_Blessing_OE.png/revision/latest/scale-to-width-down/96?cb=20251027213418&path-prefix=en"
         }
       ],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Мечник",
+          "count": "12–17",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fesquire.png&w=96&q=75"
+        },
+        {
+          "name": "Арбалетчик",
+          "count": "8–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fcrossbowman.png&w=96&q=75"
+        },
+        {
+          "name": "Грифон",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/1/12/OE_Vesper.png/revision/latest/scale-to-width-down/256?cb=20251017152310&path-prefix=en"
     },
     {
@@ -662,6 +983,25 @@
       "background": "Девиз: «Забраться вверх по лестнице власти — единственный способ быть наверху и сиять».\n\nМожет, её путь был бы иным, если бы не брат‑близнец Надир. Его странности вызывали насмешки и страх, и Зенит поняла: чтобы защитить его, ей нужно было влияние. Власть. Слово, которое нельзя осмеять.\n\nТак она поднялась — шаг за шагом — и стала лидером Церкви. Иногда стремление к лучшей версии самого себя требует не только принятия света, но и умения прятать свою тень.",
       "portraitFile": "Zenith.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Мечник",
+          "count": "12–17",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fesquire.png&w=96&q=75"
+        },
+        {
+          "name": "Жрица Солнца",
+          "count": "3–5",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flightweaver.png&w=96&q=75"
+        },
+        {
+          "name": "Жрица Солнца",
+          "count": "3–5",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flightweaver.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/6/66/Zenith.png/revision/latest?cb=20241102190449&path-prefix=en"
     },
     {
@@ -687,6 +1027,25 @@
       "background": "Девиз: «Настоящий бастион, выкованный из камня и человеческого праха. Оживлённый не жить — а защищать».\n\nОн был создан с помощью древнего, запретного ритуала: городские стены и их защитники расплавлены в единое целое, чтобы остановить натиск минотавров. Мрачный ответ на жестокие времена.\n\nТеперь Больверк не помнит, что именно он должен охранять — лишь то, что должен. Его непоколебимость и безмолвная сила сделали его идеальным лидером для армий, которым больше не нужно вдохновение — только приказ.",
       "portraitFile": "Bulwark.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Скелет",
+          "count": "24–33",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fskeleton.png&w=96&q=75"
+        },
+        {
+          "name": "Призрак",
+          "count": "13–18",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fflicker.png&w=96&q=75"
+        },
+        {
+          "name": "Оживший питомец",
+          "count": "10–13",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/8/82/Bulwark.png/revision/latest?cb=20241102190526&path-prefix=en"
     },
     {
@@ -712,6 +1071,9 @@
       "background": "За долгие годы Галтран разработал новые способы сотворения скелетов и управления ими. Эти умения дают ему очевидные преимущества в любом сражении.\n\nДевиз: «Вечность нужно заслужить — сделка за сделкой».\n\nКогда-то он был богатым эльфийским торговцем, обратившим хитрость в силу, а городок Мрачный Хребет — в полноценное владение. Испугавшись конца после столетий упорного труда, Галтран принял посмертие и стал одним из вампирских лордов.\n\nЕго сила ещё не достигла расцвета, но влияние уже неоспоримо. Галтран отвергает «наставничество» Гильдии некромантов и стремится к власти на своих условиях.\n\nУ него есть время, богатство и амбиции. Неясно лишь одно: откуда он добыл кровь вампира?",
       "portraitFile": "HeroGalthranOE.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/1/15/HeroGalthranOE.png/revision/latest/scale-to-width-down/256?cb=20260502013431&path-prefix=en"
     },
     {
@@ -737,6 +1099,15 @@
       "background": "Девиз: «Когда‑то у него были имя, лицо и судьба. Теперь он — только война»\n\nКелианор Гулермо был защитником города, что взывал о помощи, но так и не получил подмоги. Он пал вместе со своими солдатами, но в смерти обрёл силу — и вернулся, чтобы изгнать захватчиков уже не живым, но неудержимым.\n\nПредательство тех, кто должен был прийти на выручку, разожгло в нём холодную ярость. Отказавшись от своего имени и прошлого, он стал Кель‑Гулем — вечным маршалом проклятых. Он не строит, не бережёт, не вспоминает. Он ищет только битву. И находит её — всегда.",
       "portraitFile": "Kel'Ghul.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Зловещий рыцарь",
+          "count": "3–3",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Favatar_of_war.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/5/59/Kel%27Ghul.png/revision/latest?cb=20241102190542&path-prefix=en"
     },
     {
@@ -762,6 +1133,25 @@
       "background": "Девиз: «Он не лич — он легион. Ходячее единство тысяч голосов, тысяч жизней, сплетённых в единую волю».\n\nКогда его разум начал рассыпаться под гнётом бесчисленных некромантских ритуалов, в развалинах сознания возникло новое существо — самовлюблённое, одержимое памятью, величием и славой. Он нарёк себя Царём Царей.\n\nК нему тянутся те, кто боится быть забыт. Те, кто хочет увековечить имена павших. Те, кто ищет мудрость, застывшую во прахе веков. И потому Гильдия некромантов не отвернулась от него — напротив, она признала его силу. И сделала его своим посланником. Своим вестником прошлого.",
       "portraitFile": "King-of-Kings.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Скелет",
+          "count": "24–33",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fskeleton.png&w=96&q=75"
+        },
+        {
+          "name": "Призрак",
+          "count": "13–18",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fflicker.png&w=96&q=75"
+        },
+        {
+          "name": "Оживший питомец",
+          "count": "10–13",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/f/fe/King-of-Kings.png/revision/latest?cb=20241102190646&path-prefix=en"
     },
     {
@@ -792,6 +1182,25 @@
           "icon": "https://static.wikia.nocookie.net/mightandmagic/images/8/8a/Spell_Web_OE.png/revision/latest/scale-to-width-down/96?cb=20251028020147&path-prefix=en"
         }
       ],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Скелет",
+          "count": "24–33",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fskeleton.png&w=96&q=75"
+        },
+        {
+          "name": "Призрак",
+          "count": "13–18",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fflicker.png&w=96&q=75"
+        },
+        {
+          "name": "Оживший питомец",
+          "count": "10–13",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/f/ff/Marl.png/revision/latest?cb=20241102190551&path-prefix=en"
     },
     {
@@ -817,6 +1226,25 @@
       "background": "Девиз: «Люди лгут, плетут интриги, прячут кинжалы за улыбками. Только звери не скрывают намерений — и потому они единственные, кому можно по‑настоящему доверять».\n\nНаталида примкнула к нежити по жестокой иронии судьбы — лорд‑вампир, ослеплённый её красотой, обратил её против воли. Она пыталась вырваться, бороться, скрываться — но простолюдины снова и снова выдавали её. Предательство было её постоянным спутником.\n\nСтав вампиром, она ушла в глушь лесов. Там её новую природу приняли звери — дикие, преданные, как и она, без хозяев и без прошлого. Теперь Наталида не прячется. Она охотится. Не одна, а со своей новой стаей — с теми, кто никогда не предаст.",
       "portraitFile": "Natalida.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Оживший питомец",
+          "count": "8–10",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
+        },
+        {
+          "name": "Оживший питомец",
+          "count": "8–10",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
+        },
+        {
+          "name": "Оживший питомец",
+          "count": "8–10",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/c/c2/Natalida.png/revision/latest?cb=20241101221856&path-prefix=en"
     },
     {
@@ -842,6 +1270,25 @@
       "background": "Девиз: «Весь мир — театр. А все скелеты в нём — актёры».\n\nОнкос был театральным режиссёром, страстным и бескомпромиссным. Он колесил по Джадаму, спорил с актёрами о замысле, верил в свою гениальность — но ни одна труппа не могла воплотить его видение. В отчаянии он перешёл к марионеткам... но они были слишком бездушны. Некромантия стала его ответом. Мёртвые не спорят и не забывают реплики. Они — идеальные актёры.\n\nДля Онкоса сцена не кончается за рампой. Мир — его пьеса. Он — её автор и постановщик. А его любимые скелеты — и марионетки, и звёзды.",
       "portraitFile": "Onkos.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Скелет",
+          "count": "19–26",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fskeleton.png&w=96&q=75"
+        },
+        {
+          "name": "Скелет",
+          "count": "19–26",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fskeleton.png&w=96&q=75"
+        },
+        {
+          "name": "Скелет",
+          "count": "19–26",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fskeleton.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/c/c8/Onkos.png/revision/latest?cb=20241102190603&path-prefix=en"
     },
     {
@@ -867,6 +1314,25 @@
       "background": "Девиз: «Стань частью бездыханной орды!»\n\nНекогда один из самых могущественных некромантов Джадама, Тариус был заключён в тюрьму — пока жадность смертных не выпустила его на свободу. Для него некромантия — не просто воскрешение мёртвых, а искусство восстановления тела, души... и терпения. Сейчас он служит Гильдии и ждёт. Но однажды он восстановит свою былую мощь — и тогда мир снова узнает, чего стоит его имя.",
       "portraitFile": "Tarius.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Скелет",
+          "count": "24–33",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fskeleton.png&w=96&q=75"
+        },
+        {
+          "name": "Призрак",
+          "count": "13–18",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fflicker.png&w=96&q=75"
+        },
+        {
+          "name": "Оживший питомец",
+          "count": "10–13",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/3c/Tarius.png/revision/latest/scale-to-width-down/256?cb=20251019190434&path-prefix=en"
     },
     {
@@ -892,6 +1358,25 @@
       "background": "Девиз: «Он не знает, кем был. И потому измученные души льнут к нему — ищут в нём отражение, раз уж память утрачена».\n\nАдан очнулся в Джадаме без имени и без прошлого. Был ли он жертвой безжалостных экспериментов? Воином, что отдал воспоминания ради силы? Или просто зомби, когда‑то принадлежавшим некроманту? Он не знает. Никто не знает.\n\nОсталась лишь пустота — зияющая дыра на месте воспоминаний. И именно эта безмолвная пустота словно магнит притягивает беспокойные души: забытые, потерянные, без имени, как и он сам.",
       "portraitFile": "Adahn.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Призрак",
+          "count": "9–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fflicker.png&w=96&q=75"
+        },
+        {
+          "name": "Призрак",
+          "count": "9–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fflicker.png&w=96&q=75"
+        },
+        {
+          "name": "Призрак",
+          "count": "9–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fflicker.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/9/96/Adahn.png/revision/latest/scale-to-width-down/256?cb=20251019190848&path-prefix=en"
     },
     {
@@ -913,6 +1398,25 @@
       "background": "Девиз: «Для вас «похороны», а для армии её слуг — хоромы».\n\nСтаршая дочь барона, Погребелла росла капризной, не терпя ошибок слуг. Плети, а то и что похуже, были её привычным наказанием. Однажды, она в ярости убила рабочего. А затем подняла его в виде скелета, решив, что мёртвые служат лучше. Некромантия стала не просто знанием, а образом жизни, и вскоре всё баронство, включая отца, оказалось под её властью, превратившись в покорных слуг.\n\nВспыльчивая, но совершенно очаровательная, она могла бы склонить перед собой королевства. Стоит лишь пожелать.",
       "portraitFile": "Funerella.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Скелет",
+          "count": "20–27",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fskeleton.png&w=96&q=75"
+        },
+        {
+          "name": "Призрак",
+          "count": "11–15",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fflicker.png&w=96&q=75"
+        },
+        {
+          "name": "Оживший питомец",
+          "count": "8–10",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/8/87/Funerella.png/revision/latest?cb=20241102190626&path-prefix=en"
     },
     {
@@ -938,6 +1442,25 @@
       "background": "Девиз: «Лучше всех в Джадаме ищет кости — и хорошие условия сделок с плохими людьми».\n\nКластор всегда знал: где смерть — там и деньги. Особенно, если работать с теми, кто воскрешает мёртвых. Вооружившись лопатой, острым умом и железной хваткой, он быстро превратил сбор тел в прибыльный бизнес.\n\nЕго чутьё на грядущие бойни стало легендарным — за ним идут целые отряды могильщиков, готовые делиться выручкой за право работать под его началом. Кластор пристально следит за счетами, и пока что некроманты всё так же щедро платят за свежие трупы.",
       "portraitFile": "GuildmasterKlastor.png",
       "spells": [],
+      "morale": 0,
+      "luck": 1,
+      "army": [
+        {
+          "name": "Скелет",
+          "count": "20–27",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fskeleton.png&w=96&q=75"
+        },
+        {
+          "name": "Гробокопатель",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgraverobber.png&w=96&q=75"
+        },
+        {
+          "name": "Гробокопатель",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgraverobber.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/1/1a/GuildmasterKlastor.png/revision/latest?cb=20241102190703&path-prefix=en"
     },
     {
@@ -968,6 +1491,25 @@
           "icon": "https://static.wikia.nocookie.net/mightandmagic/images/1/19/Spell_Despair_OE.png/revision/latest/scale-to-width-down/96?cb=20251028020138&path-prefix=en"
         }
       ],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Скелет",
+          "count": "20–27",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fskeleton.png&w=96&q=75"
+        },
+        {
+          "name": "Призрак",
+          "count": "11–15",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fflicker.png&w=96&q=75"
+        },
+        {
+          "name": "Оживший питомец",
+          "count": "8–10",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/7/7c/Laura.png/revision/latest?cb=20241102190718&path-prefix=en"
     },
     {
@@ -993,6 +1535,25 @@
       "background": "Девиз: «Для истинного знатока магии тело — лишь бесполезный мешок костей и плоти».\n\nМаг был мастером арканной магии, жаждущим раздвинуть пределы пространства и времени. Ритуал, открывший ему глубины познания, сработал — но цена оказалась страшной. Теперь он — не больше чем поток мыслей, бестелесный, словно призрак. Его тело, утратившее душу, скитается по земле без цели.\n\nЕму нет места среди живых, но его магическое мастерство сильнее прежнего. Гильдия некромантов дала ему кров и возможность продолжить поиски самой сути мироздания.",
       "portraitFile": "Mag.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Скелет",
+          "count": "20–27",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fskeleton.png&w=96&q=75"
+        },
+        {
+          "name": "Призрак",
+          "count": "11–15",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fflicker.png&w=96&q=75"
+        },
+        {
+          "name": "Оживший питомец",
+          "count": "8–10",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/7/71/Mag.png/revision/latest?cb=20241102190742&path-prefix=en"
     },
     {
@@ -1018,6 +1579,25 @@
       "background": "Девиз: «Её отца превратили в золотую свинью, мать — в золотого мотылька. Она одна идёт по миру, роняя золотые слёзы за их жадность».\n\nМилосса была дочерью герцога, помешанного на золоте. Пытаясь захватить легендарную Меарию, он был проклят, и золото начало впитываться в его тело, причиняя невыносимую боль. Жалясь на страдания умирающего отца, Милосса решила перенести проклятье на себя — вместе с его грехами. А затем бесследно исчезла.\n\nГоды спустя, она вернулась в герцогство в своём новом бессмертном обличии, обречённая лить золотые слёзы, пока всё состояние её отца до последней монеты не выплеснется из её пустых глазниц.",
       "portraitFile": "MilossaTheGolden.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Скелет",
+          "count": "20–27",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fskeleton.png&w=96&q=75"
+        },
+        {
+          "name": "Призрак",
+          "count": "11–15",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fflicker.png&w=96&q=75"
+        },
+        {
+          "name": "Оживший питомец",
+          "count": "8–10",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/5/54/MilossaTheGolden.png/revision/latest?cb=20241102190757&path-prefix=en"
     },
     {
@@ -1043,6 +1623,25 @@
       "background": "Девиз: «Во тьме обнажаются желания, страхи, душа. Уна видит их и ткёт из них тонкие нити судьбы».\n\nВ детстве она молилась Наире, чтобы та раскрыла душу её скрытного брата. Богиня ответила... оставив в волосах девочки седую прядь. Но это не остановило Уну. Её жажда истины привела к откровениям — матери, деревенского старейшины. Каждое знание несло цену.\n\nТеперь Уна — искусная пряха тайн. С каждым заклинанием её тело слабеет, её волосы бледнеют, но ни один из узоров теней ещё не смог подчинить её волю. Она плетёт дальше.",
       "portraitFile": "ShadespinnerOona.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Скелет",
+          "count": "20–27",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fskeleton.png&w=96&q=75"
+        },
+        {
+          "name": "Призрак",
+          "count": "11–15",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fflicker.png&w=96&q=75"
+        },
+        {
+          "name": "Оживший питомец",
+          "count": "8–10",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/9/96/ShadespinnerOona.png/revision/latest?cb=20241102190809&path-prefix=en"
     },
     {
@@ -1071,6 +1670,25 @@
         {
           "name": "Искусная перемотка жизни",
           "icon": "https://static.wikia.nocookie.net/mightandmagic/images/1/1c/Spell_Rewind_Life_OE.png/revision/latest/scale-to-width-down/96?cb=20251027212220&path-prefix=en"
+        }
+      ],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Скелет",
+          "count": "20–27",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fskeleton.png&w=96&q=75"
+        },
+        {
+          "name": "Призрак",
+          "count": "11–15",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fflicker.png&w=96&q=75"
+        },
+        {
+          "name": "Оживший питомец",
+          "count": "8–10",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
         }
       ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/31/LordRufus.png/revision/latest?cb=20241102190730&path-prefix=en"
@@ -1103,6 +1721,9 @@
           "icon": "https://static.wikia.nocookie.net/mightandmagic/images/1/1c/Spell_Rewind_Life_OE.png/revision/latest/scale-to-width-down/96?cb=20251027212220&path-prefix=en"
         }
       ],
+      "morale": 0,
+      "luck": 0,
+      "army": [],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/a/a2/HeroThantOE.png/revision/latest/scale-to-width-down/256?cb=20260502013522&path-prefix=en"
     },
     {
@@ -1124,6 +1745,25 @@
       "background": "Девиз: «Выпрями спину. Не сутулься. Слушай внимательно. Не будешь — подзатыльник не заставит себя ждать».\n\nДалиар — строгая и неумолимая наставница юных обитателей леса, известная как «тётушка» даже тем, кто на века старше. Невелика ростом, но её дисциплина наводит лад даже среди стихий. \n\nОна учит с суровой любовью: ясность мысли, прямая спина, уважение к делу — не обсуждаются. Где бы она ни была, Далиар остаётся учителем. Потому что кому-то же нужно держать всё в должном порядке.",
       "portraitFile": "Aunt Daliar.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Фавн",
+          "count": "11–16",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Felf_tracker.png&w=96&q=75"
+        },
+        {
+          "name": "Хмелёк",
+          "count": "7–10",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftwinkle.png&w=96&q=75"
+        },
+        {
+          "name": "Корневой ириад",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/b/ba/Aunt_Daliar.png/revision/latest/scale-to-width-down/256?cb=20260509002205&path-prefix=en"
     },
     {
@@ -1145,6 +1785,25 @@
       "background": "Девиз: «Приземлённый телом, но зрением — выше небес».\n\nЭйф родился с птичьей сущностью, но лишённый дара полёта: его тяжёлая гуманоидная форма не позволила ему подняться в небо. Но он не сдался.\n\nЖелая хоть взглядом преодолеть земные пределы, Эйф развил зрение, которое превосходит даже самых высоко парящих птиц. Теперь он — незаменимый разведчик своей деревни. Пусть крылья не несут его в небо, но взгляд его ясен и точен.",
       "portraitFile": "Eith.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Фавн",
+          "count": "11–16",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Felf_tracker.png&w=96&q=75"
+        },
+        {
+          "name": "Хмелёк",
+          "count": "7–10",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftwinkle.png&w=96&q=75"
+        },
+        {
+          "name": "Корневой ириад",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/4/4b/Eith.png/revision/latest/scale-to-width-down/256?cb=20260509002619&path-prefix=en"
     },
     {
@@ -1171,6 +1830,25 @@
           "icon": "https://static.wikia.nocookie.net/mightandmagic/images/3/35/Spell_Fireball_OE.png/revision/latest/scale-to-width-down/96?cb=20251028021221&path-prefix=en"
         }
       ],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Фавн",
+          "count": "11–16",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Felf_tracker.png&w=96&q=75"
+        },
+        {
+          "name": "Хмелёк",
+          "count": "7–10",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftwinkle.png&w=96&q=75"
+        },
+        {
+          "name": "Корневой ириад",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/6/65/Faleor.png/revision/latest/scale-to-width-down/256?cb=20260509002446&path-prefix=en"
     },
     {
@@ -1192,6 +1870,25 @@
       "background": "Девиз: «Есть ли разница между стрелой и мелодией? Обе должны бить в сердце».\n\nВоспитанная птицами, Рыжехвостка — эльфийка с даром мимикрии и чарующим голосом — сначала использовала пение для развлечения. Но вскоре поняла: музыка говорит глубже слов.\n\nВ Шепчущем лесу, где речи часто мешают, её песни стали живой нитью, что соединяет сердца. Когда-то — игривый мимик, теперь — голос, способный объединять народы, вдохновлять и вести. Всё это — силой одной только мелодии.",
       "portraitFile": "Gingertail.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Фавн",
+          "count": "9–13",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Felf_tracker.png&w=96&q=75"
+        },
+        {
+          "name": "Фавн",
+          "count": "9–13",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Felf_tracker.png&w=96&q=75"
+        },
+        {
+          "name": "Фавн",
+          "count": "9–13",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Felf_tracker.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/3a/Gingertail.png/revision/latest/scale-to-width-down/256?cb=20260509002756&path-prefix=en"
     },
     {
@@ -1207,12 +1904,31 @@
       ],
       "specialty": {
         "name": "Стрелок",
-        "description": "Существа в его армии наносят +{0}% урона обычными атаками и ещё +{1}% за уровни героя: каждые {2}. Кроме того, они наносят +{3}% урона в дальнем бою и на расстоянии за уровни героя: каждые {4}.",
+        "description": "Существа в его армии наносят +10% урона обычными атаками и ещё +1% за уровни героя: каждые 2. Кроме того, они наносят +1% урона в дальнем бою и на расстоянии за уровни героя: каждые 2.",
         "icon": "https://static.wikia.nocookie.net/mightandmagic/images/d/dc/Shooter_Grove_OE.png/revision/latest/scale-to-width-down/96?cb=20260620163643&path-prefix=en"
       },
       "background": "Девиз: «Волк в овечьей шкуре — опасность. Лось в волчьей шкуре — возмездие. Ибо кроткие восстанут».\n\nРождённый в мирном племени травоядных, Горрел осознанно бросил вызов своей природе и встал на путь воина.\n\nИнстинкты велят ему спасаться бегством, но он отказывается подчиниться. Он верит: истинная сила — в преодолении себя. Горрел изучает искусство боя, закаляет дух и носит шкуру врага — не как трофей, но как знак того, что воля сильнее судьбы.",
       "portraitFile": "Gorel Spearhead.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Фавн",
+          "count": "11–16",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Felf_tracker.png&w=96&q=75"
+        },
+        {
+          "name": "Хмелёк",
+          "count": "7–10",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftwinkle.png&w=96&q=75"
+        },
+        {
+          "name": "Корневой ириад",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/e/ea/Gorel_Spearhead.png/revision/latest/scale-to-width-down/256?cb=20260509003018&path-prefix=en"
     },
     {
@@ -1234,6 +1950,25 @@
       "background": "Девиз: «Кристаллы. Ням».\n\nМрява, простодушная котярог, была обычным зверем, пока не поглотила массивную кристаллическую жилу — нестабильная энергия придала ей гуманоидную форму.\n\nХотя животные инстинкты всё ещё управляют ею, она постепенно формирует личность и осваивает новообретённые чувства. Однако её главная страсть остаётся прежней — охота за кристаллами в вечно меняющихся дебрях Шепчущего леса.",
       "portraitFile": "Mreowa.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Фавн",
+          "count": "11–16",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Felf_tracker.png&w=96&q=75"
+        },
+        {
+          "name": "Хмелёк",
+          "count": "7–10",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftwinkle.png&w=96&q=75"
+        },
+        {
+          "name": "Корневой ириад",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/1/10/Mreowa.png/revision/latest/scale-to-width-down/256?cb=20260509025703&path-prefix=en"
     },
     {
@@ -1255,6 +1990,25 @@
       "background": "Говорят, что Октавия сумеет утащить золото из-под носа спящего дракона. Надо признаться, это умение ей очень пригодилось бы, ведь она постоянно тратит огромные деньги на свои многочисленные прихоти.\n\nОктавия – прожжённая воровка, ставшая легендарной за способность проникать незамеченной в любое место. Правда это или нет – неизвестно, однако в прошлом Октавия добивалась больших успехов на воровском поприще. Сегодня она могла бы стать зажиточным ифритом, если бы не дурная привычка растрачивать все сбережения.\n\nДевиз: ««Свалившись с неба», Октавия ждёт, что и богатство так же свалится на неё».\n\nПривлечённая неудачной попыткой друида Шепчущего леса призвать джинна, Октавия увидела шанс изменить лес согласно своему собственному огненному видению.\n\nЕё пылающее присутствие принесло в лес хаос, но она избежала его гнева, доказав, что является его защитником, пусть и непредсказуемым. Недавно увлёкшись людьми и их «монетами», она стремится овладеть искусством доходов и расходов. Всегда оптимистичная и удачливая, она уверена, что когда-нибудь разбогатеет.",
       "portraitFile": "Octavia OE.png",
       "spells": [],
+      "morale": 0,
+      "luck": 1,
+      "army": [
+        {
+          "name": "Фавн",
+          "count": "11–16",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Felf_tracker.png&w=96&q=75"
+        },
+        {
+          "name": "Хмелёк",
+          "count": "7–10",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftwinkle.png&w=96&q=75"
+        },
+        {
+          "name": "Корневой ириад",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/8/82/Octavia_OE.png/revision/latest/scale-to-width-down/256?cb=20260503184440&path-prefix=en"
     },
     {
@@ -1281,6 +2035,25 @@
           "icon": "https://static.wikia.nocookie.net/mightandmagic/images/8/8b/Spell_Guillotine_OE.png/revision/latest/scale-to-width-down/96?cb=20251027212500&path-prefix=en"
         }
       ],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Фавн",
+          "count": "11–16",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Felf_tracker.png&w=96&q=75"
+        },
+        {
+          "name": "Хмелёк",
+          "count": "7–10",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftwinkle.png&w=96&q=75"
+        },
+        {
+          "name": "Корневой ириад",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/c/c8/Old_Pilgrim.png/revision/latest/scale-to-width-down/256?cb=20260509025839&path-prefix=en"
     },
     {
@@ -1302,6 +2075,25 @@
       "background": "Девиз: «Ш-ш-ш... шелест листвы, шёпот леса. Ароматы, что проникают в разум ещё до того, как в их почувствуете».\n\nШ’а — фея растений, сознательное соцветие без формы и имени, лишь звук, похожий на ветер в кронах. Её запахи дурманят и влекут, суля любовь, силу или богатство — тем, кто поддастся.\nИногда она принимает облик, лишь чтобы яснее передать волю леса. Ш’а не лжёт: сквозь неё говорит сама роща. И всё, что растёт, слышит её зов.",
       "portraitFile": "Alluring Sh'a.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Фавн",
+          "count": "11–16",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Felf_tracker.png&w=96&q=75"
+        },
+        {
+          "name": "Хмелёк",
+          "count": "7–10",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftwinkle.png&w=96&q=75"
+        },
+        {
+          "name": "Корневой ириад",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/4/42/Alluring_Sh%27a.png/revision/latest/scale-to-width-down/256?cb=20260509002029&path-prefix=en"
     },
     {
@@ -1326,6 +2118,25 @@
         {
           "name": "Искусная стена огня",
           "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/48/Spell_Firewall_OE.png/revision/latest/scale-to-width-down/96?cb=20251028021345&path-prefix=en"
+        }
+      ],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Фавн",
+          "count": "9–13",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Felf_tracker.png&w=96&q=75"
+        },
+        {
+          "name": "Хмелёк",
+          "count": "6–9",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftwinkle.png&w=96&q=75"
+        },
+        {
+          "name": "Корневой ириад",
+          "count": "3–5",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
         }
       ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/f/fe/Aeliniel.png/revision/latest/scale-to-width-down/256?cb=20260509003240&path-prefix=en"
@@ -1358,6 +2169,25 @@
           "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f2/Spell_Mirror_Copy_OE.png/revision/latest/scale-to-width-down/96?cb=20251027212509&path-prefix=en"
         }
       ],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Фавн",
+          "count": "9–13",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Felf_tracker.png&w=96&q=75"
+        },
+        {
+          "name": "Хмелёк",
+          "count": "6–9",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftwinkle.png&w=96&q=75"
+        },
+        {
+          "name": "Корневой ириад",
+          "count": "3–5",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/a/a8/Echolily.png/revision/latest/scale-to-width-down/256?cb=20260509030022&path-prefix=en"
     },
     {
@@ -1382,6 +2212,25 @@
         {
           "name": "Искусная ледяная стрела",
           "icon": "https://static.wikia.nocookie.net/mightandmagic/images/3/33/Spell_Icebolt_OE.png/revision/latest/scale-to-width-down/96?cb=20251028021212&path-prefix=en"
+        }
+      ],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Фавн",
+          "count": "9–13",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Felf_tracker.png&w=96&q=75"
+        },
+        {
+          "name": "Хмелёк",
+          "count": "6–9",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftwinkle.png&w=96&q=75"
+        },
+        {
+          "name": "Корневой ириад",
+          "count": "3–5",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
         }
       ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/0/02/Glacia.png/revision/latest/scale-to-width-down/256?cb=20260509030247&path-prefix=en"
@@ -1410,6 +2259,25 @@
           "icon": "https://static.wikia.nocookie.net/mightandmagic/images/b/be/Spell_Chain_Lightning_OE.png/revision/latest/scale-to-width-down/96?cb=20251028021524&path-prefix=en"
         }
       ],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Фавн",
+          "count": "9–13",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Felf_tracker.png&w=96&q=75"
+        },
+        {
+          "name": "Хмелёк",
+          "count": "6–9",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftwinkle.png&w=96&q=75"
+        },
+        {
+          "name": "Корневой ириад",
+          "count": "3–5",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/9/90/Halon_OE.png/revision/latest/scale-to-width-down/256?cb=20260509030413&path-prefix=en"
     },
     {
@@ -1435,6 +2303,9 @@
       "background": "Рождённые от элементалей энергии и воды, Лафиур появились в результате неудачного призыва, унаследовав черты обоих, но не память ни одного из них. Раздираемые внутренним конфликтом, они ищут ответы — и, возможно, способ снова разделиться. Присоединившись к походу Гуннара за неугасимым пламенем, Лафиур надеются узнать правду о своём сотворении. А пока им приходится учиться владеть своей нестабильной формой, даже когда она начинает складываться в новую, единую личность.",
       "portraitFile": "Lafiur.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/4/4d/Lafiur.png/revision/latest/scale-to-width-down/256?cb=20260502013725&path-prefix=en"
     },
     {
@@ -1456,6 +2327,25 @@
       "background": "Девиз: «Слова — пустое. Истина лишь в музыке».\n\nНемой менестрель из Шепчущего леса, он родился в сообществе телепатов и не нуждался в голосе до того дня, как встретил заблудившегося гнома и его упрямого барана. Тогда впервые его флейта стала мостом в мир безмолвия.\n\nС тех пор он странствует, позволяя мелодиям говорить за него. Его музыка не только чарует — она раскрывает силу каждого, пробуждая в них уверенность и мастерство. Сам по себе он непримечателен, но в его бессловесных напевах рождаются невидимые связи, влекущие к нему путников.",
       "portraitFile": "The Minstrel.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Фавн",
+          "count": "9–13",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Felf_tracker.png&w=96&q=75"
+        },
+        {
+          "name": "Хмелёк",
+          "count": "6–9",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftwinkle.png&w=96&q=75"
+        },
+        {
+          "name": "Корневой ириад",
+          "count": "3–5",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/7/74/The_Minstrel.png/revision/latest/scale-to-width-down/256?cb=20260509030613&path-prefix=en"
     },
     {
@@ -1477,6 +2367,25 @@
       "background": "Девиз: «Беззаботная странница, несущая миру мудрость Шепчущего леса».\n\nХотя Сулли не связана с Мицелием напрямую, она тонко настроена на создание леса и его стремление к пониманию. Скитаясь по деревням, она собирает крупицы знаний — не только для себя, но и для самого леса, внимающего каждому её открытию.\n\nПриняв человеческое имя, Сулли ведёт лёгкую, непринуждённую жизнь, без труда очаровывая тех, кого встречает на пути. Её путешествия — то ли поиск, то ли просто следование внутреннему зову — с каждым днём всё глубже сильнее расширяют познания Шепчущего леса.",
       "portraitFile": "Sullie.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Фавн",
+          "count": "9–13",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Felf_tracker.png&w=96&q=75"
+        },
+        {
+          "name": "Хмелёк",
+          "count": "6–9",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftwinkle.png&w=96&q=75"
+        },
+        {
+          "name": "Корневой ириад",
+          "count": "3–5",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/5/53/Sullie.png/revision/latest/scale-to-width-down/256?cb=20260509001539&path-prefix=en"
     },
     {
@@ -1498,6 +2407,20 @@
       "background": "Девиз: «Отделившийся фрагмент корневой системы Шепчущего леса. Он странствует по миру, собирая знания и возвращая их в рощу».\n\nТсс’киш — древнее живое дерево, пребывающее в вечном цикле жизни. В каждом новом воплощении он обретает мудрость и силу, а затем вновь сливается с корнями леса, теряя воспоминания, но оставляя после себя тонкие отголоски прозрения.\n\nИменно это делает его почитаемым источником мудрости. После каждого обновления он возвращается, чтобы вновь познавать мир и служить посланником Грибной рощи, за которым неизменно следуют заклинатели — стремящиеся уловить и сохранить обрывки его былого знания.",
       "portraitFile": "Elder Tss'kish.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Фавн",
+          "count": "9–13",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Felf_tracker.png&w=96&q=75"
+        },
+        {
+          "name": "Заклинатель трав",
+          "count": "3–4",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fdruid.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/e/ef/Elder_Tss%27kish.png/revision/latest/scale-to-width-down/256?cb=20260509030142&path-prefix=en"
     },
     {
@@ -1519,6 +2442,25 @@
       "background": "Девиз: «Она рвётся между мудрым покоем леса и зовом неизведанного».\n\nВыросшая недалеко от Шепчущего леса, Ватавна с юности тянулась к его безмятежной мудрости. Когда её родители погибли, она пошла в ученицы к странствующему в поисках знаний альварскому магу. После многих лет вернувшись в лес, она увидела его иными глазами — как источник чистой маны, тайн и первозданной магии. Вступив в круг друидов, Ватавна обрела новую цель.\n\nТеперь же перед ней стоит непростой выбор: встать на защиту древнейшей рощи Джадама или отправиться в новое странствие в неизведанные земли.",
       "portraitFile": "Vatawna OE.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Фавн",
+          "count": "9–13",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Felf_tracker.png&w=96&q=75"
+        },
+        {
+          "name": "Хмелёк",
+          "count": "6–9",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftwinkle.png&w=96&q=75"
+        },
+        {
+          "name": "Корневой ириад",
+          "count": "3–5",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/2/20/Vatawna_OE.png/revision/latest/scale-to-width-down/256?cb=20260509030751&path-prefix=en"
     },
     {
@@ -1543,6 +2485,25 @@
         {
           "name": "Искусный завал",
           "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/fd/Spell_Cave_In_OE.png/revision/latest/scale-to-width-down/96?cb=20251028021355&path-prefix=en"
+        }
+      ],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Фавн",
+          "count": "9–13",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Felf_tracker.png&w=96&q=75"
+        },
+        {
+          "name": "Хмелёк",
+          "count": "6–9",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftwinkle.png&w=96&q=75"
+        },
+        {
+          "name": "Корневой ириад",
+          "count": "3–5",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
         }
       ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/2/28/Vim.png/revision/latest/scale-to-width-down/256?cb=20260509030907&path-prefix=en"
@@ -1570,6 +2531,25 @@
       "background": "Девиз: «Каждое изготовленное ею украшение имеет свою историю. Когда её цивилизация падёт, эти истории будут помнить».\n\nКрету, среднюю дочь почитаемого минотавра-патриарха Наварра, с детства учили ценить историю. Но вместо того чтобы документировать её, она решила творить её сама. Мастер ювелирного дела и искусная татуировщица, она вплетает в украшения истории — славные победы, рождение детей, небесные предзнаменования. Созданная ею история не просто сохраняется, но носится и проживается.",
       "portraitFile": "CretaDaughterOfNavarr.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Троглодит",
+          "count": "22–30",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrogl.png&w=96&q=75"
+        },
+        {
+          "name": "Лазутчик",
+          "count": "10–13",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fassassin.png&w=96&q=75"
+        },
+        {
+          "name": "Ониксовая танцовщица",
+          "count": "6–8",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/1/10/CretaDaughterOfNavarr.png/revision/latest/scale-to-width-down/256?cb=20251019192859&path-prefix=en"
     },
     {
@@ -1595,6 +2575,25 @@
       "background": "Девиз: «В Логове Бальтазара всё просто: всегда знаешь, кто твой враг. В Альваре всё уже не так однозначно».\n\nДевир, сын Девира, воспитывался в Логове Бальтазара, где воины добывают честь и славу в боях. Отправленный в столицу ради новых возможностей, он путается в паутине интриг, тоскуя по простоте своего дома. Упадничество Альвара ему не по душе, но Девир, уважаемый за силу и опыт, исправно служит и борется за место в этом непостоянном мире.",
       "portraitFile": "DevirSonOfDevir.png",
       "spells": [],
+      "morale": 1,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Троглодит",
+          "count": "22–30",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrogl.png&w=96&q=75"
+        },
+        {
+          "name": "Минотавр",
+          "count": "3–5",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fminos.png&w=96&q=75"
+        },
+        {
+          "name": "Минотавр",
+          "count": "3–5",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fminos.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/8/82/DevirSonOfDevir.png/revision/latest/scale-to-width-down/256?cb=20251019193136&path-prefix=en"
     },
     {
@@ -1620,6 +2619,20 @@
       "background": "Девиз: «Однажды медузы будут мстить».\n\nВнутренний раскол среди медуз, вызванный противоречивым шёпотом змей, привёл к тому, что большинство из них отказалось подниматься с альварцами на поверхность — лишь немногие согласились.\n\nЭнати ненавидит жизнь наверху. Мстительная и хитрая, она тихо сеет раздор среди сородичей, привлекая на свою сторону всё больше медуз — шёпот там, шёпот здесь.",
       "portraitFile": "Enatee.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Троглодит",
+          "count": "22–30",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrogl.png&w=96&q=75"
+        },
+        {
+          "name": "Медуза",
+          "count": "3–4",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fmedusa.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/d/d4/Enatee.png/revision/latest/scale-to-width-down/256?cb=20251019193332&path-prefix=en"
     },
     {
@@ -1645,6 +2658,25 @@
       "background": "Девиз: «Для великого визиря Альвара магия — всего лишь интеллектуальное развлечение. Как шахматы, в которые он всегда выигрывает».\n\nГлиард, рождённый с бледной чешуёй, не принадлежит ни миру драконов, ни миру двуногих. Но в Альваре талант ценится выше происхождения. Способный к математике, логике и магии, Глиард вскоре стал визирем Триумвирата. Мастер политики и стратегии, он одинаково непринуждённо обыгрывает соперников в шахматах и разбирается в хитросплетениях магии и войны.",
       "portraitFile": "GleardTheGrey.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Троглодит",
+          "count": "22–30",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrogl.png&w=96&q=75"
+        },
+        {
+          "name": "Лазутчик",
+          "count": "10–13",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fassassin.png&w=96&q=75"
+        },
+        {
+          "name": "Ониксовая танцовщица",
+          "count": "6–8",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/4/44/GleardTheGrey.png/revision/latest/scale-to-width-down/256?cb=20251019193537&path-prefix=en"
     },
     {
@@ -1670,6 +2702,25 @@
       "background": "Девиз: «Церковь заклеймила его еретиком, потому что он не мог увидеть Чашу. С теми же, кто не разделял подобных предрассудков, он достиг взаимопонимания».\n\nКиран, слепой от рождения, долго жил среди тех, кто считал слепоту грехом. Во время разбирательства по делу о краже скота его ложно обвинили в ереси. Вместо покаяния он выбрал испытание в подземном лабиринте, где троглодиты помогли ему выжить.\n\nЕго возвращение восприняли как божественную милость, но, чувствуя себя преданным людьми, Киран оставил их и решил примкнуть к троглодитам.",
       "portraitFile": "Kieran.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Троглодит",
+          "count": "18–24",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrogl.png&w=96&q=75"
+        },
+        {
+          "name": "Троглодит",
+          "count": "18–24",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrogl.png&w=96&q=75"
+        },
+        {
+          "name": "Троглодит",
+          "count": "18–24",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrogl.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/e/e7/Kieran.png/revision/latest/scale-to-width-down/256?cb=20251019193730&path-prefix=en"
     },
     {
@@ -1695,6 +2746,25 @@
       "background": "Девиз: «Говорят, у него есть ключ от каждой двери и каждого разума. Но кто сможет подобрать ключ к нему самому?..»\n\nМуарен, некогда искусный вор, бросил это дело не из-за угрызений совести, а из-за простого любопытства — он занялся изготовлением замков, подбором ключей и выведыванием секретов.\n\nЕго деятельность привлекла внимание Триумвирата. Его схватили, а затем завербовали. Теперь, под пристальным присмотром мастера шпионов, этот хитроумный командир верно служит Альвару, доказывая, что Каспар не ошибся в выборе.",
       "portraitFile": "Mouren.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Лазутчик",
+          "count": "8–10",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fassassin.png&w=96&q=75"
+        },
+        {
+          "name": "Лазутчик",
+          "count": "8–10",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fassassin.png&w=96&q=75"
+        },
+        {
+          "name": "Лазутчик",
+          "count": "8–10",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fassassin.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/3f/Mouren.png/revision/latest/scale-to-width-down/256?cb=20251019193925&path-prefix=en"
     },
     {
@@ -1720,6 +2790,25 @@
       "background": "Девиз: «Неужели её отметила сама Меария, богиня удачи? Может быть и так. Но почему? Просто повезло!»\n\nРея не должна была выжить. Вопреки всему она вылупилась из самого маленького яйца кладки и избежала многих смертельных опасностей, таящихся в туннелях. Веря, что её хранит сама Меария, Рея пришла к нелепому предположению: быть может, она — потомок богини! Поверить в это сложно, но невозможно отрицать поразительную удачливость Реи.",
       "portraitFile": "Rhea.png",
       "spells": [],
+      "morale": 0,
+      "luck": 2,
+      "army": [
+        {
+          "name": "Троглодит",
+          "count": "22–30",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrogl.png&w=96&q=75"
+        },
+        {
+          "name": "Лазутчик",
+          "count": "10–13",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fassassin.png&w=96&q=75"
+        },
+        {
+          "name": "Ониксовая танцовщица",
+          "count": "6–8",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/37/Rhea.png/revision/latest/scale-to-width-down/256?cb=20251019194138&path-prefix=en"
     },
     {
@@ -1741,6 +2830,25 @@
       "background": "Девиз: «Не бойся, дорогуша, подойди ближе. Больно не будет. Почти».\n\nЯзва, выросшая в трущобах Альвара, стала наёмницей, знаменитой своим вспыльчивым нравом и острым языком. Она рано осиротела, успев усвоить главный урок отца: убей — или умри. После его загадочной смерти в тюрьме у неё осталось множество вопросов — и ни одного ответа.\n\nВ этом безжалостном мире у неё больше никого нет. Она отвергла мораль и порой выполняет поручения Альвара. Но единственное, что ею движет, — неудержимое стремление к мести и истине.",
       "portraitFile": "Stinger.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Троглодит",
+          "count": "22–30",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrogl.png&w=96&q=75"
+        },
+        {
+          "name": "Лазутчик",
+          "count": "10–13",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fassassin.png&w=96&q=75"
+        },
+        {
+          "name": "Ониксовая танцовщица",
+          "count": "6–8",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/b/b6/Stinger.png/revision/latest/scale-to-width-down/256?cb=20251019194455&path-prefix=en"
     },
     {
@@ -1769,6 +2877,25 @@
         {
           "name": "Искусный ранний старт",
           "icon": "https://static.wikia.nocookie.net/mightandmagic/images/0/0c/Spell_Early_Start_OE.png/revision/latest/scale-to-width-down/96?cb=20251027211858&path-prefix=en"
+        }
+      ],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Троглодит",
+          "count": "22–30",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrogl.png&w=96&q=75"
+        },
+        {
+          "name": "Лазутчик",
+          "count": "10–13",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fassassin.png&w=96&q=75"
+        },
+        {
+          "name": "Ониксовая танцовщица",
+          "count": "6–8",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
         }
       ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/4/4a/TellarisTheBetrayed.png/revision/latest/scale-to-width-down/256?cb=20251019194746&path-prefix=en"
@@ -1801,6 +2928,25 @@
           "icon": "https://static.wikia.nocookie.net/mightandmagic/images/0/0b/Spell_Arinas_Chosen_OE.png/revision/latest/scale-to-width-down/96?cb=20251027213954&path-prefix=en"
         }
       ],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Троглодит",
+          "count": "18–25",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrogl.png&w=96&q=75"
+        },
+        {
+          "name": "Лазутчик",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fassassin.png&w=96&q=75"
+        },
+        {
+          "name": "Ониксовая танцовщица",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/0/02/SisterDeira.png/revision/latest/scale-to-width-down/256?cb=20251019221122&path-prefix=en"
     },
     {
@@ -1826,6 +2972,25 @@
       "background": "Девиз: «Золото правит миром. Но кто-то должен его считать — пусть это и скучно».\n\nГластор и Кластор, близнецы, воспитанные Гильдией торговцев, идут разными путями. Кластор ищет приключений и продаёт некромантам редкие кости, а Гластор — бюрократ. Это звучит скучно, но Гильдия торговцев Джадама обладает огромной властью, основой которой является точность расчётов. У Гластора ни одна монета не потеряется, так что, приумножая богатство Гильдии, он играет огромную роль в её рядах.",
       "portraitFile": "Glastor.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Троглодит",
+          "count": "18–25",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrogl.png&w=96&q=75"
+        },
+        {
+          "name": "Лазутчик",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fassassin.png&w=96&q=75"
+        },
+        {
+          "name": "Ониксовая танцовщица",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/b/b6/Glastor.png/revision/latest/scale-to-width-down/256?cb=20251019220514&path-prefix=en"
     },
     {
@@ -1851,6 +3016,25 @@
       "background": "Девиз: «Минотавры клана Келарра — гордые воители. Но он выбрал путь учёного, чтобы сохранить историю».\n\nКеларр, молодой минотавр, вырос в клане, где боевая слава ценится превыше всего. Но в отличие от своих сородичей-воинов, он стал учёным, выбрав путь знаний. Несмотря на шрамы, полученные в сражениях, его настоящей гордостью были открытия.\n\nТеперь его ждёт самая трудная задача: сохранить историю, запомнить её и записать — ведь это так же важно, как и быть её свидетелем.",
       "portraitFile": "KelarrSonOfNavarr.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Троглодит",
+          "count": "18–25",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrogl.png&w=96&q=75"
+        },
+        {
+          "name": "Лазутчик",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fassassin.png&w=96&q=75"
+        },
+        {
+          "name": "Ониксовая танцовщица",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/37/KelarrSonOfNavarr.png/revision/latest/scale-to-width-down/256?cb=20251019220212&path-prefix=en"
     },
     {
@@ -1876,6 +3060,25 @@
       "background": "Девиз: «Утомительно видеть не только внешний образ человека, но и истину, скрытую в его снах. Но Наира учит принимать это».\n\nВ юности, следуя учению Наиры, Лодос заменил один глаз драгоценным камнем, что позволило ему одновременно видеть мир бодрствующих и царство снов. Такое двойное зрение сделало его холодным и отстранённым, так что его внешнее спокойствие лишь скрывает мизантропию. Он знает, что многие боятся Наиру, считая её тёмной и злой, но верит, что она лишь призывает исследовать глубины собственной души и принять свою истинную сущность.",
       "portraitFile": "Lodos.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Троглодит",
+          "count": "18–25",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrogl.png&w=96&q=75"
+        },
+        {
+          "name": "Лазутчик",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fassassin.png&w=96&q=75"
+        },
+        {
+          "name": "Ониксовая танцовщица",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/4/4d/Lodos.png/revision/latest/scale-to-width-down/256?cb=20251019220731&path-prefix=en"
     },
     {
@@ -1901,6 +3104,25 @@
       "background": "Девиз: «Скитания с бродячим цирком позволяют узнать мир. Возвращение домой с новыми навыками позволяет его изменить».\n\nСбежав с цирком, Мотли быстро поняла, что романтические истории об изгоях далеки от реальности. Бывшая аристократка, она превзошла их всех, обнаружив поразительные параллели между актёрским мастерством и боевым искусством.\n\nМотли возродила древнее искусство боевого танца и теперь обучает ему других. Владение мечом, риторика, юмор — некогда забытые, а теперь бесценные навыки. Триумвират вскоре признал силу своих воинов-танцоров и оказал Мотли всяческую поддержку.",
       "portraitFile": "Motley.png",
       "spells": [],
+      "morale": 0,
+      "luck": 1,
+      "army": [
+        {
+          "name": "Ониксовая танцовщица",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
+        },
+        {
+          "name": "Ониксовая танцовщица",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
+        },
+        {
+          "name": "Ониксовая танцовщица",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/b/b3/Motley.png/revision/latest/scale-to-width-down/256?cb=20251019220859&path-prefix=en"
     },
     {
@@ -1926,6 +3148,25 @@
       "background": "Девиз: «Он не видит свет, но чувствует его. В этом — уникальное духовное родство».\n\nТроглодиты слепы и живут во мраке подземелья, но Рауктоль родился с золотой кожей — и его дух сияет так же ярко. Пусть и слепой, он чувствует солнечный свет и доброту всем своим существом. Благословлённый или нет, он с лёгкостью управляется с магией света и превосходит многих зрячих магов в командовании войсками и их поддержке. Его свет так силён, что даже гордые драконы сражаются за этого, на первый взгляд ничем не примечательного, троглодита.",
       "portraitFile": "SunnyRauktol.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Троглодит",
+          "count": "18–25",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrogl.png&w=96&q=75"
+        },
+        {
+          "name": "Лазутчик",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fassassin.png&w=96&q=75"
+        },
+        {
+          "name": "Ониксовая танцовщица",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/2/2f/SunnyRauktol.png/revision/latest/scale-to-width-down/256?cb=20251019221321&path-prefix=en"
     },
     {
@@ -1947,6 +3188,15 @@
       "background": "Девиз: «Словно бродячие псы, змеи и гидры следуют за ней, повинуясь зову хтонической крови».\n\nНекоторые считают, что медузы произошли от змей или созданий чернокнижников. Но мрачные легенды рассказывают о ждущих глубоко под землёй хтонических существах с бесчисленными конечностями. Тифона — олицетворение этого мифа. В отличие от других медуз, она не может обращать в камень, но её пролитая кровь шипит и кипит, а гидры подчиняются ей — особенно после того, как она насытится плотью. Эти знаки намекают на её будущую судьбу, которая однажды может её призвать.",
       "portraitFile": "Typhona.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Гидра",
+          "count": "2–2",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fhydra.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/0/07/Typhona.png/revision/latest/scale-to-width-down/256?cb=20251019221451&path-prefix=en"
     },
     {
@@ -1972,6 +3222,25 @@
       "background": "Девиз: «Некоторые заклинают змей. А змеи Ильвари заклинают многих».\n\nИльвари, медуза-альбинос, выделяется даже среди своих сородичей, оставшихся верными Триумвирату. Её особые змеи — мягкие и любопытные — не принуждают, а обольщают, очаровывают окружающих. Обычно медузы одним взглядом обращают обидчиков в камень, но Ильвари, похоже, разрешает любые конфликты без насилия.\n\nЕё харизма привлекает многих. На помощь и дружбу Ильвари с радостью отвечают взаимностью, и это позволило ей возвыситься в мире, где её уникальность могла бы погубить её.",
       "portraitFile": "Ylwari.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Троглодит",
+          "count": "18–25",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrogl.png&w=96&q=75"
+        },
+        {
+          "name": "Лазутчик",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fassassin.png&w=96&q=75"
+        },
+        {
+          "name": "Ониксовая танцовщица",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/3b/Ylwari.png/revision/latest/scale-to-width-down/256?cb=20251019195057&path-prefix=en"
     },
     {
@@ -1997,6 +3266,25 @@
       "background": "Девиз: «Амбиции — единственная роскошь, которую цивилизация позволяет тем, кто находится в самом низу пищевой цепи».\n\nВ мире, где троглодиты занимают самое низкое место, Закрон не желает принимать свою судьбу. Склонный к колдовству, он упорно изучает магию у таинственных астрологов.\n\nТак что теперь вопрос не в том, следует ли ему бояться чудовищ — а в том, следует ли им бояться его.",
       "portraitFile": "ZakronTheGreat.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Троглодит",
+          "count": "18–25",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrogl.png&w=96&q=75"
+        },
+        {
+          "name": "Лазутчик",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fassassin.png&w=96&q=75"
+        },
+        {
+          "name": "Ониксовая танцовщица",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/a/a4/ZakronTheGreat.png/revision/latest/scale-to-width-down/256?cb=20251019221715&path-prefix=en"
     },
     {
@@ -2018,6 +3306,25 @@
       "background": "Девиз: «Троих Всадников Вельзевула призвал Король Стрекоз. Абигор был вторым — покровитель тактики и победы».\n\nОдин из трёх герцогов, призванных Королём Стрекоз, Абигор — настоящий демон и мастер стратегии, как в войне, так и в любви. Его последователи верят, что он способен предвидеть каждый шаг врага и обращать слабости против него.\n\nБудучи голосом разума, Абигор действует посредником между вспыльчивым Курсоном и жадным Базимом, сохраняя равновесие в служении Вельзевулу.",
       "portraitFile": "Abigor (Olden Era).png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Паразит",
+          "count": "18–25",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrick_demon.png&w=96&q=75"
+        },
+        {
+          "name": "Саранча",
+          "count": "10–14",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flocust.png&w=96&q=75"
+        },
+        {
+          "name": "Шершень",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/1/17/Abigor_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517022652&path-prefix=en"
     },
     {
@@ -2033,12 +3340,31 @@
       ],
       "specialty": {
         "name": "Устрашающий удар",
-        "description": "Его удар героя наносит +{0} базового урона и ещё +{1} за уровни героя: каждые {2}. Дополнительно уменьшает инициативу цели на {3} до конца следующего раунда.",
+        "description": "Его удар героя наносит +10 базового урона и ещё +5 за уровни героя: каждые 6. Дополнительно уменьшает инициативу цели на 1 до конца следующего раунда.",
         "icon": "https://static.wikia.nocookie.net/mightandmagic/images/e/ea/Intimidating_Strike_Hive_OE.png/revision/latest/scale-to-width-down/96?cb=20260620192501&path-prefix=en"
       },
       "background": "Девиз: «Троих всадников Вельзевула призвал Король Стрекоз. Первым был Курсон — покровитель сдержанной ярости и внутренней силы».\n\nКурсон, один из трёх герцогов, призванных Королём Стрекоз, олицетворяет ярость и внутреннюю силу. В отличие от многих демонов, он не предаётся слепой агрессии. Его сила — в контроле, его ярость — в узде. Он безропотно принимает отведённую роль, но бездействие подтачивает его терпение.\n\nСдержанный, грозный и непоколебимо верный, он — воплощение ярости, что ждёт команды. И когда Вельзевул потребует — Курсон обрушится на врагов Роя с неотвратимой мощью.",
       "portraitFile": "Curson (Olden Era).png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Паразит",
+          "count": "18–25",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrick_demon.png&w=96&q=75"
+        },
+        {
+          "name": "Саранча",
+          "count": "10–14",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flocust.png&w=96&q=75"
+        },
+        {
+          "name": "Шершень",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/2/2f/Curson_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260516042747&path-prefix=en"
     },
     {
@@ -2054,12 +3380,31 @@
       ],
       "specialty": {
         "name": "Вдохновитель",
-        "description": "Увеличивает боевой дух существ героя на {0} и даёт за каждую единицу боевого духа +{1}% к вероятности выполнения дополнительного хода. Этот бонус увеличивается на {2}% за уровни героя: каждые {3}.",
+        "description": "Увеличивает боевой дух существ героя на 1 и даёт за каждую единицу боевого духа +2% к вероятности выполнения дополнительного хода. Этот бонус увеличивается на 1% за уровни героя: каждые 4.",
         "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/4d/Rousing_Presence_Hive_OE.png/revision/latest/scale-to-width-down/96?cb=20260620192556&path-prefix=en"
       },
       "background": "Девиз: «Хорошо подвешенный язык добьётся всего — даже расположения Вельзевула».\n\nМелкий воришка и мошенник, Златоуст сам разыскал Короля Стрекоз, желая не просто выжить, а обрести силу. В обмен на верность он попросил дар сладкой речи — и получил язык, способный убедить даже тех, кто не желает слушать.\n\nВ отличие от других, он умеет управлять Песнью и мог бы вырваться из хватки Роя... но пока не видит в этом смысла.",
       "portraitFile": "Goldentongue (Olden Era).png",
       "spells": [],
+      "morale": 1,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Паразит",
+          "count": "18–25",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrick_demon.png&w=96&q=75"
+        },
+        {
+          "name": "Саранча",
+          "count": "10–14",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flocust.png&w=96&q=75"
+        },
+        {
+          "name": "Шершень",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/a/a2/Goldentongue_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517022656&path-prefix=en"
     },
     {
@@ -2081,6 +3426,25 @@
       "background": "Девиз: «У неё было полное имя. Лоринда? Лорисса? Но с тех пор, как её деревня вымерла от засухи и неурожая, у неё остался лишь радостный голод».\n\nОна была крестьянкой и жила с семьёй у самой кромки Шепчущего леса. Но магический ритуал друидов истощил их землю, и голод сделал своё дело. Отчаяние толкнуло её к запретному: она попробовала человечину. И в этот момент услышала Песнь Короля Стрекоз.\n\nОн пообещал пир, который никогда не закончится. Ло приняла его дар, отрёкшись от имени и прошлого. Теперь за ней следуют самые алчные падальщики Роя. От той, что жила и страдала, осталась только пустота — и вечный голод.",
       "portraitFile": "Lo (Olden Era).png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Саранча",
+          "count": "8–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flocust.png&w=96&q=75"
+        },
+        {
+          "name": "Саранча",
+          "count": "8–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flocust.png&w=96&q=75"
+        },
+        {
+          "name": "Саранча",
+          "count": "8–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flocust.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/c/cb/Lo_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517022649&path-prefix=en"
     },
     {
@@ -2102,6 +3466,20 @@
       "background": "Девиз: «Бывший наёмный убийца, проваливший задание — и начавший новую жизнь среди главных хищников Роя».\n\nНекогда эльф-убийца, после проваленного задания он оказался на грани смерти — и стал чем-то куда более опасным, чем простой наёмник. Король Стрекоз дал ему второй шанс: перерождение в теле гибрида, сильного и разящего, как отточенный клинок.\n\nВ отличие от прямолинейных разорителей, Вихрь сохранил и ум, и инстинкт. В нём соединились охотник и убийца — расчётливый, быстрый, безжалостный. Теперь он сражается, чтобы доказать свою ценность: неутомимый преследователь, движимый преданностью Повелителю.",
       "portraitFile": "Maelstrom (Olden Era).png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Паразит",
+          "count": "18–25",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrick_demon.png&w=96&q=75"
+        },
+        {
+          "name": "Разоритель",
+          "count": "3–4",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgodslayer.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/c/c9/Maelstrom_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260516041035&path-prefix=en"
     },
     {
@@ -2123,6 +3501,25 @@
       "background": "Девиз: «На пять шагов впереди, не оборачиваясь».\n\nНивен с самого начала не вписывалась в ритмы Шепчущего леса — её ум был слишком прямолинеен для мягкого течения Мицелия. Там, где другие чувствовали, она задавала вопросы. Где другие растворялись в потоке, она искала структуру.\n\nКогда Хор предложил ей взглянуть на мир иначе, она приняла вызов. Вместо ясности обрела многослойную сосредоточенность — научилась мыслить сразу в пяти направлениях, выстраивать стратегии и без усилий управлять армией Роя.\n\nА Лес? О нём она теперь почти не вспоминает.",
       "portraitFile": "Niev (Olden Era).png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Паразит",
+          "count": "18–25",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrick_demon.png&w=96&q=75"
+        },
+        {
+          "name": "Саранча",
+          "count": "10–14",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flocust.png&w=96&q=75"
+        },
+        {
+          "name": "Шершень",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/c/cb/Niev_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260516041032&path-prefix=en"
     },
     {
@@ -2144,6 +3541,25 @@
       "background": "Девиз: «Всех нас ждёт одна участь. Нор лишь нашёл способ сделать так, чтобы его она не стёрла. А ты?»\n\nУбунор провёл годы на войне — теряя детей, сражаясь без передышки, не зная поражений. Когда настал мир, он стал гладиатором, продолжая драться в боях, лишённых смысла, — пока тело не отказало. На пороге смерти Король Стрекоз предложил ему ещё немного времени.\n\nОн не боялся конца. Он боялся быть забыт. Теперь, возрождённый через Рой, он сражается не ради выживания, а ради памяти. Он ищет противника, достойного его последних шагов — чтобы умереть, как жил: воином.",
       "portraitFile": "Nor (Olden Era).png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Паразит",
+          "count": "18–25",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrick_demon.png&w=96&q=75"
+        },
+        {
+          "name": "Саранча",
+          "count": "10–14",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flocust.png&w=96&q=75"
+        },
+        {
+          "name": "Шершень",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/2/28/Nor_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260516041038&path-prefix=en"
     },
     {
@@ -2165,6 +3581,25 @@
       "background": "Девиз: «Она хотела лучшего для своих детей — но те отвергли её за предательство. Теперь она мать для всего Роя».\n\nТавиола, светлая эльфийка из Шепчущего леса, стремилась дать своему потомству больше, чем мог предложить Мицелий. В поисках иного пути она заключила тайный союз с насекомыми, бросив вызов воле Леса и став первой предательницей в его истории.\n\nИзгнанная, оплакивающая утрату и преданную любовь, она предстала перед Королём Стрекоз. Тави приняла силу Роя и стала Матерью не только для своих детей, но для всякого, кто был рождён из гнева, боли и надежды.",
       "portraitFile": "Tavi (Olden Era).png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Паразит",
+          "count": "14–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrick_demon.png&w=96&q=75"
+        },
+        {
+          "name": "Саранча",
+          "count": "8–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flocust.png&w=96&q=75"
+        },
+        {
+          "name": "Шершень",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/5/54/Tavi_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260516042748&path-prefix=en"
     },
     {
@@ -2186,6 +3621,15 @@
       "background": "Девиз: «Чревни — существа сложные и разумные, но редко снисходят до того, чтобы обрести личность. Этот — снизошёл».\n\nПитаясь телами и душами врагов, как и все чревни, Зоран осознал себя, после поглощения особенно ярко пылающей души, пробудившей в нём «я». Он дал себе имя — Самосотворённый.\n\nУверенный, что и другие чревни способны к пробуждению, Зоран стал воспитывать в Рою силу и независимость. Его влияние быстро возросло, и даже Король Стрекоз признал ценность его учения — по крайней мере, пока оно служит интересам Роя.",
       "portraitFile": "Zoran (Olden Era).png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Чревень",
+          "count": "2–2",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Folgoi.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/37/Zoran_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260516042746&path-prefix=en"
     },
     {
@@ -2207,6 +3651,25 @@
       "background": "Девиз: «Троих Всадников Вельзевула призвал Король Стрекоз. Базим был третьим — покровитель кристаллов и скрытых троп».\n\nОдин из трёх герцогов, призванных Королём Стрекоз, Базим — демон и верный слуга Вельзевула. Связанный с небесными символами и падающими звёздами, он владеет редкими кристаллами, о которых мечтают алхимики и маги.\n\nХотя он подчинён иерархии, дела смертных его мало волнуют — разве что в тех редких случаях, когда можно заключить выгодную сделку. Истинное воплощение хитрости и жадности.",
       "portraitFile": "Bathym (Olden Era).png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Паразит",
+          "count": "14–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrick_demon.png&w=96&q=75"
+        },
+        {
+          "name": "Саранча",
+          "count": "8–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flocust.png&w=96&q=75"
+        },
+        {
+          "name": "Шершень",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/c/c1/Bathym_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517023915&path-prefix=en"
     },
     {
@@ -2228,6 +3691,25 @@
       "background": "Девиз: «Привлечена светом возрождения, связана Его благодатью».\n\nКороль Стрекоз остаётся загадкой — даже для самых приближённых. Но одна душа помнит, кем он был прежде: целителем, отчаянно пытавшимся спасти юную Флёрину от иссушающей болезни.\nОна стала первой, кто принял дар Его Повелителя.\n\nВозрождённая в священном обличье, Флё служит герольдом и вестницей, неся надежду и привлекая новых последователей для своего друга... и для Повелителя.",
       "portraitFile": "Fleu (Olden Era).png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Паразит",
+          "count": "14–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrick_demon.png&w=96&q=75"
+        },
+        {
+          "name": "Саранча",
+          "count": "8–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flocust.png&w=96&q=75"
+        },
+        {
+          "name": "Шершень",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/6/6a/Fleu_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517023859&path-prefix=en"
     },
     {
@@ -2249,6 +3731,25 @@
       "background": "Девиз: «Гронк искал любви королев — и нашел её. Жаль, что теперь не может даже произнести своего имени».\n\nГронк Четырнадцатый, избалованный наследник гномьего клана, был обаятелен и честолюбив. Услышав Песнь, он охотно примкнул к силе, обещавшей победы, богатства — и внимание королев Роя.\n\nОн добился их расположения. И заплатил за это. Их любовь изменила его неотвратимо: волосы выпали, мышцы ослабли, кожа сморщилась, и теперь его тело больше напоминает личинку. Остался лишь разум — и имя, которое язык больше не в силах произнести.",
       "portraitFile": "Groo (Olden Era).png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Паразит",
+          "count": "14–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrick_demon.png&w=96&q=75"
+        },
+        {
+          "name": "Саранча",
+          "count": "8–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flocust.png&w=96&q=75"
+        },
+        {
+          "name": "Шершень",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/a/a2/Groo_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517031046&path-prefix=en"
     },
     {
@@ -2270,6 +3771,25 @@
       "background": "Девиз: «Насекомые, предавшие Шепчущий лес, были изгнаны. Теперь они расходуют украденную энергию во имя Роя».\n\nХарисет возник из первого предательства в Шепчущем лесу — из роя насекомых, пожирающих ману вслед за Тавиолой. Пропитанные силой, они сформировали грубое коллективное сознание, откликнувшееся на зов Короля Стрекоз.\n\nЧтобы удержать похищенную магию, им понадобилась личность. Используя обрывки знаний, вынесенных из леса, они создали облик и имя — Харисет. Сжатые в гуманоидную форму, они стали единым разумом внутри Роя. И хотя теперь могут поглощать магию без ограничений Рощи, их жажда лишь растёт.",
       "portraitFile": "Khariseth (Olden Era).png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Паразит",
+          "count": "14–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrick_demon.png&w=96&q=75"
+        },
+        {
+          "name": "Саранча",
+          "count": "8–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flocust.png&w=96&q=75"
+        },
+        {
+          "name": "Шершень",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/3f/Khariseth_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517031531&path-prefix=en"
     },
     {
@@ -2291,6 +3811,25 @@
       "background": "Девиз: «Церковь наказала её за «нескромное поведение». Теперь пусть бегут».\n\nАлейра никогда не была склонна к покорности. Отправленная Храмом в поход на нечестивых, она предпочитала карты молитвам, язвительные слова — молчанию. За дерзость её заточили, вручив вязальную иглу для «праведной» работы.\n\nНо у неё были другие планы. Игла оказалась полезнее в шее монахини, чем в пряже. В бегстве она услышала Хор — и приняла дар: иглу, способную пронзить что угодно. Теперь Лейра плетёт свою месть. Стежок за стежком.",
       "portraitFile": "Leira (Olden Era).png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Шершень",
+          "count": "3–5",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
+        },
+        {
+          "name": "Шершень",
+          "count": "3–5",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
+        },
+        {
+          "name": "Шершень",
+          "count": "3–5",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/0/06/Leira_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517031041&path-prefix=en"
     },
     {
@@ -2317,6 +3856,25 @@
           "icon": "https://static.wikia.nocookie.net/mightandmagic/images/8/8d/Spell_Haste_OE.png/revision/latest/scale-to-width-down/96?cb=20251027213451&path-prefix=en"
         }
       ],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Паразит",
+          "count": "14–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrick_demon.png&w=96&q=75"
+        },
+        {
+          "name": "Саранча",
+          "count": "8–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flocust.png&w=96&q=75"
+        },
+        {
+          "name": "Шершень",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/9/93/Mila_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517031046&path-prefix=en"
     },
     {
@@ -2332,7 +3890,7 @@
       ],
       "specialty": {
         "name": "И тут, и там",
-        "description": "Владеет заклинанием «Искусный скачок». Эту версию заклинания можно применять на существ противника. Стоимость использования этого заклинания снижена на {0} маны за уровни героя: каждые {1}.",
+        "description": "Владеет заклинанием «Искусный скачок». Эту версию заклинания можно применять на существ противника. Стоимость использования этого заклинания снижена на 1 ману за уровни героя: каждые 2.",
         "icon": "https://static.wikia.nocookie.net/mightandmagic/images/8/80/Here_and_There_Hive_OE.png/revision/latest/scale-to-width-down/96?cb=20260620195549&path-prefix=en"
       },
       "background": "Девиз: «Соглашение с дьяволом — не узы слуги».\n\nОриакс — могущественная союзница Роя, но не его подданная. Как и сам Вельзевул, она принадлежит к дьяволам, о которых слагают древние легенды. Овладев искусством переходов между измерениями, Ориакс пришла в этот мир на своих условиях, исказив ритуал призыва, совершённый безрассудным магом.\n\nС тех пор она плетёт тонкую сеть интриг в Джадаме и за его пределами — то служа интересам Роя, то готовясь перехватить миссию Вельзевула, если тот проявит слабость.",
@@ -2341,6 +3899,25 @@
         {
           "name": "Искусный скачок",
           "icon": "https://static.wikia.nocookie.net/mightandmagic/images/3/37/Spell_Blink_OE.png/revision/latest/scale-to-width-down/96?cb=20251027212001&path-prefix=en"
+        }
+      ],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Паразит",
+          "count": "14–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrick_demon.png&w=96&q=75"
+        },
+        {
+          "name": "Саранча",
+          "count": "8–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flocust.png&w=96&q=75"
+        },
+        {
+          "name": "Шершень",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
         }
       ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/a/a3/Oriax_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517031528&path-prefix=en"
@@ -2358,12 +3935,31 @@
       ],
       "specialty": {
         "name": "Кусачие блохи",
-        "description": "Даёт +{0} к скорости всех существ в её армии и ещё +{1} за уровни героя: каждые {2}.",
+        "description": "Даёт +1 к скорости всех существ в её армии и ещё +1 за уровни героя: каждые 8.",
         "icon": "https://static.wikia.nocookie.net/mightandmagic/images/d/db/Flea_Bites_Hive_OE.png/revision/latest/scale-to-width-down/96?cb=20260620193236&path-prefix=en"
       },
       "background": "Девиз: «От нищеты к ярости — её рой не знает покоя».\n\nДля многих Воронов Берег — город новых возможностей. Для Вистари он был лишь сетью сточных канав. Борясь за выживание, она копалась в грязи — пока Король Стрекоз не предложил ей покой.\n\nНо вместо обретения богатства она избавилась от боли. Блохи и клопы, когда-то невыносимые вредители, стали её союзниками, проникая к врагам и сводя их с ума. Теперь известная как Нищенка, она ведёт за собой безжалостный рой. Их нескончаемые укусы не только изматывают противников, но и гонят её армию вперёд.",
       "portraitFile": "Pauper (Olden Era).png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Паразит",
+          "count": "18–25",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrick_demon.png&w=96&q=75"
+        },
+        {
+          "name": "Саранча",
+          "count": "10–14",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flocust.png&w=96&q=75"
+        },
+        {
+          "name": "Шершень",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/e/ea/Pauper_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517031530&path-prefix=en"
     },
     {
@@ -2379,12 +3975,31 @@
       ],
       "specialty": {
         "name": "Сопротивляется стихиям",
-        "description": "Неуязвим для отрицательных эффектов в бою и на карте приключений. Существа в его армии получают –{0}% магического урона и ещё –{1}% за уровни героя: каждые {2}.",
+        "description": "Неуязвим для отрицательных эффектов в бою и на карте приключений. Существа в его армии получают –10% магического урона и ещё –2% за уровни героя: каждые 3.",
         "icon": "https://static.wikia.nocookie.net/mightandmagic/images/b/b1/Resistant_to_Elements_Hive_OE.png/revision/latest/scale-to-width-down/96?cb=20260620195628&path-prefix=en"
       },
       "background": "Девиз: «Лишённый чести и рогов. Изгнанный из Альвара вместе с братом. Но Вельзевул предложил ему новую семью — и признание».\n\nПосле заключения Альварского пакта любые подземные раскопки требовали особого разрешения. Мардит нарушил этот закон, опозорил свой клан — и был лишён рогов. Его младшая дочь исчезла без следа, а сыновья ответили на позор каждый по-своему.\n\nМладший, Рамман, страстно стремился вернуть утраченную гордость. Услышав зов Вельзевула, он стал Зирром и примкнул к Рою, выполняя самые опасные поручения. Но чем дольше он служит, тем дальше искупление ускользает от него.",
       "portraitFile": "Xirr (Olden Era).png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Паразит",
+          "count": "14–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrick_demon.png&w=96&q=75"
+        },
+        {
+          "name": "Саранча",
+          "count": "8–12",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flocust.png&w=96&q=75"
+        },
+        {
+          "name": "Шершень",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/9/95/Xirr_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517023915&path-prefix=en"
     },
     {
@@ -2410,6 +4025,25 @@
       "background": "Девиз: «С ледяными рогами и пылающим гневом он шествует там, куда другие боятся ступить».\n\nПосле заключения Альварского пакта любые подземные раскопки требовали особого разрешения. Мардит нарушил этот закон, опозорил свой клан — и был лишён рогов. Его младшая дочь исчезла без следа, а сыновья ответили на позор каждый по-своему.\n\nСтарший, Мардит, отрёкся от отца, от его имени, от традиций. Поглощённый яростью, он овладел ледяной магией, выковал рога из Чернольда и продолжил поиски истин, к которым стремился его отец, уже под новым именем — Чернорог.",
       "portraitFile": "Blackhorn.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Ра’шотх",
+          "count": "15–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flesser_eldritch.png&w=96&q=75"
+        },
+        {
+          "name": "Культист",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Funfrozen_cultist.png&w=96&q=75"
+        },
+        {
+          "name": "Наездник на ага’шотхе",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/b/b3/Blackhorn.png/revision/latest/scale-to-width-down/256?cb=20251019221954&path-prefix=en"
     },
     {
@@ -2435,6 +4069,20 @@
       "background": "Девиз: «Лишь повиновение и контроль удержат истинную силу».\n\nЖелезный Господин остаётся тайной. Личность его сокрыта, природа — неведома: смертный ли он, рождённый Бездной, или сама Бездна обрела в нём облик. Его присутствие давит, словно глухой набат, притягивая к себе самых смелых членов Раскола.\n\nТе, кто ещё сопротивляется безумию, ищут его власти сами. Одни шепчут о проклятом гипнозе, другие — о древнем инстинкте подчинения, вспыхнувшем в их крови. Но итог всегда один: пред Железным Господином склоняются без борьбы.",
       "portraitFile": "Iron Master.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Ра’шотх",
+          "count": "15–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flesser_eldritch.png&w=96&q=75"
+        },
+        {
+          "name": "Конкубина",
+          "count": "3–4",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fsuccubus.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/b/b0/Iron_Master.png/revision/latest/scale-to-width-down/256?cb=20251017192137&path-prefix=en"
     },
     {
@@ -2460,6 +4108,25 @@
       "background": "Девиз: «В мире, где каждый ищет могущества в Разломе, куда сильнее тот, кто остаётся от него свободным».\n\nЯнхей борется за право сохранить свою индивидуальность, несмотря на притяжение Бездны. Он присоединился к Расколу не только ради борьбы с Роем, но и чтобы построить будущее, свободное от власти самой Бездны.\n\nИскатель приключений и оппортунист, он ищет единомышленников среди эльфов, которые не желают становиться марионетками, — полный решимости проложить свой собственный путь сквозь хаос.",
       "portraitFile": "Jänhei.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Культист",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Funfrozen_cultist.png&w=96&q=75"
+        },
+        {
+          "name": "Культист",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Funfrozen_cultist.png&w=96&q=75"
+        },
+        {
+          "name": "Культист",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Funfrozen_cultist.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/c/cb/J%C3%A4nhei.png/revision/latest/scale-to-width-down/256?cb=20251019222201&path-prefix=en"
     },
     {
@@ -2481,6 +4148,25 @@
       "background": "Девиз: ««Вхерётхмараш матхаш тхёвиш сош». Мы навеки собратья в узах холодной крови».\n\nКогда первая суровая зима сломила кавалерию Раскола, не способную выжить под пронзающим морозом, Мара Матха предложил иной путь. Он сотворил ритуал, связывающий всадников с ага’шотхами — слизнями из Разлома, не знающими ни холода, ни страха.\n\nРазделив свой разум и позволив его части навеки затеряться в Бездне, он объединил свои инстинкты с инстинктами ага’шотха. Это превращение изменило его навсегда, и он отринул своё прежнее имя, приняв титул «Кровного брата».",
       "portraitFile": "MaraMatha.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Наездник на ага’шотхе",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
+        },
+        {
+          "name": "Наездник на ага’шотхе",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
+        },
+        {
+          "name": "Наездник на ага’шотхе",
+          "count": "4–6",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/b/b8/MaraMatha.png/revision/latest/scale-to-width-down/256?cb=20251019222350&path-prefix=en"
     },
     {
@@ -2506,6 +4192,25 @@
       "background": "Девиз: «Политика — всего лишь долгая партия в шахматы. К счастью, Глиард оказался достойным противником».\n\nМатастала не до конца приняла Бездну — ей куда ближе идея равновесия. Она присоединилась к Расколу не по убеждению, а чтобы быть в нём редким голосом разума.\n\nХолодная, расчётливая и блистательная, она советует тем, кто всё ещё способен слушать. Даже в хаосе Раскола Матастала находит, чем развлечься: её шахматные партии с Глиардом длятся целую вечность, а их вражда лишь обостряет умы обоих.",
       "portraitFile": "MatastalaTheWhite.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Ра’шотх",
+          "count": "15–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flesser_eldritch.png&w=96&q=75"
+        },
+        {
+          "name": "Культист",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Funfrozen_cultist.png&w=96&q=75"
+        },
+        {
+          "name": "Наездник на ага’шотхе",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/1/1b/MatastalaTheWhite.png/revision/latest/scale-to-width-down/256?cb=20251017161223&path-prefix=en"
     },
     {
@@ -2531,6 +4236,25 @@
       "background": "Девиз: «Её преступление не исправить, но можно избавиться от вины и посвятить себя новому делу, которое всех спасёт».\n\nКогда-то стражница гарнизона, Нигиль не справилась со своими обязанностями и позволила некромантам нанести сокрушительный удар. Пока её товарищи погибали в бою, она спаслась бегством. Терзаемая виной, она услышала голос Короля Стрекоз, зовущий её примкнуть к Хору. Отчаянно сопротивляясь, она обрезала волосы и отказалась от своего имени, став «ничем».\n\nТеперь Нигиль сражается за тех, кто борется с демонами — как внутренними, так и внешними. Прошлое не изменить, но она верит: искупление возможно.",
       "portraitFile": "Nihil.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Ра’шотх",
+          "count": "15–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flesser_eldritch.png&w=96&q=75"
+        },
+        {
+          "name": "Культист",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Funfrozen_cultist.png&w=96&q=75"
+        },
+        {
+          "name": "Наездник на ага’шотхе",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/1/1b/Nihil.png/revision/latest/scale-to-width-down/256?cb=20251019222826&path-prefix=en"
     },
     {
@@ -2556,6 +4280,25 @@
       "background": "Девиз: «Он ни разу не пожалел о цене, заплаченной за то, чтобы отвоевать единственный аванпост».\n\nЭльфы Раскола искали новые пути ведения войны, включая передачу магической энергии через сердце призывателя. Тхо добровольно стал таким «оружием»: разрушил вражеский бастион, но погиб при этом. Его жертва принесла ему уважение — достаточно, чтобы его воскресили с помощью изменённого ритуала некромантов.\n\nВместо сердца ему вживили алхимический аппарат. Как результат, его душа застряла между жизнью и смертью, навечно заключённая в питаемом ртутью теле.",
       "portraitFile": "MartyrTho.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Ра’шотх",
+          "count": "15–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flesser_eldritch.png&w=96&q=75"
+        },
+        {
+          "name": "Культист",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Funfrozen_cultist.png&w=96&q=75"
+        },
+        {
+          "name": "Наездник на ага’шотхе",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/37/MartyrTho.png/revision/latest/scale-to-width-down/256?cb=20251019222622&path-prefix=en"
     },
     {
@@ -2581,6 +4324,25 @@
       "background": "Девиз: «Ау? Ау? Ау? Кто там? Эй? Ау?».\n\nКак и в случае с остальными подменышами-оборотнями из Бездны, происхождение Урго остаётся загадкой. В отличие от других подменышей, Урго испытывает глубокое любопытство к жизни смертных и стремится найти своё место среди жителей городов Раскола.\n\nПодменыши размножаются почкованием, что даёт Урго возможность создавать аватары — иногда без должного контроля. Каждый аватар, хранящий часть сущности Урго, становится живым напоминанием о Бездне, которой так или иначе принадлежат все оборотни.",
       "portraitFile": "Changeling Urgo.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Ра’шотх",
+          "count": "15–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flesser_eldritch.png&w=96&q=75"
+        },
+        {
+          "name": "Культист",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Funfrozen_cultist.png&w=96&q=75"
+        },
+        {
+          "name": "Наездник на ага’шотхе",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/7/76/Changeling_Urgo.png/revision/latest/scale-to-width-down/256?cb=20251017192313&path-prefix=en"
     },
     {
@@ -2606,11 +4368,30 @@
       "background": "Девиз: «Мы ведь открыли Разлом не для того, чтобы сидеть с кислыми минами?!»\n\nВальха толкала себя к краю Разлома — к самым глубинам Бездны, пока её тело и разум почти не были поглощены. Вынужденная разорвать эту связь, она наметила новую цель — Хель’Гхат, покинувшую Альвар ради возведения крепости среди ледяных пустошей.\n\nСо стороны кажется, будто Хель’Гхат просто терпит Вальху, но на деле их связь куда крепче. Каждая видит в другой силу, которую не способна подчинить. Хель’Гхат — неприступная стена, а Вальха, не знающая уступок, вновь и вновь пытается её покорить.",
       "portraitFile": "Walkha.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Ра’шотх",
+          "count": "15–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flesser_eldritch.png&w=96&q=75"
+        },
+        {
+          "name": "Культист",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Funfrozen_cultist.png&w=96&q=75"
+        },
+        {
+          "name": "Наездник на ага’шотхе",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/3d/Walkha.png/revision/latest/scale-to-width-down/256?cb=20251017161404&path-prefix=en"
     },
     {
       "id": "dhuvri",
-      "name": "Дхюрви",
+      "name": "Дхюври",
       "castle": "schism",
       "class": "riftspeaker",
       "startingSkills": [
@@ -2627,6 +4408,25 @@
       "background": "Дхюрви всегда страдала от отсутствия цели, разочарованная низменными устремлениями смертных. Её приход в Раскол был неизбежен. Там она обрела не только силу — она встретила запредельный, чуждый разум.\n\nПриняв это откровение, Дхюрви посвятила себя шотам: она проводит ритуалы и чувствует, как их замысел течёт сквозь неё. Для неё их цели превосходят любые устремления смертных, и она следует их воле беспрекословно.",
       "portraitFile": "Dhüvri.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Ра’шотх",
+          "count": "15–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flesser_eldritch.png&w=96&q=75"
+        },
+        {
+          "name": "Культист",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Funfrozen_cultist.png&w=96&q=75"
+        },
+        {
+          "name": "Наездник на ага’шотхе",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/a/a3/Dh%C3%BCvri.png/revision/latest/scale-to-width-down/256?cb=20251019223634&path-prefix=en"
     },
     {
@@ -2652,6 +4452,25 @@
       "background": "Девиз: «Когда мы заглядываем в Бездну, она порой выпускает владеющих телепатией существ, почти напоминающих смертных. Может, так она смотрит на нас в ответ?»\n\nИногда из Разлома появляются существа, пугающе напоминающие смертных. Они говорят, наблюдают, даже будто бы сочувствуют — и это порождает опасную иллюзию: будто их можно понять, будто им можно доверять.\nНо их намерения остаются неизвестными. Быть может, они — лишь отражения чужого разума, взгляда, обращённого из-за грани. А вера в них может обернуться последствиями, которых никто не в силах предугадать.",
       "portraitFile": "TheEyeCollective.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Ра’шотх",
+          "count": "15–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flesser_eldritch.png&w=96&q=75"
+        },
+        {
+          "name": "Великий шотх",
+          "count": "2–3",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Feldritch_flyer.png&w=96&q=75"
+        },
+        {
+          "name": "Великий шотх",
+          "count": "2–3",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Feldritch_flyer.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/33/TheEyeCollective.png/revision/latest/scale-to-width-down/256?cb=20251019223811&path-prefix=en"
     },
     {
@@ -2677,6 +4496,25 @@
       "background": "Девиз: «Он родился слабым и незаметным. Единственный, кто принял его — друг, которого он предал ради одобрения других. Но предателей не принимают ни друзья, ни толпа».\n\nГреллех родился слабым и уродливым — в обществе, где таких презирают. Единственным, кто принял его, был Телларис — друг и наставник. Он помог Греллеху вступить в городскую гвардию, но тот так и не смог избавиться от чувства, что живёт в чьей-то тени. Стремясь к признанию, он вступил в заговор против друга.\n\nВ последний миг он дрогнул и позволил Телларису бежать. С тех пор Греллеха считают предателем все. Ожесточённый и гонимый виной перед единственным другом, он остался ни с чем.",
       "portraitFile": "GrellekhTheBetrayer.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Ра’шотх",
+          "count": "15–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flesser_eldritch.png&w=96&q=75"
+        },
+        {
+          "name": "Культист",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Funfrozen_cultist.png&w=96&q=75"
+        },
+        {
+          "name": "Наездник на ага’шотхе",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/c/c2/GrellekhTheBetrayer.png/revision/latest/scale-to-width-down/256?cb=20251019224028&path-prefix=en"
     },
     {
@@ -2702,6 +4540,25 @@
       "background": "Девиз: «Холодна, как звёзды, и непостяжима, как сама Бездна».\n\nХель’Гхат всегда славилась своим ледяным безразличием, но даже оно померкло перед взглядом в Бездну. Увидев её безбрежную и бесчувственную тьму, она познала космос, лишённый тепла, и решила стать его отражением.\n\nХолодная и отстранённая, Хельг’Гхат стремилась разорвать все земные узы — стать такой же далёкой, как звёзды, и такой же безмолвной, как ледяная пустота Разлома. Безумие Бездны принимает множество форм, и для неё оно обернулось путём вечного льда и тишины.",
       "portraitFile": "Icequeen HelGhat.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Ра’шотх",
+          "count": "15–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flesser_eldritch.png&w=96&q=75"
+        },
+        {
+          "name": "Культист",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Funfrozen_cultist.png&w=96&q=75"
+        },
+        {
+          "name": "Наездник на ага’шотхе",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/32/Icequeen_HelGhat.png/revision/latest/scale-to-width-down/256?cb=20251017191903&path-prefix=en"
     },
     {
@@ -2732,6 +4589,25 @@
           "icon": "https://static.wikia.nocookie.net/mightandmagic/images/3/31/Spell_Umbral_Grip_OE.png/revision/latest/scale-to-width-down/96?cb=20251028020334&path-prefix=en"
         }
       ],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Ра’шотх",
+          "count": "15–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flesser_eldritch.png&w=96&q=75"
+        },
+        {
+          "name": "Культист",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Funfrozen_cultist.png&w=96&q=75"
+        },
+        {
+          "name": "Наездник на ага’шотхе",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/0/04/SisterKeiri.png/revision/latest/scale-to-width-down/256?cb=20251019224444&path-prefix=en"
     },
     {
@@ -2757,6 +4633,25 @@
       "background": "Девиз: «Почуяла руду — стала копать. Почуяла чернила — научилась читать. Почуяла ра’шотхов — научилась призывать».\n\nКвинри бросила вызов обстоятельствам: без книг и учителей она нашла путь к знанию. Настроившись на землю и металл, она постигла искусство чтения, словно слышала шёпот чернил сквозь пергамент.\n\nКогда грянул Раскол, Квинри покинула Альвар, чтобы последовать за зовом Разлома. Теперь она совершенствует своё мастерство в священной грамоте и призыве, сливая язык ра’шотхов с тканью реальности. Её дар больше не ограничен земным — он стал проводником в миры за гранью.",
       "portraitFile": "Kwinri.png",
       "spells": [],
+      "morale": 1,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Ра’шотх",
+          "count": "12–16",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flesser_eldritch.png&w=96&q=75"
+        },
+        {
+          "name": "Ра’шотх",
+          "count": "12–16",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flesser_eldritch.png&w=96&q=75"
+        },
+        {
+          "name": "Ра’шотх",
+          "count": "12–16",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flesser_eldritch.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/6/6c/Kwinri.png/revision/latest/scale-to-width-down/256?cb=20251017191733&path-prefix=en"
     },
     {
@@ -2787,6 +4682,25 @@
           "icon": "https://static.wikia.nocookie.net/mightandmagic/images/5/5b/Spell_Carapace_OE.png/revision/latest/scale-to-width-down/96?cb=20251027212047&path-prefix=en"
         }
       ],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Ра’шотх",
+          "count": "15–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flesser_eldritch.png&w=96&q=75"
+        },
+        {
+          "name": "Культист",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Funfrozen_cultist.png&w=96&q=75"
+        },
+        {
+          "name": "Наездник на ага’шотхе",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/39/RaDavok.png/revision/latest/scale-to-width-down/256?cb=20251019224254&path-prefix=en"
     },
     {
@@ -2812,6 +4726,25 @@
       "background": "Девиз: «Он смотрит на звёзды — и они шепчут ему в ответ».\n\nМаги Раскола верят, что в звёздном свете скрыта древняя магия. Но лишь Тёлхет способен черпать её напрямую. После открытия Разлома он ощутил связь с небесами — видел звёзды, слышал их зов.\n\nЭта связь питает его силу: он читает заклинания по звёздам, словно по священному тексту, и вызывает их неукротимую энергию. Быть может, внутри него горит его собственная звезда.",
       "portraitFile": "Tōlketh.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Ра’шотх",
+          "count": "15–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flesser_eldritch.png&w=96&q=75"
+        },
+        {
+          "name": "Культист",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Funfrozen_cultist.png&w=96&q=75"
+        },
+        {
+          "name": "Наездник на ага’шотхе",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/0/00/T%C5%8Dlketh.png/revision/latest/scale-to-width-down/256?cb=20251019224717&path-prefix=en"
     },
     {
@@ -2837,6 +4770,25 @@
       "background": "Девиз: «Он видит слишком много. Он устал. Но глаза его больше не знают сна».\n\nКак и многие изгои, Улькутх черпал силу из Разлома и обрёл Истинное Зрение — дар, исказивший его тело множеством глаз, ни один из которых не закрывается.\n\nОн мечтает о покое, но не может позволить себе забыться. Бесконечный поток видений лишил его сна, но не смысла. Он продолжает идти, служа другим, потому что даже через бесконечность глаз он не видит иного пути.",
       "portraitFile": "Ulkuth.png",
       "spells": [],
+      "morale": 0,
+      "luck": 0,
+      "army": [
+        {
+          "name": "Ра’шотх",
+          "count": "15–20",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flesser_eldritch.png&w=96&q=75"
+        },
+        {
+          "name": "Культист",
+          "count": "8–11",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Funfrozen_cultist.png&w=96&q=75"
+        },
+        {
+          "name": "Наездник на ага’шотхе",
+          "count": "5–7",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
+        }
+      ],
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/b/bd/Ulkuth.png/revision/latest/scale-to-width-down/256?cb=20251019224913&path-prefix=en"
     }
   ]

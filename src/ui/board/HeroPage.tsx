@@ -32,7 +32,7 @@ export const HeroPage = ({ hero, heroClass, castle, board, phase, boardHref, cas
         <p className="page-kind">
           {heroClass.name}, <a href={castleHref}>{castle.name}</a>
         </p>
-        <StatLine stats={heroClass.stats} />
+        <StatLine stats={heroClass.stats} spirit={hero} />
         <HeroFacts hero={hero} />
         <PriceSection
           title="Цена героя"

@@ -6,6 +6,8 @@ Portraits are linked from the wiki's image host, which refuses downloads by scri
 A picture in public/portraits/, named by hero id (aeos.png) or as the wiki names it
 (AeosTheExalted.png), is used instead of the link once this is run again.
 Text on the wiki is CC BY-SA; portraits are the game publisher's art.
+Starting armies, with creature pictures linked at small size, come from heroes-olden-era.com's
+Russian hero list, which holds every hero's army in one page.
 """
 
 import difflib
@@ -22,6 +24,36 @@ RUSSIAN = "https://mightandmagic.fandom.com/ru/api.php"
 PORTRAIT_TYPES = (".webp", ".png", ".jpg")
 PORTRAIT_WIDTH = 256
 ICON_WIDTH = 96
+HERO_LIST = "https://heroes-olden-era.com/ru/heroes"
+HERO_SITE = "https://heroes-olden-era.com"
+CREATURE_WIDTH = 96
+# Heroes heroes-olden-era.com names differently from the wiki's Russian pages.
+ARMY_NAMES = {"Букет глаз": "Сонм Очей"}
+# Starting skills that raise morale or luck: +1 per skill level, from 0 otherwise.
+MORALE_SKILL = "Лидерство"
+LUCK_SKILL = "Удача"
+# Specialty texts whose Russian page left the game's {0} placeholders unfilled, with the numbers from the English page.
+SPECIALTY_TEXTS = {
+    "goldentongue": "Увеличивает боевой дух существ героя на 1 и даёт за каждую единицу боевого духа +2% к вероятности"
+    " выполнения дополнительного хода. Этот бонус увеличивается на 1% за уровни героя: каждые 4.",
+    "gorel-spearhead": "Существа в его армии наносят +10% урона обычными атаками и ещё +1% за уровни героя: каждые 2."
+    " Кроме того, они наносят +1% урона в дальнем бою и на расстоянии за уровни героя: каждые 2.",
+    "curson": "Его удар героя наносит +10 базового урона и ещё +5 за уровни героя: каждые 6."
+    " Дополнительно уменьшает инициативу цели на 1 до конца следующего раунда.",
+    "oriax": "Владеет заклинанием «Искусный скачок». Эту версию заклинания можно применять на существ противника."
+    " Стоимость использования этого заклинания снижена на 1 ману за уровни героя: каждые 2.",
+    "pauper": "Даёт +1 к скорости всех существ в её армии и ещё +1 за уровни героя: каждые 8.",
+    "xirr": "Неуязвим для отрицательных эффектов в бою и на карте приключений. Существа в его армии получают –10%"
+    " магического урона и ещё –2% за уровни героя: каждые 3.",
+}
+# Specialties that add a flat amount to the morale or luck of the hero's army, by hero id, as their texts say.
+SPECIALTY_SPIRIT = {
+    "aeos": {"morale": 1},
+    "goldentongue": {"morale": 1},
+    "valentina": {"morale": 1, "luck": 1},
+    "octavia": {"luck": 1},
+    "rhea": {"luck": 1},
+}
 
 # Castles in the game's own order; each has one might class and one magic class.
 CASTLES = [
@@ -75,6 +107,56 @@ def call(api, **params):
     request = urllib.request.Request(f"{api}?{query}", headers={"User-Agent": "roster-import/1.0"})
     with urllib.request.urlopen(request, timeout=60) as response:
         return json.load(response)
+
+
+def fetched_text(url):
+    request = urllib.request.Request(url, headers={"User-Agent": "roster-import/1.0"})
+    with urllib.request.urlopen(request, timeout=60) as response:
+        return response.read().decode("utf-8")
+
+
+def page_payload(html):
+    """The data a Next.js page streams to the browser, as one string."""
+    pieces = re.findall(r'self\.__next_f\.push\(\[1,"((?:[^"\\]|\\.)*)"\]\)', html)
+    return "".join(json.loads(f'"{piece}"') for piece in pieces)
+
+
+def json_array_at(text, start):
+    """The JSON array that opens at text[start]."""
+    depth = 0
+    for end in range(start, len(text)):
+        depth += {"[": 1, "]": -1}.get(text[end], 0)
+        if depth == 0:
+            return json.loads(text[start : end + 1])
+    raise ValueError("unclosed array")
+
+
+def creature_picture(path):
+    query = urllib.parse.urlencode({"url": path, "w": CREATURE_WIDTH, "q": 75})
+    return f"{HERO_SITE}/_next/image?{query}" if path else None
+
+
+def name_key(name):
+    """A hero's name with case, ё and punctuation set aside, as the two sites spell them differently."""
+    return re.sub(r"[^а-яa-z0-9]", "", name.lower().replace("ё", "е"))
+
+
+def starting_armies():
+    """Each hero's starting army, keyed by the hero's Russian name as name_key spells it."""
+    payload = page_payload(fetched_text(HERO_LIST))
+    armies = {}
+    for hero in re.finditer(r'\{"id":"[^"]*","slug":"[^"]+","name":"([^"]+)","href":"[^"]+"', payload):
+        army = json_array_at(payload, payload.index("[", payload.index('"startingArmy":', hero.start())))
+        armies.setdefault(name_key(hero.group(1)), [
+            {"name": troop["name"], "count": troop["count"].replace(" - ", "–"), "icon": creature_picture(troop.get("imageSrc"))}
+            for troop in army
+        ])
+    return armies
+
+
+def starting_spirit(hero, skill, kind):
+    from_skills = sum(int(known["level"]) for known in hero["startingSkills"] if known["name"] == skill)
+    return from_skills + SPECIALTY_SPIRIT.get(hero["id"], {}).get(kind, 0)
 
 
 def chunks(items, size):
@@ -296,6 +378,7 @@ def main(root):
     portraits = root / "public" / "portraits"
     linked = linked_images([hero["portraitFile"] for hero in heroes if hero["portraitFile"]], PORTRAIT_WIDTH)
     icons = spell_icons()
+    armies = starting_armies()
 
     def translated_hero(hero):
         page = from_russian_page(russian_texts.get(russian.get(titles[hero["id"]])))
@@ -310,7 +393,10 @@ def main(root):
 
     def shown_specialty(hero):
         icon = specialty_icons.get((hero["specialtyFile"] or "").replace("_", " "))
-        return {**hero["specialty"], "icon": icon} if hero["specialty"] else None
+        if not hero["specialty"]:
+            return None
+        described = SPECIALTY_TEXTS.get(hero["id"], hero["specialty"]["description"])
+        return {**hero["specialty"], "description": described, "icon": icon}
 
     def shown(translated):
         hero = translated
@@ -321,17 +407,21 @@ def main(root):
             "specialty": shown_specialty(translated),
             "startingSkills": [shown_skill(skill, skill_icons) for skill in translated["startingSkills"]],
             "spells": spells(translated, icons),
+            "morale": starting_spirit(translated, MORALE_SKILL, "morale"),
+            "luck": starting_spirit(translated, LUCK_SKILL, "luck"),
+            "army": armies.get(name_key(ARMY_NAMES.get(translated["name"], translated["name"])), []),
             "portrait": portrait,
         }
 
     roster = {
-        "source": "https://mightandmagic.fandom.com (text CC BY-SA)",
+        "source": "https://mightandmagic.fandom.com (text CC BY-SA); starting armies: https://heroes-olden-era.com",
         "castles": [{"id": castle_id, "name": name} for castle_id, name, _ in CASTLES],
         "classes": classes,
         "heroes": [shown(hero) for hero in translated_heroes],
     }
     (root / "src" / "game" / "roster.json").write_text(json.dumps(roster, ensure_ascii=False, indent=2) + "\n")
     print(f"{len(roster['heroes'])} heroes, {sum(1 for hero in roster['heroes'] if hero['portrait'])} portraits")
+    print("no starting army:", [hero["name"] for hero in roster["heroes"] if not hero["army"]])
 
 
 if __name__ == "__main__":
