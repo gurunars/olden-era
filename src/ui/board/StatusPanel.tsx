@@ -1,10 +1,8 @@
 import type { Board } from "../../bargain/board";
 import type { Breach, Phase } from "../../bargain/phase";
-import { spent } from "../../bargain/prices";
 import type { Settlement } from "../../bargain/settlement";
 import { findHero, type Roster } from "../../game/roster";
 import { gold } from "../leaf/gold";
-import { Meter } from "../leaf/Meter";
 
 interface Props {
   readonly roster: Roster;
@@ -49,7 +47,6 @@ export const StatusPanel = ({ roster, board, phase }: Props) => {
               цена героя вместе с ценой замка. Соперник ничего не увидит, пока вы оба не зафиксируете цены кнопкой ✓ внизу. {phase.opponentLocked && <strong>Соперник уже зафиксировал цены.</strong>}
             </p>
           </div>
-          <Meter label="Бюджет штрафов" used={spent(board.draft, board.terms)} limit={board.terms.budget} />
         </section>
       );
     case "awaitingPrices":

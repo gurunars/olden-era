@@ -1,8 +1,9 @@
 import { useState } from "react";
 import type { Board } from "../../bargain/board";
 import type { Phase } from "../../bargain/phase";
-import { charge, priceOf, withinBudget, type Target } from "../../bargain/prices";
+import { charge, priceOf, spent, withinBudget, type Target } from "../../bargain/prices";
 import { findCastle, findClass, type Hero, type Roster } from "../../game/roster";
+import { Meter } from "../leaf/Meter";
 import type { Anchor } from "../leaf/Tooltip";
 import { CastleColumn, type ClassGroup } from "./CastleColumn";
 import type { Mark } from "./HeroTile";
@@ -56,9 +57,15 @@ export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, href
         <a href="#/" className="home-link">
           Olden Era: торг
         </a>
-        <span className={opponentOnline ? "presence presence-on" : "presence"} role="status">
-          <span className="presence-text">{opponentOnline ? "Соперник на связи" : "Соперник не на связи"}</span>
-        </span>
+        {(phase.kind === "pricing" || phase.kind === "awaitingPrices") && (
+          <Meter label="Бюджет" used={spent(board.draft, board.terms)} limit={board.terms.budget} />
+        )}
+        <span
+          className={opponentOnline ? "presence presence-on" : "presence"}
+          role="status"
+          title={opponentOnline ? "Соперник на связи" : "Соперник не на связи"}
+          aria-label={opponentOnline ? "Соперник на связи" : "Соперник не на связи"}
+        />
         <button
           type="button"
           className="action"

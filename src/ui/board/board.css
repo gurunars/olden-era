@@ -34,27 +34,20 @@
 
 .presence {
   flex: none;
-  white-space: nowrap;
-  font-size: 0.85rem;
-  color: var(--muted);
-}
-
-.presence::before {
-  content: "";
-  display: inline-block;
-  width: 0.6em;
-  height: 0.6em;
-  margin-right: 0.4em;
+  width: 0.7rem;
+  height: 0.7rem;
   border-radius: 50%;
-  background: var(--muted);
+  background: var(--line);
 }
 
 .presence-on {
-  color: var(--gain);
+  background: var(--gain);
+  box-shadow: 0 0 6px var(--gain);
 }
 
-.presence-on::before {
-  background: var(--gain);
+.board-head .meter {
+  flex: 0 1 13rem;
+  min-width: 8rem;
 }
 
 .status {
@@ -513,8 +506,8 @@
     gap: 0.6rem;
   }
 
-  .presence {
-    font-size: 0.78rem;
+  .board-head .meter .meter-text > span:first-child {
+    display: none;
   }
 }
 
