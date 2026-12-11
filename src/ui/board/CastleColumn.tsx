@@ -31,10 +31,12 @@ export const CastleColumn = ({ castle, groups, castleHref, castleAmount, heroHre
     </a>
     {groups.map(({ heroClass, heroes }) => (
       <div key={heroClass.id} className="class-group">
-        <h3>
-          {kinds[heroClass.kind]} <span>{heroClass.name}</span>
-        </h3>
-        <StatLine stats={heroClass.stats} />
+        <div className="class-title">
+          <h3>
+            {kinds[heroClass.kind]} <span>{heroClass.name}</span>
+          </h3>
+          <StatLine stats={heroClass.stats} />
+        </div>
         <ul className="heroes">
           {heroes.map((hero) => (
             <li key={hero.id}>

@@ -1,24 +1,40 @@
 .board {
-  padding: 1rem;
+  --bar: 3.25rem;
+  --castle-bar: 2.75rem;
+  padding: 0 1rem 6rem;
   display: grid;
   gap: 1rem;
 }
 
 .board-head {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  height: var(--bar);
+  margin: 0 -1rem;
+  padding: 0 1rem;
+  border-bottom: 1px solid var(--line);
+  background: color-mix(in oklab, var(--ground) 92%, transparent);
+  backdrop-filter: blur(6px);
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
   gap: 1rem;
 }
 
 .home-link {
   margin-right: auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
   font-family: var(--display);
   font-size: 1.3rem;
   text-decoration: none;
 }
 
 .presence {
+  flex: none;
+  white-space: nowrap;
   font-size: 0.85rem;
   color: var(--muted);
 }
@@ -111,6 +127,13 @@
 }
 
 .castle-title {
+  position: sticky;
+  top: var(--bar);
+  z-index: 11;
+  height: var(--castle-bar);
+  box-sizing: border-box;
+  border-radius: 10px 10px 0 0;
+  background: var(--panel);
   display: flex;
   text-decoration: none;
   align-items: center;
@@ -123,8 +146,17 @@
   color: color-mix(in oklab, var(--tone) 60%, white);
 }
 
+.class-title {
+  position: sticky;
+  top: calc(var(--bar) + var(--castle-bar));
+  z-index: 10;
+  padding: 0.45rem 0 0.4rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--panel);
+}
+
 .class-group h3 {
-  margin: 0.6rem 0.75rem 0;
+  margin: 0 0.75rem;
   font-family: inherit;
   font-size: 0.72rem;
   font-weight: 700;
@@ -416,11 +448,6 @@
   max-width: 70ch;
 }
 
-.board-actions {
-  display: flex;
-  gap: 0.4rem;
-}
-
 .action {
   width: 2rem;
   height: 2rem;
@@ -432,12 +459,23 @@
   background: transparent;
 }
 
-.action-primary {
-  border-color: var(--accent);
+.fab {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 30;
+  width: 3.5rem;
+  height: 3.5rem;
+  border: 0;
+  border-radius: 50%;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #1c1405;
   background: var(--accent);
+  box-shadow: 0 4px 14px rgb(0 0 0 / 0.6);
 }
 
-.class-group > .stat-line {
+.class-title > .stat-line {
   margin: 0.2rem 0.75rem 0;
   gap: 0.6rem;
   font-size: 0.8rem;
@@ -468,4 +506,14 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
+}
+
+@media (max-width: 30rem) {
+  .board-head {
+    gap: 0.6rem;
+  }
+
+  .presence {
+    font-size: 0.78rem;
+  }
 }

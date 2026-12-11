@@ -55,33 +55,31 @@ export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, href
         <a href="#/" className="home-link">
           Olden Era: торг
         </a>
-        <span className={opponentOnline ? "presence presence-on" : "presence"}>
-          {opponentOnline ? "Соперник на связи" : "Соперник не на связи"}
+        <span className={opponentOnline ? "presence presence-on" : "presence"} role="status">
+          <span className="presence-text">{opponentOnline ? "Соперник на связи" : "Соперник не на связи"}</span>
         </span>
-        <div className="board-actions">
-          {phase.kind === "pricing" && (
-            <button
-              type="button"
-              className="action action-primary"
-              title="Зафиксировать цены"
-              aria-label="Зафиксировать цены"
-              disabled={!withinBudget(board.draft, board.terms)}
-              onClick={onLock}
-            >
-              🔒
-            </button>
-          )}
-          <button
-            type="button"
-            className="action"
-            title="Скопировать ссылку на доску"
-            aria-label="Скопировать ссылку на доску"
-            onClick={onCopyLink}
-          >
-            🔗
-          </button>
-        </div>
+        <button
+          type="button"
+          className="action"
+          title="Скопировать ссылку на доску"
+          aria-label="Скопировать ссылку на доску"
+          onClick={onCopyLink}
+        >
+          🔗
+        </button>
       </header>
+      {phase.kind === "pricing" && (
+        <button
+          type="button"
+          className="fab"
+          title="Зафиксировать цены"
+          aria-label="Зафиксировать цены"
+          disabled={!withinBudget(board.draft, board.terms)}
+          onClick={onLock}
+        >
+          ✓
+        </button>
+      )}
       <StatusPanel roster={roster} board={board} phase={phase} />
       {theirPrices && (
         <div className="price-lists" role="group" aria-label="Чьи цены показаны">
