@@ -74,10 +74,7 @@ export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, href
     <main className="board">
       <header className="board-head">
         <a href="#/" className="home-link" aria-label="Olden Era: торг, к списку досок">
-          <span className="home-title">Olden Era: торг</span>
-          <span className="home-icon" aria-hidden="true">
-            ⌂
-          </span>
+          <span aria-hidden="true">⌂</span>
         </a>
         {(phase.kind === "pricing" || phase.kind === "awaitingPrices") && (
           <Meter label="Бюджет" used={spent(roster, board.draft, board.terms)} limit={board.terms.budget} />

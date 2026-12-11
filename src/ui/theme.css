@@ -1,4 +1,6 @@
 :root {
+  /* The app keeps the phone's single column on every screen. */
+  --column: 28rem;
   --ground: #14110f;
   --panel: #211c18;
   --line: #3a322b;
@@ -14,6 +16,11 @@
 
 * {
   box-sizing: border-box;
+}
+
+#root {
+  max-width: var(--column);
+  margin: 0 auto;
 }
 
 body {
