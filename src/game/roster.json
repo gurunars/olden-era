@@ -178,7 +178,16 @@
       "name": "Эос Вознесённая",
       "castle": "temple",
       "class": "knight",
-      "startingSkills": "Вознесение, Лидерство",
+      "startingSkills": [
+        {
+          "name": "Вознесение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/40/OE_RighteousnessBasic.png/revision/latest/scale-to-width-down/96?cb=20260617225114&path-prefix=en"
+        },
+        {
+          "name": "Лидерство",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/e/e5/OE_LeadershipBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202606&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Вдохновитель",
         "description": "Увеличивает боевой дух дружественных существ на 1 и даёт за каждую единицу боевого духа +2% к вероятности выполнения дополнительного хода. Этот бонус увеличивается на 1% за уровни героя: каждые 4."
@@ -193,7 +202,16 @@
       "name": "Еретик Авис",
       "castle": "temple",
       "class": "knight",
-      "startingSkills": "Вознесение, Вербовка",
+      "startingSkills": [
+        {
+          "name": "Вознесение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/40/OE_RighteousnessBasic.png/revision/latest/scale-to-width-down/96?cb=20260617225114&path-prefix=en"
+        },
+        {
+          "name": "Вербовка",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/b/bf/OE_RecruitmentBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203155&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Ювелир",
         "description": "Ежедневно приносит +1 драгоценных камней и ещё +1 за уровни героя: каждые 5. Увеличивает количество драгоценных камней, найденных на карте, на 100%."
@@ -208,7 +226,12 @@
       "name": "Лорд Эдгар",
       "castle": "temple",
       "class": "knight",
-      "startingSkills": "Вознесение (продвинутый уровень)",
+      "startingSkills": [
+        {
+          "name": "Вознесение (продвинутый уровень)",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f1/OE_RighteousnessAdvanced.png/revision/latest/scale-to-width-down/96?cb=20260617225121&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Истинный повелитель",
         "description": "Существа в его армии получают +20% от его атаки и защиты и ещё +5% за уровни героя: каждые 6."
@@ -223,7 +246,16 @@
       "name": "Истр",
       "castle": "temple",
       "class": "knight",
-      "startingSkills": "Вознесение, Логистика",
+      "startingSkills": [
+        {
+          "name": "Вознесение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/40/OE_RighteousnessBasic.png/revision/latest/scale-to-width-down/96?cb=20260617225114&path-prefix=en"
+        },
+        {
+          "name": "Логистика",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/1/1b/OE_LogisticsBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202712&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Путник",
         "description": "Получает +10% очков движения и ещё +2,5% за уровни героя: каждые 6. Значительно эффективнее передвигается по дорогам."
@@ -238,7 +270,16 @@
       "name": "Джон Джонсон",
       "castle": "temple",
       "class": "knight",
-      "startingSkills": "Вознесение, Оборона",
+      "startingSkills": [
+        {
+          "name": "Вознесение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/40/OE_RighteousnessBasic.png/revision/latest/scale-to-width-down/96?cb=20260617225114&path-prefix=en"
+        },
+        {
+          "name": "Оборона",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f1/OE_DefenceBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202126&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Соль земли",
         "description": "Увеличивает прирост мечников в ваших городах на 1. В его армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Мечники противника теряют такое же количество атаки и защиты."
@@ -253,7 +294,16 @@
       "name": "Кеандра",
       "castle": "temple",
       "class": "knight",
-      "startingSkills": "Вознесение, Боевой порядок",
+      "startingSkills": [
+        {
+          "name": "Вознесение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/40/OE_RighteousnessBasic.png/revision/latest/scale-to-width-down/96?cb=20260617225114&path-prefix=en"
+        },
+        {
+          "name": "Боевой порядок",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/e/ea/OE_BattlecraftBasic.png/revision/latest/scale-to-width-down/96?cb=20251023201805&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Кавалерист‑девица",
         "description": "Увеличивает прирост кавалерии в ваших городах на 1. В её армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Кавалерия противника теряет такое же количество атаки и защиты."
@@ -268,7 +318,16 @@
       "name": "Пустельга",
       "castle": "temple",
       "class": "knight",
-      "startingSkills": "Вознесение, Нападение",
+      "startingSkills": [
+        {
+          "name": "Вознесение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/40/OE_RighteousnessBasic.png/revision/latest/scale-to-width-down/96?cb=20260617225114&path-prefix=en"
+        },
+        {
+          "name": "Нападение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/d/d1/OE_OffenceBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203000&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Егерь",
         "description": "Увеличивает прирост арбалетчиков в ваших городах на 1. В её армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Арбалетчики противника теряют такое же количество атаки и защиты."
@@ -283,7 +342,16 @@
       "name": "Леон Ловкие Пальцы",
       "castle": "temple",
       "class": "knight",
-      "startingSkills": "Вознесение, Разведка",
+      "startingSkills": [
+        {
+          "name": "Вознесение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/40/OE_RighteousnessBasic.png/revision/latest/scale-to-width-down/96?cb=20260617225114&path-prefix=en"
+        },
+        {
+          "name": "Разведка",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/3/3a/OE_ScoutingBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203329&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Следопыт",
         "description": "Всегда передвигается по пересечённой местности без штрафа. Увеличивает радиус обзора на 1 и ещё на 1 за уровни героя: каждые 5."
@@ -298,7 +366,16 @@
       "name": "Старый лорд Мандалл",
       "castle": "temple",
       "class": "knight",
-      "startingSkills": "Вознесение, Сопротивление",
+      "startingSkills": [
+        {
+          "name": "Вознесение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/40/OE_RighteousnessBasic.png/revision/latest/scale-to-width-down/96?cb=20260617225114&path-prefix=en"
+        },
+        {
+          "name": "Сопротивление",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/9/93/OE_ResistanceBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203243&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Разящий удар",
         "description": "Его удар героя наносит +40 базового урона и ещё +5 за уровни героя: каждые 3. Кроме того, увеличивает весь урон, получаемый целью, на 20% до конца следующего раунда."
@@ -313,7 +390,16 @@
       "name": "Валентина",
       "castle": "temple",
       "class": "knight",
-      "startingSkills": "Вознесение, Лидерство",
+      "startingSkills": [
+        {
+          "name": "Вознесение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/40/OE_RighteousnessBasic.png/revision/latest/scale-to-width-down/96?cb=20260617225114&path-prefix=en"
+        },
+        {
+          "name": "Лидерство",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/e/e5/OE_LeadershipBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202606&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Прирождённый лидер",
         "description": "Увеличивает боевой дух и удачу дружественных существ на 1. Каждая единица боевого духа и удачи существ этого героя даёт дополнительные +2% к вероятности срабатывания боевого духа или удачи. Этот бонус увеличивается на 1% за уровни героя: каждые 6."
@@ -328,7 +414,16 @@
       "name": "Смиренная Анастасия",
       "castle": "temple",
       "class": "cleric",
-      "startingSkills": "Вознесение, Чародейство",
+      "startingSkills": [
+        {
+          "name": "Вознесение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/40/OE_RighteousnessBasic.png/revision/latest/scale-to-width-down/96?cb=20260617225114&path-prefix=en"
+        },
+        {
+          "name": "Чародейство",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/a/a5/OE_ThaumaturgyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203726&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Ода Арине",
         "description": "Владеет заклинанием «Искусное прикосновение Арины». Эта версия заклинания также увеличивает скорость цели на 1. На время использования этого заклинания герой получает +1 к силе магии за уровни героя: каждые 3."
@@ -348,7 +443,16 @@
       "name": "Кларисса",
       "castle": "temple",
       "class": "cleric",
-      "startingSkills": "Вознесение, Экономика",
+      "startingSkills": [
+        {
+          "name": "Вознесение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/40/OE_RighteousnessBasic.png/revision/latest/scale-to-width-down/96?cb=20260617225114&path-prefix=en"
+        },
+        {
+          "name": "Экономика",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/a/a3/OE_EconomyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202329&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Счетовод",
         "description": "Ежедневно приносит +500 золота и ещё +100 за уровни героя: каждые 1. Увеличивает количество золота, найденного на карте, на 50%."
@@ -363,7 +467,16 @@
       "name": "Весельчак Илай",
       "castle": "temple",
       "class": "cleric",
-      "startingSkills": "Вознесение, Дипломатия",
+      "startingSkills": [
+        {
+          "name": "Вознесение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/40/OE_RighteousnessBasic.png/revision/latest/scale-to-width-down/96?cb=20260617225114&path-prefix=en"
+        },
+        {
+          "name": "Дипломатия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/0/04/OE_DiplomacyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202224&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Духовная мощь",
         "description": "Может использовать книгу магии в бою на 1 раз больше. Получает +10% к максимальному запасу маны за уровни героя: каждые 5."
@@ -378,7 +491,16 @@
       "name": "Юлий",
       "castle": "temple",
       "class": "cleric",
-      "startingSkills": "Вознесение, Сопротивление",
+      "startingSkills": [
+        {
+          "name": "Вознесение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/40/OE_RighteousnessBasic.png/revision/latest/scale-to-width-down/96?cb=20260617225114&path-prefix=en"
+        },
+        {
+          "name": "Сопротивление",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/9/93/OE_ResistanceBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203243&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Врачеватель",
         "description": "Владеет заклинанием «Искусная целебная вода». Эта версия заклинания снимает все отрицательные эффекты c дружественных существ. На время использования этого заклинания герой получает +1 к силе магии за уровни героя: каждые 3."
@@ -398,7 +520,16 @@
       "name": "Лия Запредельная",
       "castle": "temple",
       "class": "cleric",
-      "startingSkills": "Вознесение, Магия дня",
+      "startingSkills": [
+        {
+          "name": "Вознесение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/40/OE_RighteousnessBasic.png/revision/latest/scale-to-width-down/96?cb=20260617225114&path-prefix=en"
+        },
+        {
+          "name": "Магия дня",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/63/OE_DaylightMagicBasic.png/revision/latest/scale-to-width-down/96?cb=20251023201958&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Сиятельное знание",
         "description": "Получает дополнительные уровни ко всем заклинаниям дня: +1 и ещё +1 за уровни героя: каждые 10. Может использовать их без ограничений. Герой противника не может применять заклинания дня."
@@ -413,7 +544,16 @@
       "name": "Надир",
       "castle": "temple",
       "class": "cleric",
-      "startingSkills": "Вознесение, Магия ночи",
+      "startingSkills": [
+        {
+          "name": "Вознесение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/40/OE_RighteousnessBasic.png/revision/latest/scale-to-width-down/96?cb=20260617225114&path-prefix=en"
+        },
+        {
+          "name": "Магия ночи",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/d/d0/OE_NightshadeMagicBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202924&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Глубины души",
         "description": "Владеет заклинанием «Искусная уязвимость». Под этой версией заклинания цель всегда получает максимальный урон. На время использования этого заклинания герой получает +1 к силе магии за уровни героя: каждые 3."
@@ -433,7 +573,16 @@
       "name": "Пип",
       "castle": "temple",
       "class": "cleric",
-      "startingSkills": "Вознесение, Проницательность",
+      "startingSkills": [
+        {
+          "name": "Вознесение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/40/OE_RighteousnessBasic.png/revision/latest/scale-to-width-down/96?cb=20260617225114&path-prefix=en"
+        },
+        {
+          "name": "Проницательность",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/42/OE_InsightBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202431&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Тяга к знаниям",
         "description": "Получает +25% к опыту и ещё +5% за уровни героя: каждые 2. При повышении уровня получает дополнительные очки характеристик (+1) за уровни: каждые 2."
@@ -448,7 +597,16 @@
       "name": "Веспер",
       "castle": "temple",
       "class": "cleric",
-      "startingSkills": "Вознесение, Магия дня",
+      "startingSkills": [
+        {
+          "name": "Вознесение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/40/OE_RighteousnessBasic.png/revision/latest/scale-to-width-down/96?cb=20260617225114&path-prefix=en"
+        },
+        {
+          "name": "Магия дня",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/63/OE_DaylightMagicBasic.png/revision/latest/scale-to-width-down/96?cb=20251023201958&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Благословение",
         "description": "Владеет заклинанием «Искусное благословение». Под этой версией заклинания цель всегда наносит максимальный урон. На время использования этого заклинания герой получает +1 к силе магии за уровни героя: каждые 3."
@@ -468,7 +626,16 @@
       "name": "Зенит",
       "castle": "temple",
       "class": "cleric",
-      "startingSkills": "Вознесение, Интеллект",
+      "startingSkills": [
+        {
+          "name": "Вознесение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/40/OE_RighteousnessBasic.png/revision/latest/scale-to-width-down/96?cb=20260617225114&path-prefix=en"
+        },
+        {
+          "name": "Интеллект",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/3/36/OE_IntelligenceBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202523&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Жрица Солнца",
         "description": "Увеличивает прирост жриц Солнца в ваших городах на 1. В её армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Жрицы Солнца противника теряют такое же количество атаки и защиты."
@@ -483,7 +650,16 @@
       "name": "Больверк",
       "castle": "necropolis",
       "class": "death-knight",
-      "startingSkills": "Некромантия, Оборона",
+      "startingSkills": [
+        {
+          "name": "Некромантия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/5/57/OE_NecromancyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200120&path-prefix=en"
+        },
+        {
+          "name": "Оборона",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f1/OE_DefenceBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202126&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Устроен иначе",
         "description": "Существа в его армии получают –10% урона от обычных атак и ещё –1% за уровни героя: каждые 2. Кроме того, они получают –1% урона от выстрелов и на расстоянии за уровни героя: каждые 2."
@@ -498,7 +674,16 @@
       "name": "Галтран",
       "castle": "necropolis",
       "class": "death-knight",
-      "startingSkills": "Некромантия, Доспехи",
+      "startingSkills": [
+        {
+          "name": "Некромантия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/5/57/OE_NecromancyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200120&path-prefix=en"
+        },
+        {
+          "name": "Оборона",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f1/OE_DefenceBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202126&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Сверх нормы",
         "description": "Может превращать большинство существ в скелетов. Под его командованием скелеты получают +2 к скорости, +2 к инициативе и +100% к здоровью. Их атака и защита увеличиваются на 2 за каждые 2 уровня героя, а вражеские скелеты теряют столько же атаки и защиты."
@@ -513,7 +698,16 @@
       "name": "Кель-Гуль",
       "castle": "necropolis",
       "class": "death-knight",
-      "startingSkills": "Некромантия, Тактика",
+      "startingSkills": [
+        {
+          "name": "Некромантия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/5/57/OE_NecromancyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200120&path-prefix=en"
+        },
+        {
+          "name": "Тактика",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/68/OE_TacticsBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203645&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Вечная война",
         "description": "Увеличивает прирост зловещих рыцарей в ваших городах на 2. В его армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Зловещие рыцари противника теряют такое же количество атаки и защиты."
@@ -528,7 +722,16 @@
       "name": "Царь Царей",
       "castle": "necropolis",
       "class": "death-knight",
-      "startingSkills": "Некромантия, Дипломатия",
+      "startingSkills": [
+        {
+          "name": "Некромантия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/5/57/OE_NecromancyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200120&path-prefix=en"
+        },
+        {
+          "name": "Дипломатия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/0/04/OE_DiplomacyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202224&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Харизма",
         "description": "Полностью сохраняет армию, сбегая из боя с нейтральным отрядом. Получает +5% к силе убеждения при использовании дипломатии и ещё +1% за уровни героя: каждые 4."
@@ -543,7 +746,16 @@
       "name": "Марл",
       "castle": "necropolis",
       "class": "death-knight",
-      "startingSkills": "Некромантия, Логистика",
+      "startingSkills": [
+        {
+          "name": "Некромантия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/5/57/OE_NecromancyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200120&path-prefix=en"
+        },
+        {
+          "name": "Логистика",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/1/1b/OE_LogisticsBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202712&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Вязкая почва",
         "description": "Владеет заклинанием «Искусная паутина». Эта версия заклинания действует на всех врагов. На время использования этого заклинания герой получает +1 к силе магии за уровни героя: каждые 2."
@@ -563,7 +775,16 @@
       "name": "Наталида",
       "castle": "necropolis",
       "class": "death-knight",
-      "startingSkills": "Некромантия, Разведка",
+      "startingSkills": [
+        {
+          "name": "Некромантия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/5/57/OE_NecromancyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200120&path-prefix=en"
+        },
+        {
+          "name": "Разведка",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/3/3a/OE_ScoutingBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203329&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Часть стаи",
         "description": "Увеличивает прирост оживших питомцев в ваших городах на 2. В её армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Ожившие питомцы противника теряют такое же количество атаки и защиты."
@@ -578,7 +799,16 @@
       "name": "Онкос",
       "castle": "necropolis",
       "class": "death-knight",
-      "startingSkills": "Некромантия, Нападение",
+      "startingSkills": [
+        {
+          "name": "Некромантия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/5/57/OE_NecromancyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200120&path-prefix=en"
+        },
+        {
+          "name": "Нападение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/d/d1/OE_OffenceBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203000&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Идеальные марионетки",
         "description": "Увеличивает прирост скелетов в ваших городах на 2. В его армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Скелеты в армии противника теряют такое же количество атаки и защиты."
@@ -593,7 +823,16 @@
       "name": "Тариус",
       "castle": "necropolis",
       "class": "death-knight",
-      "startingSkills": "Некромантия, Нападение",
+      "startingSkills": [
+        {
+          "name": "Некромантия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/5/57/OE_NecromancyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200120&path-prefix=en"
+        },
+        {
+          "name": "Нападение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/d/d1/OE_OffenceBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203000&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Бессмертный легион",
         "description": "Получает +5% к силе некромантии и ещё +1% за уровни героя: каждые 4."
@@ -608,7 +847,16 @@
       "name": "Адан",
       "castle": "necropolis",
       "class": "necromancer",
-      "startingSkills": "Некромантия, Проницательность",
+      "startingSkills": [
+        {
+          "name": "Некромантия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/5/57/OE_NecromancyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200120&path-prefix=en"
+        },
+        {
+          "name": "Проницательность",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/42/OE_InsightBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202431&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Амнезия",
         "description": "Увеличивает прирост призраков в ваших городах на 2. В его армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Призраки противника теряют такое же количество атаки и защиты."
@@ -623,7 +871,12 @@
       "name": "Погребелла",
       "castle": "necropolis",
       "class": "necromancer",
-      "startingSkills": "Некромантия (продвинутый уровень)",
+      "startingSkills": [
+        {
+          "name": "Некромантия (продвинутый уровень)",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/e/ed/OE_NecromancyAdvanced.png/revision/latest/scale-to-width-down/96?cb=20251023200129&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Бессмертный легион",
         "description": "Получает +5% к силе некромантии и ещё +1% за уровни героя: каждые 4."
@@ -638,7 +891,16 @@
       "name": "Мастер Кластор",
       "castle": "necropolis",
       "class": "necromancer",
-      "startingSkills": "Некромантия, Удача",
+      "startingSkills": [
+        {
+          "name": "Некромантия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/5/57/OE_NecromancyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200120&path-prefix=en"
+        },
+        {
+          "name": "Удача",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/2/23/OE_LuckBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202810&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Гильдия костей",
         "description": "Увеличивает прирост гробокопателей в ваших городах на 2. В его армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Гробокопатели противника теряют такое же количество атаки и защиты."
@@ -653,7 +915,16 @@
       "name": "Лаура",
       "castle": "necropolis",
       "class": "necromancer",
-      "startingSkills": "Некромантия, Волшебство",
+      "startingSkills": [
+        {
+          "name": "Некромантия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/5/57/OE_NecromancyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200120&path-prefix=en"
+        },
+        {
+          "name": "Волшебство",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/d/d6/OE_SorceryBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203508&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Гниение",
         "description": "Владеет заклинанием «Искусное отчаяние». Эта версия заклинания наносит на 100% урона больше. На время использования этого заклинания герой получает +1 к силе магии за уровни героя: каждые 3."
@@ -673,7 +944,16 @@
       "name": "Маг",
       "castle": "necropolis",
       "class": "necromancer",
-      "startingSkills": "Некромантия, Арканная магия",
+      "startingSkills": [
+        {
+          "name": "Некромантия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/5/57/OE_NecromancyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200120&path-prefix=en"
+        },
+        {
+          "name": "Арканная магия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f5/OE_ArcaneMagicBasic.png/revision/latest/scale-to-width-down/96?cb=20251023201707&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Арканное превосходство",
         "description": "Получает дополнительные уровни ко всем арканным заклинаниям: +1 и ещё +1 за уровни героя: каждые 10. Может использовать их без ограничений. Герой противника не может применять арканные заклинания."
@@ -688,7 +968,16 @@
       "name": "Милосса Золотая",
       "castle": "necropolis",
       "class": "necromancer",
-      "startingSkills": "Некромантия, Боевая магия",
+      "startingSkills": [
+        {
+          "name": "Некромантия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/5/57/OE_NecromancyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200120&path-prefix=en"
+        },
+        {
+          "name": "Боевая магия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/7/72/OE_BattleMagicBasic.png/revision/latest/scale-to-width-down/96?cb=20251023201854&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Счетовод",
         "description": "Ежедневно приносит +500 золота и ещё +100 за уровни героя: каждые 1. Увеличивает количество золота, найденного на карте, на 50%."
@@ -703,7 +992,16 @@
       "name": "Пряха теней Уна",
       "castle": "necropolis",
       "class": "necromancer",
-      "startingSkills": "Некромантия, Магия ночи",
+      "startingSkills": [
+        {
+          "name": "Некромантия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/5/57/OE_NecromancyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200120&path-prefix=en"
+        },
+        {
+          "name": "Магия ночи",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/d/d0/OE_NightshadeMagicBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202924&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Магия ночи",
         "description": "Получает дополнительные уровни ко всем заклинаниям ночи: +1 и ещё +1 уровень за уровни героя: каждые 10. Может использовать их без ограничений. Герой противника не может применять заклинания ночи."
@@ -718,7 +1016,16 @@
       "name": "Лорд Руфус",
       "castle": "necropolis",
       "class": "necromancer",
-      "startingSkills": "Некромантия, Чародейство",
+      "startingSkills": [
+        {
+          "name": "Некромантия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/5/57/OE_NecromancyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200120&path-prefix=en"
+        },
+        {
+          "name": "Чародейство",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/a/a5/OE_ThaumaturgyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203726&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Мучительная ностальгия",
         "description": "Владеет заклинанием «Искусная перемотка жизни». Эта версия заклинания может воскрешать существ сверх стартовой численности. На время использования этого заклинания герой получает +1 к силе магии за уровни героя: каждые 3."
@@ -738,7 +1045,16 @@
       "name": "Тант",
       "castle": "necropolis",
       "class": "necromancer",
-      "startingSkills": "Некромантия, Мистицизм",
+      "startingSkills": [
+        {
+          "name": "Некромантия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/5/57/OE_NecromancyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200120&path-prefix=en"
+        },
+        {
+          "name": "Мистицизм",
+          "icon": null
+        }
+      ],
       "specialty": {
         "name": "Тоскливая ностальгия",
         "description": "Владеет заклинанием «Искусное обращение жизни вспять». Эта версия заклинания может воскрешать существ сверх их изначального количества. На время использования этого заклинания герой получает +1 к силе магии за уровни героя: каждые 2."
@@ -758,7 +1074,12 @@
       "name": "Тётушка Далиар",
       "castle": "grove",
       "class": "warden",
-      "startingSkills": "Шёпот стихий",
+      "startingSkills": [
+        {
+          "name": "Шёпот стихий",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/6f/OE_MurmuringBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200224&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Тяга к знаниям",
         "description": "Получает +25% к опыту и ещё +5% за уровни героя: каждые 2. При повышении уровня получает дополнительные очки характеристик (+1) за уровни: каждые 2."
@@ -773,7 +1094,12 @@
       "name": "Эйф",
       "castle": "grove",
       "class": "warden",
-      "startingSkills": "Шёпот стихий",
+      "startingSkills": [
+        {
+          "name": "Шёпот стихий",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/6f/OE_MurmuringBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200224&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Следопыт",
         "description": "Всегда передвигается по пересечённой местности без штрафа. Увеличивает радиус обзора на 1 и ещё на 1 за уровни героя: каждые 5."
@@ -788,7 +1114,12 @@
       "name": "Фалеор",
       "castle": "grove",
       "class": "warden",
-      "startingSkills": "Шёпот стихий",
+      "startingSkills": [
+        {
+          "name": "Шёпот стихий",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/6f/OE_MurmuringBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200224&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "След Кшмильи",
         "description": "Владеет заклинанием «Искусный огненный шар». Эта версия заклинания поражает большую площадь. На время использования этого заклинания герой получает +1 к силе магии за уровни героя: каждые 3."
@@ -808,7 +1139,12 @@
       "name": "Рыжехвостка",
       "castle": "grove",
       "class": "warden",
-      "startingSkills": "Шёпот стихий",
+      "startingSkills": [
+        {
+          "name": "Шёпот стихий",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/6f/OE_MurmuringBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200224&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Песнь фавнов",
         "description": "Прирост фавнов в ваших городах увеличивается на 1. Под её командованием фавны получают +1 к скорости, +1 к инициативе и +20% к здоровью. Их атака и защита увеличиваются на 1 за каждые 3 уровня героя, а вражеские фавны теряют столько же атаки и защиты."
@@ -823,7 +1159,12 @@
       "name": "Горрел Копьеносец",
       "castle": "grove",
       "class": "warden",
-      "startingSkills": "Шёпот стихий",
+      "startingSkills": [
+        {
+          "name": "Шёпот стихий",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/6f/OE_MurmuringBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200224&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Стрелок",
         "description": "Существа в его армии наносят +{0}% урона обычными атаками и ещё +{1}% за уровни героя: каждые {2}. Кроме того, они наносят +{3}% урона в дальнем бою и на расстоянии за уровни героя: каждые {4}."
@@ -838,7 +1179,12 @@
       "name": "Мрява",
       "castle": "grove",
       "class": "warden",
-      "startingSkills": "Шёпот стихий",
+      "startingSkills": [
+        {
+          "name": "Шёпот стихий",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/6f/OE_MurmuringBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200224&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Блеск кристаллов",
         "description": "Ежедневно приносит +1 кристаллов и ещё +1 за уровни героя: каждые 5. Увеличивает количество кристаллов, найденных на карте, на 100%."
@@ -853,7 +1199,12 @@
       "name": "Октавия",
       "castle": "grove",
       "class": "warden",
-      "startingSkills": "Шёпот стихий",
+      "startingSkills": [
+        {
+          "name": "Шёпот стихий",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/6f/OE_MurmuringBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200224&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Четырёхлистная подкова",
         "description": "Она получает +1 к удаче, а существа под её командованием чаще наносят удачный удар: +3% к вероятности за каждую единицу удачи. Этот бонус увеличивается на 1% за уровни героя: каждые 4."
@@ -868,7 +1219,12 @@
       "name": "Старый пилигрим",
       "castle": "grove",
       "class": "warden",
-      "startingSkills": "Шёпот стихий",
+      "startingSkills": [
+        {
+          "name": "Шёпот стихий",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/6f/OE_MurmuringBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200224&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Естественный отбор",
         "description": "Владеет заклинанием «Искусная гильотина». Эта версия заклинания вдвое быстрее увеличивает урон, когда бьёт в одну цель. На время использования этого заклинания герой получает +1 к силе магии за уровни героя: каждые 3."
@@ -888,7 +1244,12 @@
       "name": "Манящая Ш’а",
       "castle": "grove",
       "class": "warden",
-      "startingSkills": "Шёпот стихий",
+      "startingSkills": [
+        {
+          "name": "Шёпот стихий",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/6f/OE_MurmuringBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200224&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Харизма",
         "description": "Полностью сохраняет армию, сбегая из боя с нейтральным отрядом. Получает +5% к силе убеждения при использовании дипломатии и ещё +1% за уровни героя: каждые 4."
@@ -903,7 +1264,12 @@
       "name": "Элиниэль",
       "castle": "grove",
       "class": "druid",
-      "startingSkills": "Шёпот стихий",
+      "startingSkills": [
+        {
+          "name": "Шёпот стихий",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/6f/OE_MurmuringBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200224&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Тлеющие угли",
         "description": "Владеет заклинанием «Искусная стена огня». Под этой версией заклинания поджигаемые героем гексы горят больше раундов: +1. На время использования этого заклинания герой получает +1 к силе магии за каждые 3 уровня героя."
@@ -923,7 +1289,16 @@
       "name": "Эхолилия",
       "castle": "grove",
       "class": "druid",
-      "startingSkills": "Шёпот стихий, Арканная магия",
+      "startingSkills": [
+        {
+          "name": "Шёпот стихий",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/6f/OE_MurmuringBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200224&path-prefix=en"
+        },
+        {
+          "name": "Арканная магия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f5/OE_ArcaneMagicBasic.png/revision/latest/scale-to-width-down/96?cb=20251023201707&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Шепчущая копия",
         "description": "Владеет заклинанием «Искусная зеркальная копия». Эта версия заклинания может быть направлена на вражеских существ. На время использования этого заклинания герой получает +1 к силе магии за уровни героя: каждые 3."
@@ -943,7 +1318,12 @@
       "name": "Гласия",
       "castle": "grove",
       "class": "druid",
-      "startingSkills": "Шёпот стихий",
+      "startingSkills": [
+        {
+          "name": "Шёпот стихий",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/6f/OE_MurmuringBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200224&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Ледяная стрела",
         "description": "Владеет заклинанием «Искусная ледяная стрела». Эта версия заклинания в два раза сильнее снижает инициативу цели. На время использования этого заклинания герой получает +1 к силе магии за уровни героя: каждые 3."
@@ -963,7 +1343,12 @@
       "name": "Халон",
       "castle": "grove",
       "class": "druid",
-      "startingSkills": "Шёпот стихий",
+      "startingSkills": [
+        {
+          "name": "Шёпот стихий",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/6f/OE_MurmuringBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200224&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Гром и молния",
         "description": "Владеет заклинанием «Искусная цепная молния». Эта версия заклинания теряет вдвое меньше урона при переходе между целями. На время использования этого заклинания герой получает +1 к силе магии за уровни героя: каждые 3."
@@ -983,7 +1368,16 @@
       "name": "Лафиур",
       "castle": "grove",
       "class": "druid",
-      "startingSkills": "Шёпот стихий, Первородная магия",
+      "startingSkills": [
+        {
+          "name": "Шёпот стихий",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/6f/OE_MurmuringBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200224&path-prefix=en"
+        },
+        {
+          "name": "Первородная магия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/e/ea/OE_PrimalMagicBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203056&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Магическая двойственность",
         "description": "Может использовать книгу заклинаний на 1 раз больше за раунд боя и ещё на 1 раз больше за каждые 10 уровней героя."
@@ -998,7 +1392,12 @@
       "name": "Менестрель",
       "castle": "grove",
       "class": "druid",
-      "startingSkills": "Шёпот стихий",
+      "startingSkills": [
+        {
+          "name": "Шёпот стихий",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/6f/OE_MurmuringBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200224&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Бродячий музыкант",
         "description": "В начале каждого раунда в бою генерирует дополнительные очки концентрации (+1) и ещё +1 за уровни героя: каждые 3. Противник теряет столько же очков концентрации."
@@ -1013,7 +1412,12 @@
       "name": "Сулли",
       "castle": "grove",
       "class": "druid",
-      "startingSkills": "Шёпот стихий",
+      "startingSkills": [
+        {
+          "name": "Шёпот стихий",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/6f/OE_MurmuringBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200224&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Рождённая среди шёпотов",
         "description": "Призываемый ею аватар неуязвим для магического урона. При расчёте его характеристик учитывается +1 силы магии героя за уровни героя: каждые 3."
@@ -1028,7 +1432,12 @@
       "name": "Старейшина Тсс’киш",
       "castle": "grove",
       "class": "druid",
-      "startingSkills": "Шёпот стихий",
+      "startingSkills": [
+        {
+          "name": "Шёпот стихий",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/6f/OE_MurmuringBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200224&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Старейшее дерево",
         "description": "Увеличивает прирост заклинателей трав в ваших городах на 1. В его армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Заклинатели трав противника теряют такое же количество атаки и защиты."
@@ -1043,7 +1452,12 @@
       "name": "Ватавна",
       "castle": "grove",
       "class": "druid",
-      "startingSkills": "Шёпот стихий",
+      "startingSkills": [
+        {
+          "name": "Шёпот стихий",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/6f/OE_MurmuringBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200224&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Духовная сила",
         "description": "Может использовать каждое заклинание глобальной карты на 1 раз больше в день. Её максимальный запас маны увеличен на 20% и ещё на 5% за каждые 4 уровня героя."
@@ -1058,7 +1472,12 @@
       "name": "Вим",
       "castle": "grove",
       "class": "druid",
-      "startingSkills": "Шёпот стихий",
+      "startingSkills": [
+        {
+          "name": "Шёпот стихий",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/6f/OE_MurmuringBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200224&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Камнепад!",
         "description": "Владеет заклинанием «Искусный завал». Для разрушения создаваемых этой версией заклинания преград по ним нужно нанести урон больше раз: +1. На время использования этого заклинания герой получает +1 к силе магии за уровни героя: каждые 3."
@@ -1078,7 +1497,16 @@
       "name": "Крета, дочь Наварра",
       "castle": "dungeon",
       "class": "overlord",
-      "startingSkills": "Сила Триумвирата, Экономика",
+      "startingSkills": [
+        {
+          "name": "Сила Триумвирата",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/9/9e/OE_TriumviratesStrengthBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200344&path-prefix=en"
+        },
+        {
+          "name": "Экономика",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/a/a3/OE_EconomyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202329&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Ювелир",
         "description": "Ежедневно приносит +1 драгоценных камней и ещё +1 за уровни героя: каждые 3. Увеличивает количество драгоценных камней, найденных на карте, на 100%."
@@ -1093,7 +1521,16 @@
       "name": "Девир, сын Девира",
       "castle": "dungeon",
       "class": "overlord",
-      "startingSkills": "Сила Триумвирата, Лидерство",
+      "startingSkills": [
+        {
+          "name": "Сила Триумвирата",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/9/9e/OE_TriumviratesStrengthBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200344&path-prefix=en"
+        },
+        {
+          "name": "Лидерство",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/e/e5/OE_LeadershipBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202606&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Логово Бальтазара",
         "description": "Увеличивает прирост минотавров в ваших городах на 1. В его армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Минотавры противника теряют такое же количество атаки и защиты."
@@ -1108,7 +1545,16 @@
       "name": "Энати",
       "castle": "dungeon",
       "class": "overlord",
-      "startingSkills": "Сила Триумвирата, Оборона",
+      "startingSkills": [
+        {
+          "name": "Сила Триумвирата",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/9/9e/OE_TriumviratesStrengthBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200344&path-prefix=en"
+        },
+        {
+          "name": "Оборона",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f1/OE_DefenceBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202126&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Скользящая угроза",
         "description": "Увеличивает прирост медуз в ваших городах на 1. В её армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Медузы противника теряют такое же количество атаки и защиты."
@@ -1123,7 +1569,16 @@
       "name": "Глиард Серый",
       "castle": "dungeon",
       "class": "overlord",
-      "startingSkills": "Сила Триумвирата, Арканная магия",
+      "startingSkills": [
+        {
+          "name": "Сила Триумвирата",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/9/9e/OE_TriumviratesStrengthBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200344&path-prefix=en"
+        },
+        {
+          "name": "Арканная магия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f5/OE_ArcaneMagicBasic.png/revision/latest/scale-to-width-down/96?cb=20251023201707&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Арканное превосходство",
         "description": "Получает дополнительные уровни ко всем арканным заклинаниям: +1 и ещё +1 уровень за уровни героя: каждые 10. Может использовать их без ограничений. Герой противника не может применять арканные заклинания."
@@ -1138,7 +1593,16 @@
       "name": "Киран",
       "castle": "dungeon",
       "class": "overlord",
-      "startingSkills": "Сила Триумвирата, Тактика",
+      "startingSkills": [
+        {
+          "name": "Сила Триумвирата",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/9/9e/OE_TriumviratesStrengthBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200344&path-prefix=en"
+        },
+        {
+          "name": "Тактика",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/68/OE_TacticsBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203645&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Слепой народец",
         "description": "Увеличивает прирост троглодитов в ваших городах на 1. В его армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Троглодиты противника теряют такое же количество атаки и защиты."
@@ -1153,7 +1617,16 @@
       "name": "Муарен",
       "castle": "dungeon",
       "class": "overlord",
-      "startingSkills": "Сила Триумвирата, Разведка",
+      "startingSkills": [
+        {
+          "name": "Сила Триумвирата",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/9/9e/OE_TriumviratesStrengthBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200344&path-prefix=en"
+        },
+        {
+          "name": "Разведка",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/3/3a/OE_ScoutingBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203329&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Шпион",
         "description": "Увеличивает прирост лазутчиков в ваших городах на 1. В его армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Лазутчики противника теряют такое же количество атаки и защиты."
@@ -1168,7 +1641,16 @@
       "name": "Рея",
       "castle": "dungeon",
       "class": "overlord",
-      "startingSkills": "Сила Триумвирата, Удача",
+      "startingSkills": [
+        {
+          "name": "Сила Триумвирата",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/9/9e/OE_TriumviratesStrengthBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200344&path-prefix=en"
+        },
+        {
+          "name": "Удача",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/2/23/OE_LuckBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202810&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Четырёхлистная подкова",
         "description": "Получает +1 к удаче и +2% к вероятности удачного удара за каждую единицу удачи. Этот бонус увеличивается на 1% за уровни героя: каждые 4."
@@ -1183,7 +1665,12 @@
       "name": "Язва",
       "castle": "dungeon",
       "class": "overlord",
-      "startingSkills": "Сила Триумвирата (продвинутый уровень)",
+      "startingSkills": [
+        {
+          "name": "Сила Триумвирата (продвинутый уровень)",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/c/c5/OE_TriumviratesStrengthAdvanced.png/revision/latest/scale-to-width-down/96?cb=20251023200356&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Ядовитый удар",
         "description": "Её удар героя наносит +40 базового урона и ещё +5 за уровни героя: каждые 3. Он также отравляет цель до конца следующего раунда, нанося ей 22 магического урона."
@@ -1198,7 +1685,16 @@
       "name": "Телларис Преданный",
       "castle": "dungeon",
       "class": "overlord",
-      "startingSkills": "Сила Триумвирата, Боевой порядок",
+      "startingSkills": [
+        {
+          "name": "Сила Триумвирата",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/9/9e/OE_TriumviratesStrengthBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200344&path-prefix=en"
+        },
+        {
+          "name": "Боевой порядок",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/e/ea/OE_BattlecraftBasic.png/revision/latest/scale-to-width-down/96?cb=20251023201805&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Всегда начеку",
         "description": "Владеет заклинанием «Искусный ранний старт». Эту версию заклинания нельзя развеять. На время использования этого заклинания герой получает +1 к силе магии за уровни героя: каждые 3."
@@ -1218,7 +1714,16 @@
       "name": "Сестра Дейра",
       "castle": "dungeon",
       "class": "warlock",
-      "startingSkills": "Сила Триумвирата, Чародейство",
+      "startingSkills": [
+        {
+          "name": "Сила Триумвирата",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/9/9e/OE_TriumviratesStrengthBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200344&path-prefix=en"
+        },
+        {
+          "name": "Чародейство",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/a/a5/OE_ThaumaturgyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203726&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Маска Солнца",
         "description": "Владеет заклинанием «Искусный избранник Арины». Под этой версией заклинания цель получает дополнительные ходы: +1. На время использования этого заклинания герой получает +1 к силе магии за уровни героя: каждые 3."
@@ -1238,7 +1743,16 @@
       "name": "Гластор",
       "castle": "dungeon",
       "class": "warlock",
-      "startingSkills": "Сила Триумвирата, Экономика",
+      "startingSkills": [
+        {
+          "name": "Сила Триумвирата",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/9/9e/OE_TriumviratesStrengthBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200344&path-prefix=en"
+        },
+        {
+          "name": "Экономика",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/a/a3/OE_EconomyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202329&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Счетовод",
         "description": "Ежедневно приносит +500 золота и ещё +100 за уровни героя: каждые 1. Увеличивает количество золота, найденного на карте, на 50%."
@@ -1253,7 +1767,16 @@
       "name": "Келарр, сын Наварра",
       "castle": "dungeon",
       "class": "warlock",
-      "startingSkills": "Сила Триумвирата, Проницательность",
+      "startingSkills": [
+        {
+          "name": "Сила Триумвирата",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/9/9e/OE_TriumviratesStrengthBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200344&path-prefix=en"
+        },
+        {
+          "name": "Проницательность",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/42/OE_InsightBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202431&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Тяга к знаниям",
         "description": "Получает +25% к опыту и ещё +5% за уровни героя: каждые 2. При повышении уровня получает дополнительные очки характеристик (+1) за уровни: каждые 2."
@@ -1268,7 +1791,16 @@
       "name": "Лодос",
       "castle": "dungeon",
       "class": "warlock",
-      "startingSkills": "Сила Триумвирата, Магия ночи",
+      "startingSkills": [
+        {
+          "name": "Сила Триумвирата",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/9/9e/OE_TriumviratesStrengthBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200344&path-prefix=en"
+        },
+        {
+          "name": "Магия ночи",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/d/d0/OE_NightshadeMagicBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202924&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Магия ночи",
         "description": "Получает дополнительные уровни ко всем заклинаниям ночи: +1 и ещё +1 уровень за уровни героя: каждые 10. Может использовать их без ограничений. Герой противника не может применять заклинания ночи."
@@ -1283,7 +1815,16 @@
       "name": "Мотли",
       "castle": "dungeon",
       "class": "warlock",
-      "startingSkills": "Сила Триумвирата, Удача",
+      "startingSkills": [
+        {
+          "name": "Сила Триумвирата",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/9/9e/OE_TriumviratesStrengthBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200344&path-prefix=en"
+        },
+        {
+          "name": "Удача",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/2/23/OE_LuckBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202810&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Пляска смерти",
         "description": "Увеличивает прирост ониксовых танцовщиц в ваших городах на 1. В её армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Ониксовые танцовщицы противника теряют такое же количество атаки и защиты."
@@ -1298,7 +1839,16 @@
       "name": "Солнечный Рауктоль",
       "castle": "dungeon",
       "class": "warlock",
-      "startingSkills": "Сила Триумвирата, Магия дня",
+      "startingSkills": [
+        {
+          "name": "Сила Триумвирата",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/9/9e/OE_TriumviratesStrengthBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200344&path-prefix=en"
+        },
+        {
+          "name": "Магия дня",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/63/OE_DaylightMagicBasic.png/revision/latest/scale-to-width-down/96?cb=20251023201958&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Сиятельное знание",
         "description": "Получает дополнительные уровни ко всем заклинаниям дня: +1 и ещё +1 за уровни героя: каждые 10. Может использовать их без ограничений. Герой противника не может применять заклинания дня."
@@ -1313,7 +1863,12 @@
       "name": "Тифона",
       "castle": "dungeon",
       "class": "warlock",
-      "startingSkills": "Сила Триумвирата (продвинутый уровень)",
+      "startingSkills": [
+        {
+          "name": "Сила Триумвирата (продвинутый уровень)",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/c/c5/OE_TriumviratesStrengthAdvanced.png/revision/latest/scale-to-width-down/96?cb=20251023200356&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Альварская гидра",
         "description": "Увеличивает прирост гидр в ваших городах на 1. В её армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Гидры противника теряют такое же количество атаки и защиты."
@@ -1328,7 +1883,16 @@
       "name": "Ильвари",
       "castle": "dungeon",
       "class": "warlock",
-      "startingSkills": "Сила Триумвирата, Дипломатия",
+      "startingSkills": [
+        {
+          "name": "Сила Триумвирата",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/9/9e/OE_TriumviratesStrengthBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200344&path-prefix=en"
+        },
+        {
+          "name": "Дипломатия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/0/04/OE_DiplomacyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202224&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Харизма",
         "description": "Полностью сохраняет армию, сбегая из боя с нейтральным отрядом. Получает +5% к силе убеждения при использовании дипломатии и ещё +1% за уровни героя: каждые 4."
@@ -1343,7 +1907,16 @@
       "name": "Закрон Великий",
       "castle": "dungeon",
       "class": "warlock",
-      "startingSkills": "Сила Триумвирата, Волшебство",
+      "startingSkills": [
+        {
+          "name": "Сила Триумвирата",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/9/9e/OE_TriumviratesStrengthBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200344&path-prefix=en"
+        },
+        {
+          "name": "Волшебство",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/d/d6/OE_SorceryBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203508&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Заклинатель",
         "description": "Наносит +10% урона заклинаниями и ещё +1% за уровни героя: каждые 2. Урон от заклинаний героя противника уменьшается на такое же значение."
@@ -1358,7 +1931,12 @@
       "name": "Абигор, герцог битвы",
       "castle": "hive",
       "class": "enforcer",
-      "startingSkills": "Призыв роя",
+      "startingSkills": [
+        {
+          "name": "Призыв роя",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/c/c5/OE_SummonSwarmBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200431&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Гроссмейстер",
         "description": "Получает +1 гекс к радиусу в тактической фазе. Существа в его армии получают +1 к инициативе за уровни героя: каждые 6."
@@ -1373,7 +1951,12 @@
       "name": "Курсон, герцог гнева",
       "castle": "hive",
       "class": "enforcer",
-      "startingSkills": "Призыв роя",
+      "startingSkills": [
+        {
+          "name": "Призыв роя",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/c/c5/OE_SummonSwarmBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200431&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Устрашающий удар",
         "description": "Его удар героя наносит +{0} базового урона и ещё +{1} за уровни героя: каждые {2}. Дополнительно уменьшает инициативу цели на {3} до конца следующего раунда."
@@ -1388,7 +1971,12 @@
       "name": "Златоуст",
       "castle": "hive",
       "class": "enforcer",
-      "startingSkills": "Призыв роя",
+      "startingSkills": [
+        {
+          "name": "Призыв роя",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/c/c5/OE_SummonSwarmBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200431&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Вдохновитель",
         "description": "Увеличивает боевой дух существ героя на {0} и даёт за каждую единицу боевого духа +{1}% к вероятности выполнения дополнительного хода. Этот бонус увеличивается на {2}% за уровни героя: каждые {3}."
@@ -1403,7 +1991,12 @@
       "name": "Ло",
       "castle": "hive",
       "class": "enforcer",
-      "startingSkills": "Призыв роя",
+      "startingSkills": [
+        {
+          "name": "Призыв роя",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/c/c5/OE_SummonSwarmBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200431&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Падальщица",
         "description": "Увеличивает прирост саранчи в ваших городах на 1. В её армии она получает +1 к скорости и инициативе, +20% к здоровью. Также она получает +1 к атаке и защите за уровни героя: каждые 3. Саранча противника теряет такое же количество атаки и защиты."
@@ -1418,7 +2011,12 @@
       "name": "Вихрь",
       "castle": "hive",
       "class": "enforcer",
-      "startingSkills": "Призыв роя",
+      "startingSkills": [
+        {
+          "name": "Призыв роя",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/c/c5/OE_SummonSwarmBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200431&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Разорительная мощь",
         "description": "Увеличивает прирост разорителей в ваших городах на 1. В его армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Разорители противника теряют такое же количество атаки и защиты."
@@ -1433,7 +2031,12 @@
       "name": "Нив",
       "castle": "hive",
       "class": "enforcer",
-      "startingSkills": "Призыв роя",
+      "startingSkills": [
+        {
+          "name": "Призыв роя",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/c/c5/OE_SummonSwarmBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200431&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Стрелок",
         "description": "Существа в её армии наносят +10% урона обычными атаками и ещё +1% за уровни героя: каждые 2. Кроме того, они наносят +1% урона в дальнем бою и на расстоянии за уровни героя: каждые 2."
@@ -1448,7 +2051,12 @@
       "name": "Нор",
       "castle": "hive",
       "class": "enforcer",
-      "startingSkills": "Призыв роя",
+      "startingSkills": [
+        {
+          "name": "Призыв роя",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/c/c5/OE_SummonSwarmBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200431&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Тяга к знаниям",
         "description": "Получает +25% к опыту и ещё +5% за уровни героя: каждые 2. При повышении уровня получает дополнительные очки характеристик (+1) за уровни: каждые 2."
@@ -1463,7 +2071,12 @@
       "name": "Тави",
       "castle": "hive",
       "class": "enforcer",
-      "startingSkills": "Призыв роя",
+      "startingSkills": [
+        {
+          "name": "Призыв роя",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/c/c5/OE_SummonSwarmBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200431&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Размножение",
         "description": "Призванные ею огненные личинки получают +5% здоровья и ещё +1% за уровни героя: каждые 3."
@@ -1478,7 +2091,12 @@
       "name": "Зоран Самосотворённый",
       "castle": "hive",
       "class": "enforcer",
-      "startingSkills": "Призыв роя",
+      "startingSkills": [
+        {
+          "name": "Призыв роя",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/c/c5/OE_SummonSwarmBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200431&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Чревнефикация",
         "description": "Увеличивает прирост чревней в ваших городах на 1. В его армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Чревни противника теряют такое же количество атаки и защиты."
@@ -1493,7 +2111,12 @@
       "name": "Базим, герцог рубинов",
       "castle": "hive",
       "class": "herald",
-      "startingSkills": "Призыв роя",
+      "startingSkills": [
+        {
+          "name": "Призыв роя",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/c/c5/OE_SummonSwarmBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200431&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Блеск кристаллов",
         "description": "Ежедневно приносит +1 кристаллов и ещё +1 за уровни героя: каждые 5. Увеличивает количество кристаллов, найденных на карте, на 100%."
@@ -1508,7 +2131,12 @@
       "name": "Флё",
       "castle": "hive",
       "class": "herald",
-      "startingSkills": "Призыв роя",
+      "startingSkills": [
+        {
+          "name": "Призыв роя",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/c/c5/OE_SummonSwarmBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200431&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Путник",
         "description": "Получает +10% очков движения и ещё +2,5% за уровни героя: каждые 6. Значительно эффективнее передвигается по дорогам."
@@ -1523,7 +2151,12 @@
       "name": "Гру",
       "castle": "hive",
       "class": "herald",
-      "startingSkills": "Призыв роя",
+      "startingSkills": [
+        {
+          "name": "Призыв роя",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/c/c5/OE_SummonSwarmBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200431&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Сын всех матерей",
         "description": "Увеличивает прирост королев роя в ваших городах на 1. В его армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Королевы роя противника теряют такое же количество атаки и защиты."
@@ -1538,7 +2171,12 @@
       "name": "Харисет",
       "castle": "hive",
       "class": "herald",
-      "startingSkills": "Призыв роя",
+      "startingSkills": [
+        {
+          "name": "Призыв роя",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/c/c5/OE_SummonSwarmBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200431&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Первородная материя",
         "description": "Получает дополнительные уровни ко всем первородным заклинаниям: +1 и ещё +1 уровень за уровни героя: каждые 10. Может использовать их без ограничений. Герой противника не может применять первородные заклинания."
@@ -1553,7 +2191,12 @@
       "name": "Лейра",
       "castle": "hive",
       "class": "herald",
-      "startingSkills": "Призыв роя",
+      "startingSkills": [
+        {
+          "name": "Призыв роя",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/c/c5/OE_SummonSwarmBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200431&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Жало",
         "description": "Увеличивает прирост шершней в ваших городах на 1. В её армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Шершни противника теряют такое же количество атаки и защиты."
@@ -1568,7 +2211,12 @@
       "name": "Мила",
       "castle": "hive",
       "class": "herald",
-      "startingSkills": "Призыв роя",
+      "startingSkills": [
+        {
+          "name": "Призыв роя",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/c/c5/OE_SummonSwarmBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200431&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Взмах крыла",
         "description": "Владеет заклинанием «Искусное ускорение». Эта версия заклинания действует на всех дружественных существ. На время использования этого заклинания герой получает +1 к силе магии за уровни героя: каждые 3."
@@ -1588,7 +2236,12 @@
       "name": "Ориакс",
       "castle": "hive",
       "class": "herald",
-      "startingSkills": "Призыв роя",
+      "startingSkills": [
+        {
+          "name": "Призыв роя",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/c/c5/OE_SummonSwarmBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200431&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "И тут, и там",
         "description": "Владеет заклинанием «Искусный скачок». Эту версию заклинания можно применять на существ противника. Стоимость использования этого заклинания снижена на {0} маны за уровни героя: каждые {1}."
@@ -1608,7 +2261,12 @@
       "name": "Нищенка",
       "castle": "hive",
       "class": "herald",
-      "startingSkills": "Призыв роя",
+      "startingSkills": [
+        {
+          "name": "Призыв роя",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/c/c5/OE_SummonSwarmBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200431&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Кусачие блохи",
         "description": "Даёт +{0} к скорости всех существ в её армии и ещё +{1} за уровни героя: каждые {2}."
@@ -1623,7 +2281,12 @@
       "name": "Зирр",
       "castle": "hive",
       "class": "herald",
-      "startingSkills": "Призыв роя",
+      "startingSkills": [
+        {
+          "name": "Призыв роя",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/c/c5/OE_SummonSwarmBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200431&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Сопротивляется стихиям",
         "description": "Неуязвим для отрицательных эффектов в бою и на карте приключений. Существа в его армии получают –{0}% магического урона и ещё –{1}% за уровни героя: каждые {2}."
@@ -1638,7 +2301,16 @@
       "name": "Чернорог",
       "castle": "schism",
       "class": "oathkeeper",
-      "startingSkills": "Причастие к Бездне, Волшебство",
+      "startingSkills": [
+        {
+          "name": "Причастие к Бездне",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f0/OE_AbyssalCommunionBasic.png/revision/latest/scale-to-width-down/96?cb=20251023050027&path-prefix=en"
+        },
+        {
+          "name": "Волшебство",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/d/d6/OE_SorceryBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203508&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Заклинатель",
         "description": "Наносит +10% урона заклинаниями и ещё +1% за уровни героя: каждые 2. Урон от заклинаний героя противника уменьшается на такое же значение."
@@ -1653,7 +2325,16 @@
       "name": "Железный Господин",
       "castle": "schism",
       "class": "oathkeeper",
-      "startingSkills": "Причастие к Бездне, Дипломатия",
+      "startingSkills": [
+        {
+          "name": "Причастие к Бездне",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f0/OE_AbyssalCommunionBasic.png/revision/latest/scale-to-width-down/96?cb=20251023050027&path-prefix=en"
+        },
+        {
+          "name": "Дипломатия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/0/04/OE_DiplomacyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202224&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Сковывающие цепи",
         "description": "Увеличивает прирост конкубин в ваших городах на 1. В его армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Конкубины противника теряют такое же количество атаки и защиты."
@@ -1668,7 +2349,16 @@
       "name": "Янхей",
       "castle": "schism",
       "class": "oathkeeper",
-      "startingSkills": "Причастие к Бездне, Интеллект",
+      "startingSkills": [
+        {
+          "name": "Причастие к Бездне",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f0/OE_AbyssalCommunionBasic.png/revision/latest/scale-to-width-down/96?cb=20251023050027&path-prefix=en"
+        },
+        {
+          "name": "Интеллект",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/3/36/OE_IntelligenceBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202523&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Ловкач",
         "description": "Увеличивает прирост культистов в ваших городах на 1. В его армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Культисты противника теряют такое же количество атаки и защиты."
@@ -1683,7 +2373,12 @@
       "name": "Мара Матха",
       "castle": "schism",
       "class": "oathkeeper",
-      "startingSkills": "Причастие к Бездне (продвинутый уровень)",
+      "startingSkills": [
+        {
+          "name": "Причастие к Бездне (продвинутый уровень)",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/1/1b/OE_AbyssalCommunionAdvanced.png/revision/latest/scale-to-width-down/96?cb=20251023050036&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Собратья в холодной крови",
         "description": "Увеличивает прирост наездников на ага’шотхах в ваших городах на 1. В его армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Наездники на ага’шотхах противника теряют такое же количество атаки и защиты."
@@ -1698,7 +2393,16 @@
       "name": "Матастала Белая",
       "castle": "schism",
       "class": "oathkeeper",
-      "startingSkills": "Причастие к Бездне, Тактика",
+      "startingSkills": [
+        {
+          "name": "Причастие к Бездне",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f0/OE_AbyssalCommunionBasic.png/revision/latest/scale-to-width-down/96?cb=20251023050027&path-prefix=en"
+        },
+        {
+          "name": "Тактика",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/68/OE_TacticsBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203645&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Гроссмейстер",
         "description": "Получает +1 гекс к радиусу в тактической фазе. Существа в её армии получают +1 к инициативе за уровни героя: каждые 6."
@@ -1713,7 +2417,16 @@
       "name": "Нигиль",
       "castle": "schism",
       "class": "oathkeeper",
-      "startingSkills": "Причастие к Бездне, Логистика",
+      "startingSkills": [
+        {
+          "name": "Причастие к Бездне",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f0/OE_AbyssalCommunionBasic.png/revision/latest/scale-to-width-down/96?cb=20251023050027&path-prefix=en"
+        },
+        {
+          "name": "Логистика",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/1/1b/OE_LogisticsBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202712&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Путник",
         "description": "Получает +10% очков движения и ещё +2,5% за уровни героя: каждые 6. Значительно эффективнее передвигается по дорогам."
@@ -1728,7 +2441,16 @@
       "name": "Мученик Тхо",
       "castle": "schism",
       "class": "oathkeeper",
-      "startingSkills": "Причастие к Бездне, Магия дня",
+      "startingSkills": [
+        {
+          "name": "Причастие к Бездне",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f0/OE_AbyssalCommunionBasic.png/revision/latest/scale-to-width-down/96?cb=20251023050027&path-prefix=en"
+        },
+        {
+          "name": "Магия дня",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/63/OE_DaylightMagicBasic.png/revision/latest/scale-to-width-down/96?cb=20251023201958&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Алхимик",
         "description": "Ежедневно приносит +1 ртути и ещё +1 за уровни героя: каждые 5. Увеличивает количество ртути, найденной на карте, на 100%."
@@ -1743,7 +2465,16 @@
       "name": "Урго‑подменыш",
       "castle": "schism",
       "class": "oathkeeper",
-      "startingSkills": "Причастие к Бездне, Призыв аватара",
+      "startingSkills": [
+        {
+          "name": "Причастие к Бездне",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f0/OE_AbyssalCommunionBasic.png/revision/latest/scale-to-width-down/96?cb=20251023050027&path-prefix=en"
+        },
+        {
+          "name": "Призыв аватара",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/a/ab/OE_SummonAvatarBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203553&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Чистая сущность",
         "description": "Призываемый Урго аватар наносит чистый урон. При расчёте его характеристик учитывается +1 силы магии героя за уровни героя: каждые 3."
@@ -1758,7 +2489,16 @@
       "name": "Вальха",
       "castle": "schism",
       "class": "oathkeeper",
-      "startingSkills": "Причастие к Бездне, Первородная магия",
+      "startingSkills": [
+        {
+          "name": "Причастие к Бездне",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f0/OE_AbyssalCommunionBasic.png/revision/latest/scale-to-width-down/96?cb=20251023050027&path-prefix=en"
+        },
+        {
+          "name": "Первородная магия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/e/ea/OE_PrimalMagicBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203056&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Первородная материя",
         "description": "Получает дополнительные уровни ко всем первородным заклинаниям: +1 и ещё +1 уровень за уровни героя: каждые 10. Может использовать их без ограничений. Герой противника не может применять первородные заклинания."
@@ -1773,7 +2513,12 @@
       "name": "Дхюрви",
       "castle": "schism",
       "class": "riftspeaker",
-      "startingSkills": "Причастие к Бездне (продвинутый уровень)",
+      "startingSkills": [
+        {
+          "name": "Причастие к Бездне (продвинутый уровень)",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/1/1b/OE_AbyssalCommunionAdvanced.png/revision/latest/scale-to-width-down/96?cb=20251023050036&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Истинно верующая",
         "description": "Получает +1 к уровню Причастия после победы и +1 к максимальному уровню Причастия за каждые 8 уровней героя."
@@ -1788,7 +2533,16 @@
       "name": "Букет глаз",
       "castle": "schism",
       "class": "riftspeaker",
-      "startingSkills": "Причастие к Бездне, Призыв аватара",
+      "startingSkills": [
+        {
+          "name": "Причастие к Бездне",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f0/OE_AbyssalCommunionBasic.png/revision/latest/scale-to-width-down/96?cb=20251023050027&path-prefix=en"
+        },
+        {
+          "name": "Призыв аватара",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/a/ab/OE_SummonAvatarBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203553&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Посланник Бездны",
         "description": "Увеличивает прирост великих шотхов в ваших городах на 1. В его армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Великие шотхи противника теряют такое же количество атаки и защиты."
@@ -1803,7 +2557,16 @@
       "name": "Предатель Греллех",
       "castle": "schism",
       "class": "riftspeaker",
-      "startingSkills": "Причастие к Бездне, Нападение",
+      "startingSkills": [
+        {
+          "name": "Причастие к Бездне",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f0/OE_AbyssalCommunionBasic.png/revision/latest/scale-to-width-down/96?cb=20251023050027&path-prefix=en"
+        },
+        {
+          "name": "Нападение",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/d/d1/OE_OffenceBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203000&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Боец",
         "description": "Существа в его армии наносят +10% урона обычными атаками и ещё +1% за уровни героя: каждые 2. Кроме того, они наносят +1% урона в ближнем бою за уровни героя: каждые 2."
@@ -1818,7 +2581,16 @@
       "name": "Хель’Гхат, снежная королева",
       "castle": "schism",
       "class": "riftspeaker",
-      "startingSkills": "Причастие к Бездне, Оборона",
+      "startingSkills": [
+        {
+          "name": "Причастие к Бездне",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f0/OE_AbyssalCommunionBasic.png/revision/latest/scale-to-width-down/96?cb=20251023050027&path-prefix=en"
+        },
+        {
+          "name": "Оборона",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f1/OE_DefenceBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202126&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Ледяное сердце",
         "description": "Существа в её армии получают –10% урона от обычных атак и ещё –1% за уровни героя: каждые 2. Кроме того, они получают –1% урона в ближнем бою за уровни героя: каждые 2."
@@ -1833,7 +2605,16 @@
       "name": "Сестра Кейри",
       "castle": "schism",
       "class": "riftspeaker",
-      "startingSkills": "Причастие к Бездне, Магия ночи",
+      "startingSkills": [
+        {
+          "name": "Причастие к Бездне",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f0/OE_AbyssalCommunionBasic.png/revision/latest/scale-to-width-down/96?cb=20251023050027&path-prefix=en"
+        },
+        {
+          "name": "Магия ночи",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/d/d0/OE_NightshadeMagicBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202924&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Маска Луны",
         "description": "Владеет заклинанием «Искусная хватка теней». Эта версия заклинания также действует на всех противников рядом с целью. На время использования этого заклинания герой получает +1 к силе магии за уровни героя: каждые 3."
@@ -1853,7 +2634,16 @@
       "name": "Квинри",
       "castle": "schism",
       "class": "riftspeaker",
-      "startingSkills": "Причастие к Бездне, Лидерство",
+      "startingSkills": [
+        {
+          "name": "Причастие к Бездне",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f0/OE_AbyssalCommunionBasic.png/revision/latest/scale-to-width-down/96?cb=20251023050027&path-prefix=en"
+        },
+        {
+          "name": "Лидерство",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/e/e5/OE_LeadershipBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202606&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Простенький призыв",
         "description": "Увеличивает прирост ра’шотхов в ваших городах на 1. В её армии они получают +1 к скорости и инициативе, +20% к здоровью. Также они получают +1 к атаке и защите за уровни героя: каждые 3. Ра’шотхи противника теряют такое же количество атаки и защиты."
@@ -1868,7 +2658,16 @@
       "name": "Ра’Давок",
       "castle": "schism",
       "class": "riftspeaker",
-      "startingSkills": "Причастие к Бездне, Арканная магия",
+      "startingSkills": [
+        {
+          "name": "Причастие к Бездне",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f0/OE_AbyssalCommunionBasic.png/revision/latest/scale-to-width-down/96?cb=20251023050027&path-prefix=en"
+        },
+        {
+          "name": "Арканная магия",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f5/OE_ArcaneMagicBasic.png/revision/latest/scale-to-width-down/96?cb=20251023201707&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Магическая крепость",
         "description": "Владеет заклинанием «Искусный панцирь». Эта версия заклинания защищает цель от отрицательных эффектов и снятия эффектов. На время использования этого заклинания герой получает +1 к силе магии за уровни героя: каждые 3."
@@ -1888,7 +2687,16 @@
       "name": "Тёлхет",
       "castle": "schism",
       "class": "riftspeaker",
-      "startingSkills": "Причастие к Бездне, Логистика",
+      "startingSkills": [
+        {
+          "name": "Причастие к Бездне",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f0/OE_AbyssalCommunionBasic.png/revision/latest/scale-to-width-down/96?cb=20251023050027&path-prefix=en"
+        },
+        {
+          "name": "Логистика",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/1/1b/OE_LogisticsBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202712&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Звёздное очищение",
         "description": "Его удар героя наносит +40 базового урона и ещё +5 за уровни героя: каждые 3. Кроме того, он снимает с цели все положительные эффекты."
@@ -1903,7 +2711,16 @@
       "name": "Улькутх",
       "castle": "schism",
       "class": "riftspeaker",
-      "startingSkills": "Причастие к Бездне, Разведка",
+      "startingSkills": [
+        {
+          "name": "Причастие к Бездне",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f0/OE_AbyssalCommunionBasic.png/revision/latest/scale-to-width-down/96?cb=20251023050027&path-prefix=en"
+        },
+        {
+          "name": "Разведка",
+          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/3/3a/OE_ScoutingBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203329&path-prefix=en"
+        }
+      ],
       "specialty": {
         "name": "Следопыт",
         "description": "Всегда передвигается по пересечённой местности без штрафа. Увеличивает радиус обзора на 1 и ещё на 1 за уровни героя: каждые 5."

@@ -21,7 +21,7 @@ ENGLISH = "https://mightandmagic.fandom.com/api.php"
 RUSSIAN = "https://mightandmagic.fandom.com/ru/api.php"
 PORTRAIT_TYPES = (".webp", ".png", ".jpg")
 PORTRAIT_WIDTH = 256
-SPELL_ICON_WIDTH = 96
+ICON_WIDTH = 96
 
 # Castles in the game's own order; each has one might class and one magic class.
 CASTLES = [
@@ -35,6 +35,39 @@ CASTLES = [
 
 STATS = {"Attack": "attack", "Defence": "defence", "Spell Power": "spellPower", "Knowledge": "knowledge"}
 SKILL_LEVELS = {"2": " (продвинутый уровень)", "3": " (экспертный уровень)"}
+SKILL_LEVEL_ICONS = {"1": "Basic", "2": "Advanced", "3": "Expert"}
+
+# The Russian name of each skill and the name its icon files carry on the wiki.
+SKILL_ICONS = {
+    "Арканная магия": "ArcaneMagic",
+    "Боевая магия": "BattleMagic",
+    "Боевой порядок": "Battlecraft",
+    "Вербовка": "Recruitment",
+    "Вознесение": "Righteousness",
+    "Волшебство": "Sorcery",
+    "Дипломатия": "Diplomacy",
+    "Интеллект": "Intelligence",
+    "Лидерство": "Leadership",
+    "Логистика": "Logistics",
+    "Магия дня": "DaylightMagic",
+    "Магия ночи": "NightshadeMagic",
+    "Нападение": "Offence",
+    "Некромантия": "Necromancy",
+    "Оборона": "Defence",
+    "Первородная магия": "PrimalMagic",
+    "Призыв аватара": "SummonAvatar",
+    "Призыв роя": "SummonSwarm",
+    "Причастие к Бездне": "AbyssalCommunion",
+    "Проницательность": "Insight",
+    "Разведка": "Scouting",
+    "Сила Триумвирата": "TriumviratesStrength",
+    "Сопротивление": "Resistance",
+    "Тактика": "Tactics",
+    "Удача": "Luck",
+    "Чародейство": "Thaumaturgy",
+    "Шёпот стихий": "Murmuring",
+    "Экономика": "Economy",
+}
 
 
 def call(api, **params):
@@ -83,7 +116,7 @@ def letters(text):
 def spell_icons():
     """Links to the wiki's spell icons, keyed by the letters of the spell's English name."""
     files = [title.removeprefix("File:") for title in category_pages("Olden Era spell icons", namespace=6)]
-    links = linked_images(files, SPELL_ICON_WIDTH)
+    links = linked_images(files, ICON_WIDTH)
     return {letters(name.removeprefix("Spell ").removesuffix(".png").removesuffix(" OE")): link for name, link in links.items()}
 
 
@@ -149,11 +182,6 @@ def english_specialty(wikitext):
     return {"name": named_argument(traits[0], "name"), "description": named_argument(traits[0], "desc")}
 
 
-def english_skills(wikitext):
-    match = re.search(r"starts with ([^.\n]+)\.", wikitext)
-    return plain(match.group(1)) if match else None
-
-
 def english_background(wikitext):
     texts = template_bodies(wikitext, "text")
     return plain(texts[0]) if texts else None
@@ -170,7 +198,7 @@ def english_hero(title, wikitext, castle_id, class_id):
         "name": infobox_field(wikitext, "name") or re.sub(r"\s*\(.*\)$", "", title),
         "castle": castle_id,
         "class": class_id,
-        "startingSkills": english_skills(wikitext),
+        "startingSkills": [],
         "specialty": english_specialty(wikitext),
         "background": english_background(wikitext),
         "portraitFile": infobox_field(wikitext, "image"),
@@ -184,7 +212,16 @@ def uncommented(wikitext):
 
 def russian_skills(wikitext):
     skills = re.findall(r"\{\{Навык Olden Era\|([^|}]+)\|?(\d)?", wikitext)
-    return ", ".join(name.strip() + SKILL_LEVELS.get(level, "") for name, level in skills) or None
+    return [{"name": name.strip(), "level": level or "1"} for name, level in skills]
+
+
+def skill_icon_file(skill):
+    name = SKILL_ICONS.get(skill["name"])
+    return name and f"OE {name}{SKILL_LEVEL_ICONS[skill['level']]}.png"
+
+
+def shown_skill(skill, icons):
+    return {"name": skill["name"] + SKILL_LEVELS.get(skill["level"], ""), "icon": icons.get(skill_icon_file(skill))}
 
 
 def russian_specialty(wikitext):
@@ -254,20 +291,30 @@ def main(root):
     linked = linked_images([hero["portraitFile"] for hero in heroes if hero["portraitFile"]], PORTRAIT_WIDTH)
     icons = spell_icons()
 
-    def in_russian(hero):
+    def translated_hero(hero):
         page = from_russian_page(russian_texts.get(russian.get(titles[hero["id"]])))
-        translated = {**hero, **by_hand.get(hero["id"], {}), **page}
+        return {**hero, **by_hand.get(hero["id"], {}), **page}
+
+    translated_heroes = [translated_hero(hero) for hero in heroes]
+    skill_files = {skill_icon_file(skill) for hero in translated_heroes for skill in hero["startingSkills"]} - {None}
+    skill_icons = linked_images(sorted(skill_files), ICON_WIDTH)
+
+    def shown(translated):
+        hero = translated
         wiki_file = hero["portraitFile"]
         portrait = local_portrait(portraits, hero["id"], wiki_file) or linked.get((wiki_file or "").replace("_", " "))
-        granted = spells(translated, icons)
-        del translated["englishSpells"]
-        return {**translated, "spells": granted, "portrait": portrait}
+        return {
+            **{field: value for field, value in translated.items() if field != "englishSpells"},
+            "startingSkills": [shown_skill(skill, skill_icons) for skill in translated["startingSkills"]],
+            "spells": spells(translated, icons),
+            "portrait": portrait,
+        }
 
     roster = {
         "source": "https://mightandmagic.fandom.com (text CC BY-SA)",
         "castles": [{"id": castle_id, "name": name} for castle_id, name, _ in CASTLES],
         "classes": classes,
-        "heroes": [in_russian(hero) for hero in heroes],
+        "heroes": [shown(hero) for hero in translated_heroes],
     }
     (root / "src" / "game" / "roster.json").write_text(json.dumps(roster, ensure_ascii=False, indent=2) + "\n")
     print(f"{len(roster['heroes'])} heroes, {sum(1 for hero in roster['heroes'] if hero['portrait'])} portraits")

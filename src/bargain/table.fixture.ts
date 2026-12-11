@@ -8,7 +8,7 @@ const hero = (id: string, castle: string) => ({
   name: id,
   castle,
   class: `${castle}-might`,
-  startingSkills: null,
+  startingSkills: [],
   specialty: null,
   spells: [],
   background: null,

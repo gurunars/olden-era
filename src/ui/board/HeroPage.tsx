@@ -5,6 +5,7 @@ import type { Castle, Hero, HeroClass } from "../../game/roster";
 import { Portrait } from "../leaf/Portrait";
 import { HeroFacts } from "./HeroFacts";
 import { PriceSection } from "./PriceSection";
+import { StatLine } from "./StatLine";
 import { toneOf } from "./tones";
 
 interface Props {
@@ -31,7 +32,8 @@ export const HeroPage = ({ hero, heroClass, castle, board, phase, boardHref, cas
         <p className="page-kind">
           {heroClass.name}, <a href={castleHref}>{castle.name}</a>
         </p>
-        <HeroFacts hero={hero} heroClass={heroClass} />
+        <StatLine stats={heroClass.stats} />
+        <HeroFacts hero={hero} />
         <PriceSection
           title="Цена героя"
           target={{ kind: "hero", id: hero.id }}

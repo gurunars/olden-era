@@ -222,7 +222,7 @@
 
 .tooltip-head {
   display: grid;
-  grid-template-columns: 3.5rem 1fr;
+  grid-template-columns: 4.5rem 1fr;
   align-items: center;
   gap: 0.75rem;
   margin: 0.25rem 0 0.75rem;
@@ -261,56 +261,56 @@
   white-space: pre-line;
 }
 
-.spells {
+.abilities {
   list-style: none;
   margin: 0.25rem 0 0;
   padding: 0;
-  display: grid;
-  gap: 0.35rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
 }
 
-.spells li {
+.abilities li {
   display: flex;
   align-items: center;
-  gap: 0.6rem;
+  gap: 0.5rem;
   font-size: 0.85rem;
 }
 
-.spell-icon {
+.ability-icon {
   flex: none;
-  width: 2.5rem;
-  font-size: 0.7rem;
+  width: 2.25rem;
+  font-size: 0.65rem;
 }
 
-.spell-icon .portrait {
+.ability-icon .portrait {
   border: 1px solid #8a6a2a;
 }
 
-.stats {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 0.4rem;
-  margin: 0;
-}
-
-.stats div {
-  padding: 0.35rem 0.25rem;
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  text-align: center;
-  background: rgb(0 0 0 / 0.25);
-}
-
-.stats dt {
-  font-size: 0.65rem;
-  color: var(--muted);
-}
-
-.stats dd {
-  margin: 0;
+.stat-line {
+  list-style: none;
+  margin: 0.3rem 0 0;
+  padding: 0;
+  display: flex;
+  gap: 0.9rem;
   font-family: var(--display);
+  font-size: 1.05rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-line li {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.stat-line span {
+  font-size: 0.9em;
+}
+
+.page-main > .stat-line {
+  margin-top: -0.75rem;
   font-size: 1.25rem;
-  line-height: 1.2;
 }
 
 .page {

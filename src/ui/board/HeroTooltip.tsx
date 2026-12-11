@@ -2,6 +2,7 @@ import type { Castle, Hero, HeroClass } from "../../game/roster";
 import { Portrait } from "../leaf/Portrait";
 import { Tooltip, type Anchor } from "../leaf/Tooltip";
 import { HeroFacts } from "./HeroFacts";
+import { StatLine } from "./StatLine";
 import { toneOf } from "./tones";
 
 interface Props {
@@ -22,8 +23,9 @@ export const HeroTooltip = ({ anchor, hero, heroClass, castle }: Props) => (
         <span>
           {heroClass.name}, {castle.name}
         </span>
+        <StatLine stats={heroClass.stats} />
       </div>
     </header>
-    <HeroFacts hero={hero} heroClass={heroClass} />
+    <HeroFacts hero={hero} />
   </Tooltip>
 );

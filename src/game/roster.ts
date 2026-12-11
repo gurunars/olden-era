@@ -23,9 +23,10 @@ export interface HeroClass {
   readonly stats: Stats;
 }
 
-export interface Spell {
+/** A skill or a spell a hero starts with. */
+export interface Ability {
   readonly name: string;
-  /** Address of the spell's icon, or null when there is none. */
+  /** Address of its icon, or null when there is none. */
   readonly icon: string | null;
 }
 
@@ -34,10 +35,10 @@ export interface Hero {
   readonly name: string;
   readonly castle: string;
   readonly class: string;
-  readonly startingSkills: string | null;
+  readonly startingSkills: readonly Ability[];
   readonly specialty: { readonly name: string | null; readonly description: string | null } | null;
   /** Spells the hero knows from the start. */
-  readonly spells: readonly Spell[];
+  readonly spells: readonly Ability[];
   readonly background: string | null;
   /** Address of the picture, on this site or another, or null when there is none. */
   readonly portrait: string | null;
