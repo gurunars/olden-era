@@ -112,6 +112,7 @@ const Session = ({ link, roster, store, steps, saved }: Props & { readonly saved
       onCopyLink={() => void navigator.clipboard.writeText(`${location.origin}${location.pathname}${boardKey}`)}
       onLock={() => play({ kind: "lockPrices", salt: crypto.randomUUID() })}
       onUnlock={() => play({ kind: "unlockPrices" })}
+      onReset={() => confirm("Сбросить все ваши цены, включая мета-штрафы?") && play({ kind: "resetPrices" })}
       onPrice={onPrice}
       onPick={onPick}
       meta={link.open?.view === "meta"}

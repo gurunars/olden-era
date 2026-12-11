@@ -1,7 +1,7 @@
 import { useState } from "react";
 import type { Board } from "../../bargain/board";
 import type { Phase } from "../../bargain/phase";
-import { charge, priceOf, spent, withinBudget, type Target } from "../../bargain/prices";
+import { charge, priceOf, spent, withinBudget, type Prices, type Target } from "../../bargain/prices";
 import { findCastle, findClass, findHero, type Hero, type Roster } from "../../game/roster";
 import { Meter } from "../leaf/Meter";
 import type { Anchor } from "../leaf/Tooltip";
@@ -33,6 +33,7 @@ interface Props {
   /** Whether the meta prices dialog is open. */
   readonly meta: boolean;
   readonly onMeta: () => void;
+  readonly onReset: () => void;
 }
 
 type PriceList = "theirs" | "mine";
@@ -59,10 +60,12 @@ const PointedTooltip = ({ roster, pointed }: { readonly roster: Roster; readonly
   ) : null;
 };
 
+const anyPrice = (prices: Prices) => [prices.castles, prices.heroes, prices.specialties].some((shelf) => Object.keys(shelf ?? {}).length > 0);
+
 const nameOf = (roster: Roster, target: Target) =>
   (target.kind === "hero" ? findHero(roster, target.id) : findCastle(roster, target.id))?.name ?? target.id;
 
-export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, hrefOf, onCopyLink, onLock, onUnlock, onPrice, trading, onTrade, onCloseTrade, onTradeMore, onPick, meta, onMeta }: Props) => {
+export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, hrefOf, onCopyLink, onLock, onUnlock, onPrice, trading, onTrade, onCloseTrade, onTradeMore, onPick, meta, onMeta, onReset }: Props) => {
   const [pointed, setPointed] = useState<Pointed | null>(null);
   const [shown, setShown] = useState<PriceList>("theirs");
   const theirPrices = "theirPrices" in phase ? phase.theirPrices : null;
@@ -70,8 +73,11 @@ export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, href
   return (
     <main className="board">
       <header className="board-head">
-        <a href="#/" className="home-link">
-          Olden Era: торг
+        <a href="#/" className="home-link" aria-label="Olden Era: торг, к списку досок">
+          <span className="home-title">Olden Era: торг</span>
+          <span className="home-icon" aria-hidden="true">
+            ⌂
+          </span>
         </a>
         {(phase.kind === "pricing" || phase.kind === "awaitingPrices") && (
           <Meter label="Бюджет" used={spent(roster, board.draft, board.terms)} limit={board.terms.budget} />
@@ -82,6 +88,18 @@ export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, href
           title={opponentOnline ? "Соперник на связи" : "Соперник не на связи"}
           aria-label={opponentOnline ? "Соперник на связи" : "Соперник не на связи"}
         />
+        {phase.kind === "pricing" && (
+          <button
+            type="button"
+            className="action"
+            title="Сбросить все свои цены"
+            aria-label="Сбросить цены"
+            disabled={!anyPrice(board.draft)}
+            onClick={onReset}
+          >
+            ↺
+          </button>
+        )}
         <button type="button" className="action" title="Мета-штрафы по типу специализации" aria-label="Мета-штрафы" onClick={onMeta}>
           🎯
         </button>

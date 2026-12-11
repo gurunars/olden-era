@@ -3,12 +3,13 @@ import { pricesDue, pricesEditable, type Board } from "./board";
 import { merged, type Ledger } from "./ledger";
 import { allowedHero, phase } from "./phase";
 import { specialtyKinds } from "../game/specialties";
-import { priced, withinBudget, type Target } from "./prices";
+import { noPrices, priced, withinBudget, type Target } from "./prices";
 
 export type Move =
   | { readonly kind: "price"; readonly target: Target; readonly amount: number }
   | { readonly kind: "lockPrices"; readonly salt: string }
   | { readonly kind: "unlockPrices" }
+  | { readonly kind: "resetPrices" }
   | { readonly kind: "pick"; readonly hero: string; readonly salt: string }
   | { readonly kind: "hear"; readonly from: string; readonly ledger: Ledger };
 
@@ -40,6 +41,8 @@ export const nextBoard = (roster: Roster, board: Board, move: Move): Board => {
       return board.pricesSalt === null && withinBudget(roster, board.draft, board.terms)
         ? { ...board, pricesSalt: move.salt }
         : board;
+    case "resetPrices":
+      return board.pricesSalt === null ? { ...board, draft: noPrices } : board;
     case "unlockPrices":
       return board.pricesSalt !== null && pricesEditable(board) ? { ...board, pricesSalt: null } : board;
     case "pick":

@@ -70,6 +70,7 @@ export const moved = (table: Table, who: keyof Table, ...moves: Move[]): Table =
 export const price = (target: Target, amount: number): Move => ({ kind: "price", target, amount });
 export const lock = (salt: string): Move => ({ kind: "lockPrices", salt });
 export const unlock: Move = { kind: "unlockPrices" };
+export const reset: Move = { kind: "resetPrices" };
 export const pick = (hero: string, salt: string): Move => ({ kind: "pick", hero, salt });
 
 /** Both players have locked: Anna charges 30 for Stinger and rewards Ister with 20; Boris charges 10 for Temple and 5 for Aeos. */

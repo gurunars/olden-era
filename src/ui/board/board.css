@@ -23,6 +23,8 @@
 }
 
 .home-link {
+  flex: 0 1 auto;
+  min-width: 0;
   margin-right: auto;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -517,6 +519,32 @@
   .board-head .meter .meter-text > span:first-child {
     display: none;
   }
+
+  .board-head .meter {
+    flex: 1 1 6rem;
+    min-width: 0;
+  }
+
+  .home-title {
+    display: none;
+  }
+
+  .home-link {
+    flex: none;
+  }
+
+  .home-link .home-icon {
+    display: inline;
+    font-size: 1.6rem;
+  }
+}
+
+.home-icon {
+  display: none;
+}
+
+.board-head .action {
+  flex: none;
 }
 
 .fab-quiet {
@@ -684,4 +712,8 @@
   letter-spacing: -0.03em;
   white-space: nowrap;
   color: #f1d58a;
+}
+
+.action:disabled {
+  opacity: 0.35;
 }

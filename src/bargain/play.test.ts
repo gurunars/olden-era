@@ -3,7 +3,7 @@ import { said } from "./board";
 import { phase, type Phase } from "./phase";
 import { nextBoard } from "./play";
 import { seal } from "./seal";
-import { aHero, castle, lock, moved, unlock, pick, price, pricedTable, roster, specialty, synced, table, terms, type Table } from "./table.fixture";
+import { aHero, castle, lock, moved, unlock, pick, price, pricedTable, reset, roster, specialty, synced, table, terms, type Table } from "./table.fixture";
 
 const phases = (table: Table) => ({ anna: phase(roster, table.anna), boris: phase(roster, table.boris) });
 
@@ -183,4 +183,14 @@ test("a meta price on a specialty kind reaches the opponent and is charged to th
   expect(both.boris.theirs.prices?.value.specialties).toEqual({ logistics: 10 });
   const ended = moved(moved(both, "anna", pick("stinger", "s1")), "boris", pick("aeos", "s2"));
   expect(settled(phase(roster, ended.anna)).settlement.theyPay).toBe(10);
+});
+
+test("reset clears every price a player has set, castle, hero and meta alike, while they are still setting them", () => {
+  const priced = moved(table(), "anna", price(aHero("stinger"), 30), price(castle("hive"), 5), price(specialty("logistics"), 2), reset);
+  expect(priced.anna.draft).toEqual({ castles: {}, heroes: {}, specialties: {} });
+});
+
+test("reset does nothing to prices already locked", () => {
+  const locked = moved(table(), "anna", price(aHero("stinger"), 30), lock("a"), reset);
+  expect(locked.anna.draft.heroes).toEqual({ stinger: 30 });
 });
