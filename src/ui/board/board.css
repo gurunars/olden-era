@@ -1,0 +1,382 @@
+.board {
+  padding: 1rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.board-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.home-link {
+  margin-right: auto;
+  font-family: var(--display);
+  font-size: 1.3rem;
+  text-decoration: none;
+}
+
+.presence {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.presence::before {
+  content: "";
+  display: inline-block;
+  width: 0.6em;
+  height: 0.6em;
+  margin-right: 0.4em;
+  border-radius: 50%;
+  background: var(--muted);
+}
+
+.presence-on {
+  color: var(--gain);
+}
+
+.presence-on::before {
+  background: var(--gain);
+}
+
+.status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 2rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.status > div:first-child {
+  flex: 1 1 20rem;
+}
+
+.status p {
+  color: var(--muted);
+  max-width: 70ch;
+}
+
+.status strong {
+  color: var(--accent);
+}
+
+.status-settled {
+  border-color: var(--accent);
+}
+
+.status-settled h2 {
+  font-size: 1.5rem;
+  color: var(--accent);
+}
+
+.status-broken {
+  border-color: var(--cost);
+}
+
+.price-lists {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.price-lists button {
+  padding: 0.35rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+}
+
+.price-lists button[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: #1c1405;
+  background: var(--accent);
+}
+
+.castles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr));
+  gap: 0.75rem;
+  align-items: start;
+}
+
+.castle {
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--tone);
+  border-radius: 10px;
+  background: var(--panel);
+}
+
+.castle-title {
+  display: flex;
+  text-decoration: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--display);
+  font-size: 1.1rem;
+  color: color-mix(in oklab, var(--tone) 60%, white);
+}
+
+.class-group h3 {
+  margin: 0.6rem 0.75rem 0;
+  font-family: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: color-mix(in oklab, var(--tone) 60%, white);
+}
+
+.class-group h3 span {
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--muted);
+}
+
+.class-group + .class-group {
+  margin-top: 0.25rem;
+  border-top: 2px solid color-mix(in oklab, var(--tone) 45%, var(--line));
+}
+
+.heroes {
+  list-style: none;
+  margin: 0;
+  padding: 0.5rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.4rem;
+}
+
+.hero-face {
+  position: relative;
+  display: block;
+}
+
+.hero {
+  border: 2px solid transparent;
+  border-radius: 8px;
+  text-decoration: none;
+  display: grid;
+  gap: 0.15rem;
+}
+
+.hero:hover {
+  border-color: var(--line);
+}
+
+.hero-name {
+  font-size: 0.68rem;
+  line-height: 1.2;
+  color: var(--muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hero-price {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+}
+
+.hero-mark {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  border-radius: 0 0 6px 6px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #1c1405;
+  background: var(--accent);
+}
+
+.hero-mine,
+.hero-theirs {
+  border-color: var(--accent);
+}
+
+.hero-banned {
+  opacity: 0.35;
+}
+
+.hero-banned .hero-mark {
+  color: #fff;
+  background: var(--cost);
+}
+
+.tooltip-head {
+  display: grid;
+  grid-template-columns: 3.5rem 1fr;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0.25rem 0 0.75rem;
+}
+
+.tooltip-head strong {
+  display: block;
+  font-family: var(--display);
+  font-size: 1.15rem;
+  line-height: 1.2;
+  color: #f1d58a;
+}
+
+.tooltip-head span {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.tooltip-portrait .portrait {
+  border: 1px solid #8a6a2a;
+}
+
+.facts {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.facts h3 {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--accent);
+}
+
+.facts p {
+  font-size: 0.85rem;
+  white-space: pre-line;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.4rem;
+  margin: 0;
+}
+
+.stats div {
+  padding: 0.35rem 0.25rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  text-align: center;
+  background: rgb(0 0 0 / 0.25);
+}
+
+.stats dt {
+  font-size: 0.65rem;
+  color: var(--muted);
+}
+
+.stats dd {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+
+.page {
+  width: min(60rem, 100%);
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.page h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: var(--accent);
+}
+
+.page h1.castle-name {
+  color: color-mix(in oklab, var(--tone) 60%, white);
+}
+
+.page-body {
+  display: grid;
+  grid-template-columns: minmax(10rem, 16rem) 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+@media (max-width: 40rem) {
+  .page-body {
+    grid-template-columns: 1fr;
+  }
+
+  .page-portrait {
+    max-width: 12rem;
+  }
+}
+
+.page-portrait {
+  font-size: 3rem;
+}
+
+.page-portrait .portrait {
+  border: 1px solid #8a6a2a;
+  border-radius: 10px;
+}
+
+.page-main {
+  display: grid;
+  gap: 1.25rem;
+  justify-items: start;
+}
+
+.page-main > * {
+  width: 100%;
+}
+
+.page-main > button {
+  width: auto;
+}
+
+.page-kind {
+  margin-top: -1rem;
+  color: var(--muted);
+}
+
+.price-section {
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.price-editor {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 24rem;
+}
+
+.price-lines,
+.hero-links {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.hero-links {
+  margin-top: 0.5rem;
+  columns: 2 16rem;
+}
+
+.hero-links span {
+  color: var(--muted);
+}
+
+.background {
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.95rem;
+  color: var(--muted);
+  white-space: pre-line;
+  max-width: 70ch;
+}

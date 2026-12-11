@@ -1,0 +1,135 @@
+import { expect, test } from "vitest";
+import { said } from "./board";
+import { phase, type Phase } from "./phase";
+import { nextBoard } from "./play";
+import { seal } from "./seal";
+import { aHero, castle, lock, moved, pick, price, pricedTable, roster, synced, table, terms, type Table } from "./table.fixture";
+
+const phases = (table: Table) => ({ anna: phase(roster, table.anna), boris: phase(roster, table.boris) });
+
+const settled = (now: Phase) => {
+  if (now.kind !== "settled") throw new Error(`expected a settled board, got ${now.kind}`);
+  return now;
+};
+
+test("a player's prices stay hidden from the opponent until both have locked", () => {
+  const annaLocked = moved(table(), "anna", price(aHero("stinger"), 30), lock("a"));
+  expect(annaLocked.boris.theirs.prices).toBeNull();
+  expect(phases(annaLocked)).toEqual({ anna: { kind: "awaitingPrices" }, boris: { kind: "pricing", opponentLocked: true } });
+
+  const bothLocked = moved(annaLocked, "boris", lock("b"));
+  expect(bothLocked.boris.theirs.prices?.value.heroes).toEqual({ stinger: 30 });
+  expect(phases(bothLocked).anna.kind).toBe("picking");
+  expect(phases(bothLocked).boris.kind).toBe("picking");
+});
+
+test("locked prices are final", () => {
+  const locked = moved(table(), "anna", price(aHero("stinger"), 30), lock("a"));
+  const retried = moved(locked, "anna", price(aHero("stinger"), 0), price(castle("hive"), 5), lock("again"));
+  expect(retried.anna.draft).toEqual(locked.anna.draft);
+  expect(retried.anna.pricesSalt).toBe("a");
+});
+
+test("prices that overspend the budget cannot be locked", () => {
+  const overspent = moved(table(), "anna", price(castle("hive"), 34), lock("a"));
+  expect(overspent.anna.pricesSalt).toBeNull();
+  expect(phases(overspent).anna.kind).toBe("pricing");
+});
+
+test("nobody can pick before both sets of prices are open", () => {
+  const early = moved(table(), "anna", pick("aeos", "p"));
+  expect(early.anna.picks).toEqual([]);
+});
+
+test("a pick stays hidden until the other player has picked too", () => {
+  const annaPicked = moved(pricedTable(), "anna", pick("aeos", "p1"));
+  expect(annaPicked.boris.theirs.picks[0]?.opened).toBeNull();
+  expect(phases(annaPicked).anna).toMatchObject({ kind: "awaitingPick", myPick: "aeos" });
+  expect(phases(annaPicked).boris).toMatchObject({ kind: "picking", opponentPicked: true });
+});
+
+test("each player pays the opponent's price for the castle and the hero they picked, and both see the same debt", () => {
+  const done = moved(moved(pricedTable(), "anna", pick("aeos", "p1")), "boris", pick("stinger", "p2"));
+  const anna = settled(phases(done).anna);
+  const boris = settled(phases(done).boris);
+  expect(anna.settlement).toEqual({ iPay: 15, theyPay: 30, net: -15 });
+  expect(boris.settlement).toEqual({ iPay: 30, theyPay: 15, net: 15 });
+  expect(anna.theirPick).toBe("stinger");
+});
+
+test("a player who takes a rewarded pick is paid for it", () => {
+  const done = moved(moved(pricedTable(), "boris", pick("ister", "p1")), "anna", pick("stinger", "p2"));
+  expect(settled(phases(done).boris).settlement).toEqual({ iPay: -20, theyPay: 0, net: -20 });
+  expect(settled(phases(done).anna).settlement.net).toBe(20);
+});
+
+test("nobody owes more than the gold the game starts them with", () => {
+  const capped = pricedTable({ ...terms, goldCap: 10 });
+  const done = moved(moved(capped, "anna", pick("aeos", "p1")), "boris", pick("stinger", "p2"));
+  expect(settled(phases(done).boris).settlement.net).toBe(10);
+  expect(settled(phases(done).anna).settlement.net).toBe(-10);
+});
+
+test("when both pick the same hero it is banned and both pick again", () => {
+  const clash = moved(moved(pricedTable(), "anna", pick("aeos", "p1")), "boris", pick("aeos", "p2"));
+  expect(phases(clash).anna).toMatchObject({ kind: "picking", banned: ["aeos"], opponentPicked: false });
+  expect(phases(clash).boris).toMatchObject({ kind: "picking", banned: ["aeos"] });
+
+  const again = moved(clash, "anna", pick("aeos", "p3"));
+  expect(again.anna.picks).toHaveLength(1);
+
+  const done = moved(moved(clash, "anna", pick("ister", "p3")), "boris", pick("stinger", "p4"));
+  expect(settled(phases(done).anna)).toMatchObject({ myPick: "ister", theirPick: "stinger", banned: ["aeos"] });
+});
+
+test("a hero that does not exist cannot be picked", () => {
+  expect(moved(pricedTable(), "anna", pick("nobody", "p")).anna.picks).toEqual([]);
+});
+
+test("an opponent who opens different prices than they sealed is caught", () => {
+  const annaLocked = moved(table(), "anna", lock("a"));
+  const cheated = nextBoard(roster, annaLocked.anna, {
+    kind: "hear",
+    from: "boris",
+    ledger: { pricesSeal: seal({ value: { castles: {}, heroes: {} }, salt: "b" }), prices: { value: { castles: {}, heroes: { aeos: 90 } }, salt: "b" }, picks: [] },
+  });
+  expect(phase(roster, cheated)).toEqual({ kind: "broken", breach: "pricesDoNotMatchSeal" });
+});
+
+test("an opponent whose opened prices overspend the budget is caught", () => {
+  const greedy = { value: { castles: { temple: 90 }, heroes: {} }, salt: "b" };
+  const heard = nextBoard(roster, moved(table(), "anna", lock("a")).anna, {
+    kind: "hear",
+    from: "boris",
+    ledger: { pricesSeal: seal(greedy), prices: greedy, picks: [] },
+  });
+  expect(phase(roster, heard)).toEqual({ kind: "broken", breach: "pricesOverBudget" });
+});
+
+test("an opponent who opens a different pick than they sealed is caught", () => {
+  const annaPicked = moved(pricedTable(), "anna", pick("aeos", "p1"));
+  const theirs = said(annaPicked.boris);
+  const cheated = nextBoard(roster, annaPicked.anna, {
+    kind: "hear",
+    from: "boris",
+    ledger: { ...theirs, picks: [{ seal: seal({ value: "stinger", salt: "x" }), opened: { value: "ister", salt: "x" } }] },
+  });
+  expect(phase(roster, cheated)).toEqual({ kind: "broken", breach: "pickDoesNotMatchSeal" });
+});
+
+test("a third browser with the link cannot speak for the opponent", () => {
+  const seated = pricedTable();
+  const intruded = nextBoard(roster, seated.anna, {
+    kind: "hear",
+    from: "carol",
+    ledger: { ...said(seated.boris), picks: [{ seal: "forged", opened: null }] },
+  });
+  expect(intruded).toEqual(seated.anna);
+});
+
+test("a board saved in the browser mid-bargain carries on where it stopped", () => {
+  const annaPicked = moved(pricedTable(), "anna", pick("aeos", "p1"));
+  const reopened: Table = JSON.parse(JSON.stringify(annaPicked));
+  expect(phases(reopened)).toEqual(phases(annaPicked));
+  expect(settled(phases(moved(synced(reopened), "boris", pick("stinger", "p2"))).anna).settlement.net).toBe(-15);
+});

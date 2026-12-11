@@ -1,0 +1,19 @@
+.portrait {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.portrait-blank {
+  display: grid;
+  place-items: center;
+  font-family: var(--display);
+  font-size: 1.15em;
+  letter-spacing: 0.04em;
+  color: color-mix(in oklab, var(--tone) 35%, white);
+  background:
+    radial-gradient(circle at 50% 30%, color-mix(in oklab, var(--tone) 55%, transparent), transparent 70%),
+    color-mix(in oklab, var(--tone) 28%, var(--panel));
+}

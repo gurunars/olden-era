@@ -1,0 +1,112 @@
+:root {
+  --ground: #14110f;
+  --panel: #211c18;
+  --line: #3a322b;
+  --text: #efe6d8;
+  --muted: #a89b89;
+  --accent: #d9a441;
+  --cost: #c0392b;
+  --cost-text: #ff8a7a;
+  --gain: #6fcf7f;
+  --display: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--ground);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--display);
+  font-weight: 600;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin: 0 0 0.25rem;
+}
+
+h3 {
+  font-size: 1rem;
+  margin: 1rem 0 0.25rem;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--accent);
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+button.primary {
+  padding: 0.55rem 1.1rem;
+  border: 0;
+  border-radius: 8px;
+  font-weight: 700;
+  color: #1c1405;
+  background: var(--accent);
+}
+
+button.quiet {
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: transparent;
+}
+
+input {
+  width: 100%;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--ground);
+}
+
+label {
+  display: grid;
+  gap: 0.25rem;
+}
+
+label > span,
+.hint {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.opening {
+  padding: 2rem;
+  color: var(--muted);
+}
