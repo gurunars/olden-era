@@ -1,7 +1,7 @@
 import { useState } from "react";
 import type { Board } from "../../bargain/board";
 import type { Phase } from "../../bargain/phase";
-import { charge, priceOf, type Target } from "../../bargain/prices";
+import { charge, priceOf, withinBudget, type Target } from "../../bargain/prices";
 import { findCastle, findClass, type Hero, type Roster } from "../../game/roster";
 import type { Anchor } from "../leaf/Tooltip";
 import { CastleColumn, type ClassGroup } from "./CastleColumn";
@@ -58,11 +58,31 @@ export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, href
         <span className={opponentOnline ? "presence presence-on" : "presence"}>
           {opponentOnline ? "Соперник на связи" : "Соперник не на связи"}
         </span>
-        <button type="button" className="quiet" onClick={onCopyLink}>
-          Скопировать ссылку на доску
-        </button>
+        <div className="board-actions">
+          {phase.kind === "pricing" && (
+            <button
+              type="button"
+              className="action action-primary"
+              title="Зафиксировать цены"
+              aria-label="Зафиксировать цены"
+              disabled={!withinBudget(board.draft, board.terms)}
+              onClick={onLock}
+            >
+              🔒
+            </button>
+          )}
+          <button
+            type="button"
+            className="action"
+            title="Скопировать ссылку на доску"
+            aria-label="Скопировать ссылку на доску"
+            onClick={onCopyLink}
+          >
+            🔗
+          </button>
+        </div>
       </header>
-      <StatusPanel roster={roster} board={board} phase={phase} onLock={onLock} />
+      <StatusPanel roster={roster} board={board} phase={phase} />
       {theirPrices && (
         <div className="price-lists" role="group" aria-label="Чьи цены показаны">
           <button type="button" aria-pressed={shown === "theirs"} onClick={() => setShown("theirs")}>

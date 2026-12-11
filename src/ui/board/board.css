@@ -412,3 +412,24 @@
   white-space: pre-line;
   max-width: 70ch;
 }
+
+.board-actions {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.action {
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 1rem;
+  line-height: 1;
+  background: transparent;
+}
+
+.action-primary {
+  border-color: var(--accent);
+  background: var(--accent);
+}

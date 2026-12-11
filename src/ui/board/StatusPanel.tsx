@@ -1,6 +1,6 @@
 import type { Board } from "../../bargain/board";
 import type { Breach, Phase } from "../../bargain/phase";
-import { spent, withinBudget } from "../../bargain/prices";
+import { spent } from "../../bargain/prices";
 import type { Settlement } from "../../bargain/settlement";
 import { findHero, type Roster } from "../../game/roster";
 import { gold } from "../leaf/gold";
@@ -10,7 +10,6 @@ interface Props {
   readonly roster: Roster;
   readonly board: Board;
   readonly phase: Phase;
-  readonly onLock: () => void;
 }
 
 const breaches: Readonly<Record<Breach, string>> = {
@@ -37,7 +36,7 @@ const bannedNote = (roster: Roster, banned: readonly string[]) =>
     <p className="hint">Запрещены, потому что вы оба их выбрали: {banned.map((hero) => nameOf(roster, hero)).join(", ")}.</p>
   );
 
-export const StatusPanel = ({ roster, board, phase, onLock }: Props) => {
+export const StatusPanel = ({ roster, board, phase }: Props) => {
   switch (phase.kind) {
     case "pricing":
       return (
@@ -46,13 +45,10 @@ export const StatusPanel = ({ roster, board, phase, onLock }: Props) => {
             <h2>Раунд 1: назначьте цены</h2>
             <p>
               Откройте замок или героя, чтобы назначить сопернику штраф или награду за игру им. На портрете видна вся
-              цена героя вместе с ценой замка. Соперник ничего не увидит, пока вы оба не зафиксируете цены. {phase.opponentLocked && <strong>Соперник уже зафиксировал цены.</strong>}
+              цена героя вместе с ценой замка. Соперник ничего не увидит, пока вы оба не зафиксируете цены кнопкой 🔒 вверху. {phase.opponentLocked && <strong>Соперник уже зафиксировал цены.</strong>}
             </p>
           </div>
           <Meter label="Бюджет штрафов" used={spent(board.draft, board.terms)} limit={board.terms.budget} />
-          <button type="button" className="primary" disabled={!withinBudget(board.draft, board.terms)} onClick={onLock}>
-            Зафиксировать цены
-          </button>
         </section>
       );
     case "awaitingPrices":
