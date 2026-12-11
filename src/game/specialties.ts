@@ -36,15 +36,12 @@ const rules: readonly Rule[] = [
   kind("tactics", "Тактика и скорость", /тактической\sфазе|к\sскорости\sвсех\sсуществ/),
 ];
 
-const other: SpecialtyKind = { id: "other", name: "Особые" };
+export const specialtyKinds: readonly SpecialtyKind[] = rules.flatMap((rule) => (rule.kind ? [rule.kind] : []));
 
-export const specialtyKinds: readonly SpecialtyKind[] = [...rules.flatMap((rule) => (rule.kind ? [rule.kind] : [])), other];
-
-/** The kind of a hero's specialty, read from what it does, or null when it is about one spell or one creature. */
+/** The kind of a hero's specialty, read from what it does, or null when it is about one spell or creature or fits no kind. */
 export const specialtyKindOfHero = (hero: Hero): SpecialtyKind | null => {
   const says = hero.specialty?.description ?? "";
-  const rule = rules.find((known) => known.says.test(says));
-  return rule ? rule.kind : other;
+  return rules.find((known) => known.says.test(says))?.kind ?? null;
 };
 
 export const specialtyKindOf = (hero: Hero): string | null => specialtyKindOfHero(hero)?.id ?? null;
