@@ -98,6 +98,7 @@ const Session = ({ link, roster, store, saved }: Props & { readonly saved: Board
       onCopyLink={() => void navigator.clipboard.writeText(`${location.origin}${location.pathname}${boardKey}`)}
       onLock={() => play({ kind: "lockPrices", salt: crypto.randomUUID() })}
       onUnlock={() => play({ kind: "unlockPrices" })}
+      onPrice={onPrice}
     />
   );
 };

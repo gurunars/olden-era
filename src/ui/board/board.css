@@ -516,3 +516,55 @@
   color: var(--accent);
   background: var(--panel);
 }
+
+.trade-picture {
+  flex: none;
+  width: 3rem;
+  font-size: 0.8rem;
+}
+
+.trade-picture .portrait {
+  border: 1px solid #8a6a2a;
+}
+
+.trade-subject {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+}
+
+.trade-subject strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--display);
+  font-size: 1.15rem;
+  color: #f1d58a;
+}
+
+.trade-subject span {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.trade-more {
+  flex: none;
+  align-self: flex-start;
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 1px solid #8a6a2a;
+  border-radius: 8px;
+  font-size: 1.4rem;
+  color: var(--accent);
+}
+
+.trade-note {
+  margin: 0.75rem 0 0;
+}
+
+.modal-foot .meter {
+  flex: 1;
+  min-width: 0;
+}

@@ -2,13 +2,15 @@ import { useState } from "react";
 import type { Board } from "../../bargain/board";
 import type { Phase } from "../../bargain/phase";
 import { charge, priceOf, spent, withinBudget, type Target } from "../../bargain/prices";
-import { findCastle, findClass, type Hero, type Roster } from "../../game/roster";
+import { findCastle, findClass, findHero, type Hero, type Roster } from "../../game/roster";
 import { Meter } from "../leaf/Meter";
 import type { Anchor } from "../leaf/Tooltip";
 import { CastleColumn, type ClassGroup } from "./CastleColumn";
 import type { Mark } from "./HeroTile";
 import { HeroTooltip } from "./HeroTooltip";
 import { StatusPanel } from "./StatusPanel";
+import { toneOf } from "./tones";
+import { TradeModal, type Subject } from "./TradeModal";
 
 interface Props {
   readonly roster: Roster;
@@ -20,6 +22,7 @@ interface Props {
   readonly onCopyLink: () => void;
   readonly onLock: () => void;
   readonly onUnlock: () => void;
+  readonly onPrice: (target: Target, amount: number) => void;
 }
 
 type PriceList = "theirs" | "mine";
@@ -46,8 +49,23 @@ const PointedTooltip = ({ roster, pointed }: { readonly roster: Roster; readonly
   ) : null;
 };
 
-export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, hrefOf, onCopyLink, onLock, onUnlock }: Props) => {
+const subjectOf = (roster: Roster, target: Target): Subject | null => {
+  if (target.kind === "castle") {
+    const castle = findCastle(roster, target.id);
+    return castle ? { target, name: castle.name, brief: "Замок", picture: null, tone: toneOf(castle.id) } : null;
+  }
+  const hero = findHero(roster, target.id);
+  const heroClass = hero && findClass(roster, hero.class);
+  const castle = hero && findCastle(roster, hero.castle);
+  return hero && heroClass && castle
+    ? { target, name: hero.name, brief: `${heroClass.name}, ${castle.name}`, picture: hero.portrait, tone: toneOf(castle.id) }
+    : null;
+};
+
+export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, hrefOf, onCopyLink, onLock, onUnlock, onPrice }: Props) => {
   const [pointed, setPointed] = useState<Pointed | null>(null);
+  const [trading, setTrading] = useState<Target | null>(null);
+  const subject = trading && subjectOf(roster, trading);
   const [shown, setShown] = useState<PriceList>("theirs");
   const theirPrices = "theirPrices" in phase ? phase.theirPrices : null;
   const prices = theirPrices && shown === "theirs" ? theirPrices : board.draft;
@@ -116,10 +134,29 @@ export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, href
             heroAmount={(hero) => charge(prices, hero)}
             heroMark={(hero) => markOf(phase, hero)}
             onPoint={(hero, anchor) => setPointed(anchor && { hero, anchor })}
+            onOpen={
+              phase.kind === "pricing"
+                ? (target) => {
+                    setPointed(null);
+                    setTrading(target);
+                  }
+                : null
+            }
           />
         ))}
       </div>
       {pointed && <PointedTooltip roster={roster} pointed={pointed} />}
+      {subject && phase.kind === "pricing" && (
+        <TradeModal
+          subject={subject}
+          draft={board.draft}
+          terms={board.terms}
+          price={priceOf(board.draft, subject.target)}
+          moreHref={hrefOf(subject.target)}
+          onPrice={(amount) => onPrice(subject.target, amount)}
+          onClose={() => setTrading(null)}
+        />
+      )}
     </main>
   );
 };

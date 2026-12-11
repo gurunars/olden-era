@@ -1,0 +1,39 @@
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: rgb(0 0 0 / 0.6);
+}
+
+.modal {
+  width: min(24rem, 100%);
+  border: 1px solid #8a6a2a;
+  border-radius: 12px;
+  background:
+    radial-gradient(circle at 50% 0%, rgb(217 164 65 / 0.12), transparent 60%),
+    var(--panel);
+  box-shadow: 0 12px 40px rgb(0 0 0 / 0.7);
+}
+
+.modal-head,
+.modal-body,
+.modal-foot {
+  padding: 0.9rem 1rem;
+}
+
+.modal-head {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.modal-foot {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-top: 1px solid var(--line);
+}

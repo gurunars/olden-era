@@ -1,0 +1,83 @@
+.signed {
+  --signed: var(--cost-text);
+  display: grid;
+  gap: 0.75rem;
+}
+
+.signed-plus {
+  --signed: var(--gain);
+}
+
+.signed-toggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--ground);
+}
+
+.signed-toggle button {
+  padding: 0.45rem;
+  border: 0;
+  border-radius: 7px;
+  font-weight: 700;
+  color: var(--muted);
+  background: transparent;
+}
+
+.signed-toggle .signed-side-minus[aria-checked="true"] {
+  color: #fff;
+  background: var(--cost);
+}
+
+.signed-toggle .signed-side-plus[aria-checked="true"] {
+  color: #06210f;
+  background: var(--gain);
+}
+
+.signed-field {
+  display: flex;
+  align-items: center;
+  border: 2px solid var(--signed);
+  border-radius: 10px;
+  background: var(--ground);
+}
+
+.signed-glyph {
+  flex: none;
+  width: 2.75rem;
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--signed);
+}
+
+.signed-field input {
+  border: 0;
+  padding: 0.6rem 0.75rem 0.6rem 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--signed);
+  background: transparent;
+}
+
+.signed-field input:focus {
+  outline: none;
+}
+
+.signed-toggle button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.signed-field input {
+  appearance: textfield;
+}
+
+.signed-field input::-webkit-inner-spin-button,
+.signed-field input::-webkit-outer-spin-button {
+  appearance: none;
+  margin: 0;
+}

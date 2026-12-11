@@ -1,7 +1,8 @@
 import type { Castle, ClassKind, Hero, HeroClass } from "../../game/roster";
 import { Amount } from "../leaf/Amount";
 import type { Anchor } from "../leaf/Tooltip";
-import { HeroTile, type Mark } from "./HeroTile";
+import type { Target } from "../../bargain/prices";
+import { HeroTile, opened, type Mark } from "./HeroTile";
 import { StatLine } from "./StatLine";
 import { toneOf } from "./tones";
 
@@ -19,13 +20,15 @@ interface Props {
   readonly heroAmount: (hero: Hero) => number;
   readonly heroMark: (hero: Hero) => Mark | null;
   readonly onPoint: (hero: Hero, anchor: Anchor | null) => void;
+  /** Opens a castle or hero in place instead of on its own page, when set. */
+  readonly onOpen: ((target: Target) => void) | null;
 }
 
 const kinds: Readonly<Record<ClassKind, string>> = { might: "Воины", magic: "Маги" };
 
-export const CastleColumn = ({ castle, groups, castleHref, castleAmount, heroHref, heroAmount, heroMark, onPoint }: Props) => (
+export const CastleColumn = ({ castle, groups, castleHref, castleAmount, heroHref, heroAmount, heroMark, onPoint, onOpen }: Props) => (
   <section className="castle" style={{ "--tone": toneOf(castle.id) } as React.CSSProperties}>
-    <a className="castle-title" href={castleHref}>
+    <a className="castle-title" href={castleHref} onClick={(event) => opened(event, onOpen && (() => onOpen({ kind: "castle", id: castle.id })))}>
       <span>{castle.name}</span>
       <Amount amount={castleAmount} />
     </a>
@@ -46,6 +49,7 @@ export const CastleColumn = ({ castle, groups, castleHref, castleAmount, heroHre
                 amount={heroAmount(hero)}
                 mark={heroMark(hero)}
                 onPoint={(anchor) => onPoint(hero, anchor)}
+                onOpen={onOpen && (() => onOpen({ kind: "hero", id: hero.id }))}
               />
             </li>
           ))}

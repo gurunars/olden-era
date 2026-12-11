@@ -15,12 +15,22 @@ interface Props {
   readonly mark: Mark | null;
   /** Called with where the tile is while the pointer or the keyboard is on it, and with null when it leaves. */
   readonly onPoint: (anchor: Anchor | null) => void;
+  /** Called instead of following the link on a plain click, when set. */
+  readonly onOpen: (() => void) | null;
 }
 
-export const HeroTile = ({ hero, href, amount, mark, onPoint }: Props) => (
+/** Opens in place on a plain click; a click with a modifier key still follows the link. */
+export const opened = (event: React.MouseEvent, onOpen: (() => void) | null) => {
+  if (onOpen === null || event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) return;
+  event.preventDefault();
+  onOpen();
+};
+
+export const HeroTile = ({ hero, href, amount, mark, onPoint, onOpen }: Props) => (
   <a
     className={mark ? `hero hero-${mark}` : "hero"}
     href={href}
+    onClick={(event) => opened(event, onOpen)}
     onMouseEnter={(event) => onPoint(event.currentTarget.getBoundingClientRect())}
     onMouseLeave={() => onPoint(null)}
     onFocus={(event) => onPoint(event.currentTarget.getBoundingClientRect())}
