@@ -11,6 +11,7 @@ const hero = (id: string, castle: string) => ({
   startingSkills: [],
   specialty: null,
   spells: [],
+  stats: { attack: 1, defence: 1, spellPower: 1, knowledge: 1 },
   army: [],
   morale: 0,
   luck: 0,
@@ -23,7 +24,6 @@ const mightClass = (castle: string) => ({
   name: `${castle} might`,
   castle,
   kind: "might" as const,
-  stats: { attack: 1, defence: 1, spellPower: 1, knowledge: 1 },
 });
 
 export const roster: Roster = {

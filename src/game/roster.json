@@ -31,145 +31,73 @@
       "id": "knight",
       "name": "Рыцарь",
       "castle": "temple",
-      "kind": "might",
-      "stats": {
-        "attack": 2,
-        "defence": 3,
-        "spellPower": 1,
-        "knowledge": 1
-      }
+      "kind": "might"
     },
     {
       "id": "cleric",
       "name": "Клерик",
       "castle": "temple",
-      "kind": "magic",
-      "stats": {
-        "attack": 1,
-        "defence": 1,
-        "spellPower": 2,
-        "knowledge": 3
-      }
+      "kind": "magic"
     },
     {
       "id": "death-knight",
       "name": "Рыцарь смерти",
       "castle": "necropolis",
-      "kind": "might",
-      "stats": {
-        "attack": 3,
-        "defence": 1,
-        "spellPower": 1,
-        "knowledge": 2
-      }
+      "kind": "might"
     },
     {
       "id": "necromancer",
       "name": "Некромант",
       "castle": "necropolis",
-      "kind": "magic",
-      "stats": {
-        "attack": 1,
-        "defence": 0,
-        "spellPower": 2,
-        "knowledge": 4
-      }
+      "kind": "magic"
     },
     {
       "id": "warden",
       "name": "Страж",
       "castle": "grove",
-      "kind": "might",
-      "stats": {
-        "attack": 2,
-        "defence": 1,
-        "spellPower": 2,
-        "knowledge": 2
-      }
+      "kind": "might"
     },
     {
       "id": "druid",
       "name": "Друид",
       "castle": "grove",
-      "kind": "magic",
-      "stats": {
-        "attack": 1,
-        "defence": 2,
-        "spellPower": 2,
-        "knowledge": 2
-      }
+      "kind": "magic"
     },
     {
       "id": "overlord",
       "name": "Повелитель",
       "castle": "dungeon",
-      "kind": "might",
-      "stats": {
-        "attack": 2,
-        "defence": 2,
-        "spellPower": 1,
-        "knowledge": 2
-      }
+      "kind": "might"
     },
     {
       "id": "warlock",
       "name": "Чернокнижник",
       "castle": "dungeon",
-      "kind": "magic",
-      "stats": {
-        "attack": 0,
-        "defence": 2,
-        "spellPower": 2,
-        "knowledge": 3
-      }
+      "kind": "magic"
     },
     {
       "id": "enforcer",
       "name": "Надзиратель",
       "castle": "hive",
-      "kind": "might",
-      "stats": {
-        "attack": 4,
-        "defence": 0,
-        "spellPower": 2,
-        "knowledge": 1
-      }
+      "kind": "might"
     },
     {
       "id": "herald",
       "name": "Глашатай",
       "castle": "hive",
-      "kind": "magic",
-      "stats": {
-        "attack": 1,
-        "defence": 0,
-        "spellPower": 4,
-        "knowledge": 2
-      }
+      "kind": "magic"
     },
     {
       "id": "oathkeeper",
       "name": "Хранитель клятвы",
       "castle": "schism",
-      "kind": "might",
-      "stats": {
-        "attack": 3,
-        "defence": 1,
-        "spellPower": 1,
-        "knowledge": 2
-      }
+      "kind": "might"
     },
     {
       "id": "riftspeaker",
       "name": "Вестник Разлома",
       "castle": "schism",
-      "kind": "magic",
-      "stats": {
-        "attack": 1,
-        "defence": 1,
-        "spellPower": 3,
-        "knowledge": 2
-      }
+      "kind": "magic"
     }
   ],
   "heroes": [
@@ -215,6 +143,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 3,
+        "spellPower": 1,
+        "knowledge": 1
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/9/9c/AeosTheExalted.png/revision/latest?cb=20241101222019&path-prefix=en"
     },
     {
@@ -259,6 +193,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 3,
+        "spellPower": 1,
+        "knowledge": 1
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/d/de/HereticAvis.png/revision/latest?cb=20241102190223&path-prefix=en"
     },
     {
@@ -299,6 +239,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 3,
+        "spellPower": 1,
+        "knowledge": 1
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/d/d0/LordEdgar.png/revision/latest/scale-to-width-down/256?cb=20251017155102&path-prefix=en"
     },
     {
@@ -343,6 +289,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 3,
+        "spellPower": 1,
+        "knowledge": 1
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/2/21/Ister.png/revision/latest?cb=20241102190237&path-prefix=en"
     },
     {
@@ -387,6 +339,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fesquire.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 3,
+        "spellPower": 1,
+        "knowledge": 1
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/0/05/JohnJohnson.png/revision/latest/scale-to-width-down/256?cb=20251017154819&path-prefix=en"
     },
     {
@@ -426,6 +384,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fsunlight_cavalry.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 3,
+        "spellPower": 1,
+        "knowledge": 1
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/4/4f/Keandra.png/revision/latest/scale-to-width-down/256?cb=20251017154646&path-prefix=en"
     },
     {
@@ -470,6 +434,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fcrossbowman.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 3,
+        "spellPower": 1,
+        "knowledge": 1
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/7/70/Kestrel.png/revision/latest/scale-to-width-down/256?cb=20251018182508&path-prefix=en"
     },
     {
@@ -514,6 +484,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 3,
+        "spellPower": 1,
+        "knowledge": 1
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/a/a0/LeonSticky-Fingers.png/revision/latest?cb=20241102190320&path-prefix=en"
     },
     {
@@ -558,6 +534,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 3,
+        "spellPower": 1,
+        "knowledge": 1
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/9/9a/OldLordMandall.png/revision/latest/scale-to-width-down/256?cb=20251018190011&path-prefix=en"
     },
     {
@@ -586,6 +568,12 @@
       "morale": 2,
       "luck": 1,
       "army": [],
+      "stats": {
+        "attack": 2,
+        "defence": 3,
+        "spellPower": 1,
+        "knowledge": 1
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/9/90/Valentina.png/revision/latest/scale-to-width-down/256?cb=20260502014900&path-prefix=en"
     },
     {
@@ -635,6 +623,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 1,
+        "spellPower": 2,
+        "knowledge": 3
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/7/72/AnastasiaTheMeek.png/revision/latest?cb=20241102190343&path-prefix=en"
     },
     {
@@ -679,6 +673,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 1,
+        "spellPower": 2,
+        "knowledge": 3
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/f/f4/Clarissa.png/revision/latest/scale-to-width-down/256?cb=20251017155301&path-prefix=en"
     },
     {
@@ -723,6 +723,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 1,
+        "spellPower": 2,
+        "knowledge": 3
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/6/6d/MerryElias.png/revision/latest?cb=20241102190410&path-prefix=en"
     },
     {
@@ -772,6 +778,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 1,
+        "spellPower": 2,
+        "knowledge": 3
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/d/de/Julius.png/revision/latest/scale-to-width-down/256?cb=20251018190500&path-prefix=en"
     },
     {
@@ -816,6 +828,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 1,
+        "spellPower": 2,
+        "knowledge": 3
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/38/LiaTheUntetheredOne.png/revision/latest/scale-to-width-down/256?cb=20251017155452&path-prefix=en"
     },
     {
@@ -865,6 +883,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 1,
+        "spellPower": 2,
+        "knowledge": 3
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/d/d0/Nadir.png/revision/latest?cb=20241102190420&path-prefix=en"
     },
     {
@@ -909,6 +933,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 1,
+        "spellPower": 2,
+        "knowledge": 3
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/2/2b/Pip.png/revision/latest?cb=20241102190439&path-prefix=en"
     },
     {
@@ -958,6 +988,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgriffin.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 1,
+        "spellPower": 2,
+        "knowledge": 3
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/1/12/OE_Vesper.png/revision/latest/scale-to-width-down/256?cb=20251017152310&path-prefix=en"
     },
     {
@@ -1002,6 +1038,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flightweaver.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 1,
+        "spellPower": 2,
+        "knowledge": 3
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/6/66/Zenith.png/revision/latest?cb=20241102190449&path-prefix=en"
     },
     {
@@ -1046,6 +1088,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 3,
+        "defence": 1,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/8/82/Bulwark.png/revision/latest?cb=20241102190526&path-prefix=en"
     },
     {
@@ -1074,6 +1122,12 @@
       "morale": 0,
       "luck": 0,
       "army": [],
+      "stats": {
+        "attack": 3,
+        "defence": 1,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/1/15/HeroGalthranOE.png/revision/latest/scale-to-width-down/256?cb=20260502013431&path-prefix=en"
     },
     {
@@ -1108,6 +1162,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Favatar_of_war.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 3,
+        "defence": 1,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/5/59/Kel%27Ghul.png/revision/latest?cb=20241102190542&path-prefix=en"
     },
     {
@@ -1152,6 +1212,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 3,
+        "defence": 1,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/f/fe/King-of-Kings.png/revision/latest?cb=20241102190646&path-prefix=en"
     },
     {
@@ -1201,6 +1267,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 3,
+        "defence": 1,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/f/ff/Marl.png/revision/latest?cb=20241102190551&path-prefix=en"
     },
     {
@@ -1245,6 +1317,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 3,
+        "defence": 1,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/c/c2/Natalida.png/revision/latest?cb=20241101221856&path-prefix=en"
     },
     {
@@ -1289,6 +1367,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fskeleton.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 3,
+        "defence": 1,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/c/c8/Onkos.png/revision/latest?cb=20241102190603&path-prefix=en"
     },
     {
@@ -1333,6 +1417,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 3,
+        "defence": 1,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/3c/Tarius.png/revision/latest/scale-to-width-down/256?cb=20251019190434&path-prefix=en"
     },
     {
@@ -1377,6 +1467,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fflicker.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 0,
+        "spellPower": 2,
+        "knowledge": 4
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/9/96/Adahn.png/revision/latest/scale-to-width-down/256?cb=20251019190848&path-prefix=en"
     },
     {
@@ -1417,6 +1513,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 0,
+        "spellPower": 2,
+        "knowledge": 4
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/8/87/Funerella.png/revision/latest?cb=20241102190626&path-prefix=en"
     },
     {
@@ -1461,6 +1563,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgraverobber.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 0,
+        "spellPower": 2,
+        "knowledge": 4
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/1/1a/GuildmasterKlastor.png/revision/latest?cb=20241102190703&path-prefix=en"
     },
     {
@@ -1510,6 +1618,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 0,
+        "spellPower": 2,
+        "knowledge": 4
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/7/7c/Laura.png/revision/latest?cb=20241102190718&path-prefix=en"
     },
     {
@@ -1554,6 +1668,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 0,
+        "spellPower": 2,
+        "knowledge": 4
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/7/71/Mag.png/revision/latest?cb=20241102190742&path-prefix=en"
     },
     {
@@ -1598,6 +1718,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 0,
+        "spellPower": 2,
+        "knowledge": 4
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/5/54/MilossaTheGolden.png/revision/latest?cb=20241102190757&path-prefix=en"
     },
     {
@@ -1642,6 +1768,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 0,
+        "spellPower": 2,
+        "knowledge": 4
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/9/96/ShadespinnerOona.png/revision/latest?cb=20241102190809&path-prefix=en"
     },
     {
@@ -1691,6 +1823,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fpet.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 0,
+        "spellPower": 2,
+        "knowledge": 4
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/31/LordRufus.png/revision/latest?cb=20241102190730&path-prefix=en"
     },
     {
@@ -1724,6 +1862,12 @@
       "morale": 0,
       "luck": 0,
       "army": [],
+      "stats": {
+        "attack": 1,
+        "defence": 0,
+        "spellPower": 2,
+        "knowledge": 4
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/a/a2/HeroThantOE.png/revision/latest/scale-to-width-down/256?cb=20260502013522&path-prefix=en"
     },
     {
@@ -1764,6 +1908,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 1,
+        "spellPower": 2,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/b/ba/Aunt_Daliar.png/revision/latest/scale-to-width-down/256?cb=20260509002205&path-prefix=en"
     },
     {
@@ -1804,6 +1954,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 1,
+        "spellPower": 2,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/4/4b/Eith.png/revision/latest/scale-to-width-down/256?cb=20260509002619&path-prefix=en"
     },
     {
@@ -1849,6 +2005,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 1,
+        "spellPower": 2,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/6/65/Faleor.png/revision/latest/scale-to-width-down/256?cb=20260509002446&path-prefix=en"
     },
     {
@@ -1889,6 +2051,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Felf_tracker.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 1,
+        "spellPower": 2,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/3a/Gingertail.png/revision/latest/scale-to-width-down/256?cb=20260509002756&path-prefix=en"
     },
     {
@@ -1929,6 +2097,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 1,
+        "spellPower": 2,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/e/ea/Gorel_Spearhead.png/revision/latest/scale-to-width-down/256?cb=20260509003018&path-prefix=en"
     },
     {
@@ -1969,6 +2143,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 1,
+        "spellPower": 2,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/1/10/Mreowa.png/revision/latest/scale-to-width-down/256?cb=20260509025703&path-prefix=en"
     },
     {
@@ -2009,6 +2189,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 1,
+        "spellPower": 2,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/8/82/Octavia_OE.png/revision/latest/scale-to-width-down/256?cb=20260503184440&path-prefix=en"
     },
     {
@@ -2054,6 +2240,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 1,
+        "spellPower": 2,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/c/c8/Old_Pilgrim.png/revision/latest/scale-to-width-down/256?cb=20260509025839&path-prefix=en"
     },
     {
@@ -2094,6 +2286,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 1,
+        "spellPower": 2,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/4/42/Alluring_Sh%27a.png/revision/latest/scale-to-width-down/256?cb=20260509002029&path-prefix=en"
     },
     {
@@ -2139,6 +2337,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 2,
+        "spellPower": 2,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/f/fe/Aeliniel.png/revision/latest/scale-to-width-down/256?cb=20260509003240&path-prefix=en"
     },
     {
@@ -2188,6 +2392,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 2,
+        "spellPower": 2,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/a/a8/Echolily.png/revision/latest/scale-to-width-down/256?cb=20260509030022&path-prefix=en"
     },
     {
@@ -2233,6 +2443,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 2,
+        "spellPower": 2,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/0/02/Glacia.png/revision/latest/scale-to-width-down/256?cb=20260509030247&path-prefix=en"
     },
     {
@@ -2278,6 +2494,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 2,
+        "spellPower": 2,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/9/90/Halon_OE.png/revision/latest/scale-to-width-down/256?cb=20260509030413&path-prefix=en"
     },
     {
@@ -2306,6 +2528,12 @@
       "morale": 0,
       "luck": 0,
       "army": [],
+      "stats": {
+        "attack": 1,
+        "defence": 2,
+        "spellPower": 2,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/4/4d/Lafiur.png/revision/latest/scale-to-width-down/256?cb=20260502013725&path-prefix=en"
     },
     {
@@ -2346,6 +2574,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 2,
+        "spellPower": 2,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/7/74/The_Minstrel.png/revision/latest/scale-to-width-down/256?cb=20260509030613&path-prefix=en"
     },
     {
@@ -2386,6 +2620,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 2,
+        "spellPower": 2,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/5/53/Sullie.png/revision/latest/scale-to-width-down/256?cb=20260509001539&path-prefix=en"
     },
     {
@@ -2421,6 +2661,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fdruid.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 2,
+        "spellPower": 2,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/e/ef/Elder_Tss%27kish.png/revision/latest/scale-to-width-down/256?cb=20260509030142&path-prefix=en"
     },
     {
@@ -2461,6 +2707,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 2,
+        "spellPower": 2,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/2/20/Vatawna_OE.png/revision/latest/scale-to-width-down/256?cb=20260509030751&path-prefix=en"
     },
     {
@@ -2506,6 +2758,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fent.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 2,
+        "spellPower": 2,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/2/28/Vim.png/revision/latest/scale-to-width-down/256?cb=20260509030907&path-prefix=en"
     },
     {
@@ -2550,6 +2808,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 2,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/1/10/CretaDaughterOfNavarr.png/revision/latest/scale-to-width-down/256?cb=20251019192859&path-prefix=en"
     },
     {
@@ -2594,6 +2858,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fminos.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 2,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/8/82/DevirSonOfDevir.png/revision/latest/scale-to-width-down/256?cb=20251019193136&path-prefix=en"
     },
     {
@@ -2633,6 +2903,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fmedusa.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 2,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/d/d4/Enatee.png/revision/latest/scale-to-width-down/256?cb=20251019193332&path-prefix=en"
     },
     {
@@ -2677,6 +2953,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 2,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/4/44/GleardTheGrey.png/revision/latest/scale-to-width-down/256?cb=20251019193537&path-prefix=en"
     },
     {
@@ -2721,6 +3003,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ftrogl.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 2,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/e/e7/Kieran.png/revision/latest/scale-to-width-down/256?cb=20251019193730&path-prefix=en"
     },
     {
@@ -2765,6 +3053,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fassassin.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 2,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/3f/Mouren.png/revision/latest/scale-to-width-down/256?cb=20251019193925&path-prefix=en"
     },
     {
@@ -2809,6 +3103,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 2,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/37/Rhea.png/revision/latest/scale-to-width-down/256?cb=20251019194138&path-prefix=en"
     },
     {
@@ -2849,6 +3149,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 2,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/b/b6/Stinger.png/revision/latest/scale-to-width-down/256?cb=20251019194455&path-prefix=en"
     },
     {
@@ -2898,6 +3204,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 2,
+        "defence": 2,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/4/4a/TellarisTheBetrayed.png/revision/latest/scale-to-width-down/256?cb=20251019194746&path-prefix=en"
     },
     {
@@ -2947,6 +3259,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 0,
+        "defence": 2,
+        "spellPower": 2,
+        "knowledge": 3
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/0/02/SisterDeira.png/revision/latest/scale-to-width-down/256?cb=20251019221122&path-prefix=en"
     },
     {
@@ -2991,6 +3309,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 0,
+        "defence": 2,
+        "spellPower": 2,
+        "knowledge": 3
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/b/b6/Glastor.png/revision/latest/scale-to-width-down/256?cb=20251019220514&path-prefix=en"
     },
     {
@@ -3035,6 +3359,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 0,
+        "defence": 2,
+        "spellPower": 2,
+        "knowledge": 3
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/37/KelarrSonOfNavarr.png/revision/latest/scale-to-width-down/256?cb=20251019220212&path-prefix=en"
     },
     {
@@ -3079,6 +3409,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 0,
+        "defence": 2,
+        "spellPower": 2,
+        "knowledge": 3
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/4/4d/Lodos.png/revision/latest/scale-to-width-down/256?cb=20251019220731&path-prefix=en"
     },
     {
@@ -3123,6 +3459,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 0,
+        "defence": 2,
+        "spellPower": 2,
+        "knowledge": 3
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/b/b3/Motley.png/revision/latest/scale-to-width-down/256?cb=20251019220859&path-prefix=en"
     },
     {
@@ -3167,6 +3509,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 0,
+        "defence": 2,
+        "spellPower": 2,
+        "knowledge": 3
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/2/2f/SunnyRauktol.png/revision/latest/scale-to-width-down/256?cb=20251019221321&path-prefix=en"
     },
     {
@@ -3197,6 +3545,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fhydra.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 0,
+        "defence": 2,
+        "spellPower": 2,
+        "knowledge": 3
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/0/07/Typhona.png/revision/latest/scale-to-width-down/256?cb=20251019221451&path-prefix=en"
     },
     {
@@ -3241,6 +3595,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 0,
+        "defence": 2,
+        "spellPower": 2,
+        "knowledge": 3
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/3b/Ylwari.png/revision/latest/scale-to-width-down/256?cb=20251019195057&path-prefix=en"
     },
     {
@@ -3285,6 +3645,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fblade_dancer.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 0,
+        "defence": 2,
+        "spellPower": 2,
+        "knowledge": 3
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/a/a4/ZakronTheGreat.png/revision/latest/scale-to-width-down/256?cb=20251019221715&path-prefix=en"
     },
     {
@@ -3325,6 +3691,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 4,
+        "defence": 0,
+        "spellPower": 2,
+        "knowledge": 1
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/1/17/Abigor_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517022652&path-prefix=en"
     },
     {
@@ -3365,6 +3737,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 4,
+        "defence": 0,
+        "spellPower": 2,
+        "knowledge": 1
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/2/2f/Curson_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260516042747&path-prefix=en"
     },
     {
@@ -3405,6 +3783,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 4,
+        "defence": 0,
+        "spellPower": 2,
+        "knowledge": 1
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/a/a2/Goldentongue_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517022656&path-prefix=en"
     },
     {
@@ -3445,6 +3829,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flocust.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 4,
+        "defence": 0,
+        "spellPower": 2,
+        "knowledge": 1
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/c/cb/Lo_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517022649&path-prefix=en"
     },
     {
@@ -3480,6 +3870,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fgodslayer.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 4,
+        "defence": 0,
+        "spellPower": 2,
+        "knowledge": 1
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/c/c9/Maelstrom_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260516041035&path-prefix=en"
     },
     {
@@ -3520,6 +3916,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 4,
+        "defence": 0,
+        "spellPower": 2,
+        "knowledge": 1
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/c/cb/Niev_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260516041032&path-prefix=en"
     },
     {
@@ -3560,13 +3962,19 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 4,
+        "defence": 0,
+        "spellPower": 2,
+        "knowledge": 1
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/2/28/Nor_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260516041038&path-prefix=en"
     },
     {
       "id": "tavi",
       "name": "Тави",
       "castle": "hive",
-      "class": "enforcer",
+      "class": "herald",
       "startingSkills": [
         {
           "name": "Призыв роя",
@@ -3600,6 +4008,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 0,
+        "spellPower": 4,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/5/54/Tavi_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260516042748&path-prefix=en"
     },
     {
@@ -3630,6 +4044,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Folgoi.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 4,
+        "defence": 0,
+        "spellPower": 2,
+        "knowledge": 1
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/37/Zoran_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260516042746&path-prefix=en"
     },
     {
@@ -3670,6 +4090,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 0,
+        "spellPower": 4,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/c/c1/Bathym_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517023915&path-prefix=en"
     },
     {
@@ -3710,6 +4136,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 0,
+        "spellPower": 4,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/6/6a/Fleu_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517023859&path-prefix=en"
     },
     {
@@ -3750,6 +4182,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 0,
+        "spellPower": 4,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/a/a2/Groo_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517031046&path-prefix=en"
     },
     {
@@ -3790,6 +4228,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 0,
+        "spellPower": 4,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/3f/Khariseth_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517031531&path-prefix=en"
     },
     {
@@ -3830,6 +4274,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 0,
+        "spellPower": 4,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/0/06/Leira_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517031041&path-prefix=en"
     },
     {
@@ -3875,6 +4325,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 0,
+        "spellPower": 4,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/9/93/Mila_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517031046&path-prefix=en"
     },
     {
@@ -3920,13 +4376,19 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 0,
+        "spellPower": 4,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/a/a3/Oriax_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517031528&path-prefix=en"
     },
     {
       "id": "pauper",
       "name": "Нищенка",
       "castle": "hive",
-      "class": "herald",
+      "class": "enforcer",
       "startingSkills": [
         {
           "name": "Призыв роя",
@@ -3960,6 +4422,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 4,
+        "defence": 0,
+        "spellPower": 2,
+        "knowledge": 1
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/e/ea/Pauper_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517031530&path-prefix=en"
     },
     {
@@ -4000,6 +4468,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fwasp.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 0,
+        "spellPower": 4,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/9/95/Xirr_%28Olden_Era%29.png/revision/latest/scale-to-width-down/256?cb=20260517023915&path-prefix=en"
     },
     {
@@ -4044,6 +4518,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 3,
+        "defence": 1,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/b/b3/Blackhorn.png/revision/latest/scale-to-width-down/256?cb=20251019221954&path-prefix=en"
     },
     {
@@ -4083,6 +4563,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Fsuccubus.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 3,
+        "defence": 1,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/b/b0/Iron_Master.png/revision/latest/scale-to-width-down/256?cb=20251017192137&path-prefix=en"
     },
     {
@@ -4127,6 +4613,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Funfrozen_cultist.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 3,
+        "defence": 1,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/c/cb/J%C3%A4nhei.png/revision/latest/scale-to-width-down/256?cb=20251019222201&path-prefix=en"
     },
     {
@@ -4167,6 +4659,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 3,
+        "defence": 1,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/b/b8/MaraMatha.png/revision/latest/scale-to-width-down/256?cb=20251019222350&path-prefix=en"
     },
     {
@@ -4211,6 +4709,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 3,
+        "defence": 1,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/1/1b/MatastalaTheWhite.png/revision/latest/scale-to-width-down/256?cb=20251017161223&path-prefix=en"
     },
     {
@@ -4255,6 +4759,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 3,
+        "defence": 1,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/1/1b/Nihil.png/revision/latest/scale-to-width-down/256?cb=20251019222826&path-prefix=en"
     },
     {
@@ -4299,6 +4809,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 3,
+        "defence": 1,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/37/MartyrTho.png/revision/latest/scale-to-width-down/256?cb=20251019222622&path-prefix=en"
     },
     {
@@ -4343,6 +4859,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 3,
+        "defence": 1,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/7/76/Changeling_Urgo.png/revision/latest/scale-to-width-down/256?cb=20251017192313&path-prefix=en"
     },
     {
@@ -4387,6 +4909,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 3,
+        "defence": 1,
+        "spellPower": 1,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/3d/Walkha.png/revision/latest/scale-to-width-down/256?cb=20251017161404&path-prefix=en"
     },
     {
@@ -4427,6 +4955,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 1,
+        "spellPower": 3,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/a/a3/Dh%C3%BCvri.png/revision/latest/scale-to-width-down/256?cb=20251019223634&path-prefix=en"
     },
     {
@@ -4471,6 +5005,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Feldritch_flyer.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 1,
+        "spellPower": 3,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/33/TheEyeCollective.png/revision/latest/scale-to-width-down/256?cb=20251019223811&path-prefix=en"
     },
     {
@@ -4515,6 +5055,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 1,
+        "spellPower": 3,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/c/c2/GrellekhTheBetrayer.png/revision/latest/scale-to-width-down/256?cb=20251019224028&path-prefix=en"
     },
     {
@@ -4559,6 +5105,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 1,
+        "spellPower": 3,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/32/Icequeen_HelGhat.png/revision/latest/scale-to-width-down/256?cb=20251017191903&path-prefix=en"
     },
     {
@@ -4608,6 +5160,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 1,
+        "spellPower": 3,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/0/04/SisterKeiri.png/revision/latest/scale-to-width-down/256?cb=20251019224444&path-prefix=en"
     },
     {
@@ -4652,6 +5210,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Flesser_eldritch.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 1,
+        "spellPower": 3,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/6/6c/Kwinri.png/revision/latest/scale-to-width-down/256?cb=20251017191733&path-prefix=en"
     },
     {
@@ -4701,6 +5265,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 1,
+        "spellPower": 3,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/39/RaDavok.png/revision/latest/scale-to-width-down/256?cb=20251019224254&path-prefix=en"
     },
     {
@@ -4745,6 +5315,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 1,
+        "spellPower": 3,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/0/00/T%C5%8Dlketh.png/revision/latest/scale-to-width-down/256?cb=20251019224717&path-prefix=en"
     },
     {
@@ -4789,6 +5365,12 @@
           "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Funit%2Ficons%2Funits%2Fhex_portraits%2Ffrostworm_rider.png&w=96&q=75"
         }
       ],
+      "stats": {
+        "attack": 1,
+        "defence": 1,
+        "spellPower": 3,
+        "knowledge": 2
+      },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/b/bd/Ulkuth.png/revision/latest/scale-to-width-down/256?cb=20251019224913&path-prefix=en"
     }
   ]

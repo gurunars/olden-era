@@ -175,7 +175,7 @@
   margin: 0;
   padding: 0.5rem;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.4rem;
 }
 
@@ -185,6 +185,8 @@
 }
 
 .hero {
+  container-type: inline-size;
+  min-width: 0;
   padding: 0.25rem;
   border: 1px solid var(--line);
   border-radius: 8px;
@@ -614,4 +616,49 @@
   white-space: nowrap;
   font-size: 0.72rem;
   color: var(--muted);
+}
+
+.hero-spirit {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  display: grid;
+  gap: 1px;
+}
+
+.hero-spirit span {
+  padding: 0 0.25em;
+  border-radius: 999px;
+  font-size: 0.6rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #f1d58a;
+  background: rgb(20 17 15 / 0.85);
+}
+
+.hero-army {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3px;
+  font-size: 0.4rem;
+}
+
+.hero-army .portrait {
+  border-radius: 50%;
+  background: #f3ead8;
+}
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  overflow: hidden;
+  font-size: clamp(0.5rem, 2.6cqi, 0.8rem);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  color: var(--text, #e8dcc6);
+}
+
+.hero-stats span {
+  white-space: nowrap;
+  text-align: center;
 }

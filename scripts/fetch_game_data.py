@@ -141,17 +141,26 @@ def name_key(name):
     return re.sub(r"[^а-яa-z0-9]", "", name.lower().replace("ё", "е"))
 
 
-def starting_armies():
-    """Each hero's starting army, keyed by the hero's Russian name as name_key spells it."""
+def site_stats(listed):
+    stats = {stat["key"]: stat["value"] for stat in listed}
+    return {"attack": stats["attack"], "defence": stats["defense"], "spellPower": stats["spellPower"], "knowledge": stats["knowledge"]}
+
+
+def site_heroes():
+    """Each hero's starting army and stats, keyed by the hero's Russian name as name_key spells it."""
     payload = page_payload(fetched_text(HERO_LIST))
-    armies = {}
+    found = {}
     for hero in re.finditer(r'\{"id":"[^"]*","slug":"[^"]+","name":"([^"]+)","href":"[^"]+"', payload):
         army = json_array_at(payload, payload.index("[", payload.index('"startingArmy":', hero.start())))
-        armies.setdefault(name_key(hero.group(1)), [
-            {"name": troop["name"], "count": troop["count"].replace(" - ", "–"), "icon": creature_picture(troop.get("imageSrc"))}
-            for troop in army
-        ])
-    return armies
+        stats = json_array_at(payload, payload.index("[", payload.index('"stats":', hero.start())))
+        found.setdefault(name_key(hero.group(1)), {
+            "army": [
+                {"name": troop["name"], "count": troop["count"].replace(" - ", "–"), "icon": creature_picture(troop.get("imageSrc"))}
+                for troop in army
+            ],
+            "stats": site_stats(stats),
+        })
+    return found
 
 
 def starting_spirit(hero, skill, kind):
@@ -279,12 +288,14 @@ def english_spells(wikitext):
     return [plain(name).strip('"“” ').removeprefix("Masterful ") for name in named]
 
 
-def english_hero(title, wikitext, castle_id, class_id):
+def english_hero(title, wikitext, castle_id, class_id, class_ids):
+    """The hero as the English page has it. Where the page's infobox names another class than the category it sits in, the infobox is right: the hero's stats are that class's."""
+    stated = slug(infobox_field(wikitext, "class") or "")
     return {
         "id": slug(title),
         "name": infobox_field(wikitext, "name") or re.sub(r"\s*\(.*\)$", "", title),
         "castle": castle_id,
-        "class": class_id,
+        "class": stated if stated in class_ids else class_id,
         "startingSkills": [],
         "specialty": english_specialty(wikitext),
         "specialtyFile": english_specialty_file(wikitext),
@@ -369,7 +380,8 @@ def main(root):
         category = category_pages(f"Olden Era {hero_class.pop('english')}s")
         texts = wikitexts(ENGLISH, category)
         playable = [title for title in category if "==Gameplay==" in texts[title]]
-        heroes += [english_hero(title, texts[title], hero_class["castle"], hero_class["id"]) for title in playable]
+        class_ids = {known["id"] for known in classes}
+        heroes += [english_hero(title, texts[title], hero_class["castle"], hero_class["id"], class_ids) for title in playable]
         titles.update({slug(title): title for title in playable})
 
     russian = russian_titles(list(titles.values()))
@@ -378,7 +390,8 @@ def main(root):
     portraits = root / "public" / "portraits"
     linked = linked_images([hero["portraitFile"] for hero in heroes if hero["portraitFile"]], PORTRAIT_WIDTH)
     icons = spell_icons()
-    armies = starting_armies()
+    listed = site_heroes()
+    class_stats_of = {hero_class["id"]: hero_class.pop("stats") for hero_class in classes}
 
     def translated_hero(hero):
         page = from_russian_page(russian_texts.get(russian.get(titles[hero["id"]])))
@@ -399,6 +412,7 @@ def main(root):
         return {**hero["specialty"], "description": described, "icon": icon}
 
     def shown(translated):
+        site = listed.get(name_key(ARMY_NAMES.get(translated["name"], translated["name"])), {})
         hero = translated
         wiki_file = hero["portraitFile"]
         portrait = local_portrait(portraits, hero["id"], wiki_file) or linked.get((wiki_file or "").replace("_", " "))
@@ -409,7 +423,8 @@ def main(root):
             "spells": spells(translated, icons),
             "morale": starting_spirit(translated, MORALE_SKILL, "morale"),
             "luck": starting_spirit(translated, LUCK_SKILL, "luck"),
-            "army": armies.get(name_key(ARMY_NAMES.get(translated["name"], translated["name"])), []),
+            "army": site.get("army", []),
+            "stats": site.get("stats", class_stats_of[translated["class"]]),
             "portrait": portrait,
         }
 
@@ -422,6 +437,7 @@ def main(root):
     (root / "src" / "game" / "roster.json").write_text(json.dumps(roster, ensure_ascii=False, indent=2) + "\n")
     print(f"{len(roster['heroes'])} heroes, {sum(1 for hero in roster['heroes'] if hero['portrait'])} portraits")
     print("no starting army:", [hero["name"] for hero in roster["heroes"] if not hero["army"]])
+    print("stats unlike their class:", [hero["name"] for hero in roster["heroes"] if hero["stats"] != class_stats_of[hero["class"]]])
 
 
 if __name__ == "__main__":

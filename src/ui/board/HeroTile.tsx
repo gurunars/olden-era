@@ -6,6 +6,8 @@ import { toneOf } from "./tones";
 
 export type Mark = "banned" | "mine" | "theirs";
 
+const signed = (value: number) => (value > 0 ? `+${value}` : String(value));
+
 const marks: Readonly<Record<Mark, string>> = { banned: "Запрет", mine: "Вы", theirs: "Соперник" };
 
 interface Props {
@@ -42,7 +44,19 @@ export const HeroTile = ({ hero, href, amount, mark, onPoint, onOpen }: Props) =
       <span className="hero-price">
         <Amount amount={amount} />
       </span>
+      {(hero.morale !== 0 || hero.luck !== 0) && (
+        <span className="hero-spirit">
+          {hero.morale !== 0 && <span title={`Боевой дух: ${signed(hero.morale)}`}>🚩{signed(hero.morale)}</span>}
+          {hero.luck !== 0 && <span title={`Удача: ${signed(hero.luck)}`}>🍀{signed(hero.luck)}</span>}
+        </span>
+      )}
       {mark && <span className="hero-mark">{marks[mark]}</span>}
+    </span>
+    <span className="hero-stats" aria-label={`Атака ${hero.stats.attack}, защита ${hero.stats.defence}, сила магии ${hero.stats.spellPower}, знания ${hero.stats.knowledge}`}>
+      <span>⚔️{hero.stats.attack}</span>
+      <span>🛡️{hero.stats.defence}</span>
+      <span>🔮{hero.stats.spellPower}</span>
+      <span>📖{hero.stats.knowledge}</span>
     </span>
     <span className="hero-kit">
       {hero.specialty?.name && (
@@ -61,5 +75,14 @@ export const HeroTile = ({ hero, href, amount, mark, onPoint, onOpen }: Props) =
         </span>
       ))}
     </span>
+    {hero.army.length > 0 && (
+      <span className="hero-army">
+        {hero.army.map((troop, index) => (
+          <span key={index} title={`${troop.name}: ${troop.count}`}>
+            <Portrait src={troop.icon} name={troop.name} tone={toneOf(hero.castle)} />
+          </span>
+        ))}
+      </span>
+    )}
   </a>
 );

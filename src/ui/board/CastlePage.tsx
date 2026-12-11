@@ -32,10 +32,6 @@ export const CastlePage = ({ castle, groups, board, phase, boardHref, heroHref, 
       {groups.map(({ heroClass, heroes }) => (
         <section key={heroClass.id}>
           <h2>{heroClass.name}</h2>
-          <p className="hint">
-            Атака {heroClass.stats.attack}, защита {heroClass.stats.defence}, сила магии {heroClass.stats.spellPower}, знания{" "}
-            {heroClass.stats.knowledge}
-          </p>
           <ul className="hero-links">
             {heroes.map((hero) => (
               <li key={hero.id}>

@@ -19,8 +19,6 @@ export interface HeroClass {
   readonly name: string;
   readonly castle: string;
   readonly kind: ClassKind;
-  /** What every hero of the class starts with. */
-  readonly stats: Stats;
 }
 
 /** A skill or a spell a hero starts with. */
@@ -45,6 +43,8 @@ export interface Spirit {
 }
 
 export interface Hero extends Spirit {
+  /** The hero's own starting stats. */
+  readonly stats: Stats;
   readonly id: string;
   readonly name: string;
   readonly castle: string;

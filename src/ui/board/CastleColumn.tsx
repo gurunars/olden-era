@@ -3,7 +3,6 @@ import { Amount } from "../leaf/Amount";
 import type { Anchor } from "../leaf/Tooltip";
 import type { Target } from "../../bargain/prices";
 import { HeroTile, opened, type Mark } from "./HeroTile";
-import { StatLine } from "./StatLine";
 import { toneOf } from "./tones";
 
 export interface ClassGroup {
@@ -38,7 +37,6 @@ export const CastleColumn = ({ castle, groups, castleHref, castleAmount, heroHre
           <h3>
             {kinds[heroClass.kind]} <span>{heroClass.name}</span>
           </h3>
-          <StatLine stats={heroClass.stats} spirit={null} />
         </div>
         <ul className="heroes">
           {heroes.map((hero) => (
