@@ -4,9 +4,10 @@
 }
 
 .hero .step {
-  padding: 0.15rem 0.2rem;
+  padding: 0.2rem 0.15rem;
   border-radius: 6px;
-  font-size: 1.15rem;
+  font-size: clamp(0.55rem, 9cqi, 0.8rem);
+  letter-spacing: -0.03em;
 }
 
 .castle-title .stepper {
@@ -21,9 +22,9 @@
 }
 
 .castle-title .step {
-  padding: 0.12rem 0.2rem;
+  padding: 0.2rem 0.3rem;
   border-radius: 6px;
-  font-size: 1.15rem;
+  font-size: 0.8rem;
 }
 
 .price-editor .stepper {
@@ -31,6 +32,7 @@
 }
 
 .price-editor .step {
-  min-width: 2.9rem;
-  font-size: 1.6rem;
+  min-width: 3.2rem;
+  padding: 0.5rem 0.4rem;
+  font-size: 0.95rem;
 }

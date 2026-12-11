@@ -1,8 +1,6 @@
 import type { Roster } from "../../game/roster";
 import { affordable, priceOf, type Prices, type Target, type Terms } from "../../bargain/prices";
-import { CookieIcon } from "../leaf/CookieIcon";
 import { Stepper } from "../leaf/Stepper";
-import { WhipIcon } from "../leaf/WhipIcon";
 import "./price-stepper.css";
 
 interface Props {
@@ -15,12 +13,9 @@ interface Props {
   readonly onPrice: (target: Target, amount: number) => void;
 }
 
-const sides = {
-  down: { icon: <WhipIcon />, label: "Штраф" },
-  up: { icon: <CookieIcon />, label: "Награда" },
-};
+const sides = { down: "Штраф", up: "Награда" };
 
-/** One price set by whip and cookie: the whip adds to the penalty, shown red and minus; the cookie to the reward, green and plus. */
+/** One price set by steps: minus adds to the penalty, shown red; plus to the reward, shown green. */
 export const PriceStepper = ({ roster, label, target, draft, terms, steps, onPrice }: Props) => (
   <Stepper
     label={label}

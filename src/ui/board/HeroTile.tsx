@@ -78,12 +78,16 @@ export const HeroTile = ({ hero, href, amount, mark, onPoint, onOpen, stepper }:
             <Portrait src={skill.icon} name={skill.name} tone={toneOf(hero.castle)} />
           </span>
         ))}
-        {hero.spells.map((spell) => (
-          <span key={spell.name} className="kit-spell" title={`Заклинание: ${spell.name}`}>
-            <Portrait src={spell.icon} name={spell.name} tone={toneOf(hero.castle)} />
-          </span>
-        ))}
       </span>
+      {hero.spells.length > 0 && (
+        <span className="hero-kit">
+          {hero.spells.map((spell) => (
+            <span key={spell.name} className="kit-spell" title={`Заклинание: ${spell.name}`}>
+              <Portrait src={spell.icon} name={spell.name} tone={toneOf(hero.castle)} />
+            </span>
+          ))}
+        </span>
+      )}
       {hero.army.length > 0 && (
         <span className="hero-army">
           {hero.army.map((troop, index) => (

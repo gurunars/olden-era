@@ -28,10 +28,13 @@
   display: grid;
   place-items: center;
   gap: 0.1rem;
-  padding: 0.3rem;
+  padding: 0.35rem 0.45rem;
   border: 1px solid var(--line);
   border-radius: 8px;
-  font-size: 1.5rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
   line-height: 1;
   background: var(--ground);
   -webkit-tap-highlight-color: transparent;
@@ -39,18 +42,15 @@
 }
 
 .step-down {
+  border-color: color-mix(in oklab, var(--cost) 60%, var(--line));
   color: var(--cost-text);
 }
 
 .step-up {
+  border-color: color-mix(in oklab, var(--gain) 50%, var(--line));
   color: var(--gain);
 }
 
 .step:disabled {
   opacity: 0.35;
-}
-
-.step-size {
-  font-size: 0.7rem;
-  font-weight: 700;
 }
