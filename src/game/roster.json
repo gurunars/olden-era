@@ -31,73 +31,745 @@
       "id": "knight",
       "name": "Рыцарь",
       "castle": "temple",
-      "kind": "might"
+      "kind": "might",
+      "subclasses": [
+        {
+          "name": "Идеал",
+          "description": "Все дружественные существа всегда наносят максимальный и получают минимальный урон.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_human_might_2_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертный боевой порядок",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_formation_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертный призыв аватара",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_summoner_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная магия дня",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_day_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная дипломатия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_diplomacy_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная тактика",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_tactics_3.png&w=96&q=75"
+            }
+          ]
+        },
+        {
+          "name": "Сорвиголова",
+          "description": "Удар героя наносит +60 базового урона.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_human_might_1_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертное нападение",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_assault_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная мудрость",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_mastery_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная магия ночи",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_night_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертное лидерство",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_leadership_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная удача",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_luck_3.png&w=96&q=75"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "cleric",
       "name": "Клерик",
       "castle": "temple",
-      "kind": "magic"
+      "kind": "magic",
+      "subclasses": [
+        {
+          "name": "Великий инквизитор",
+          "description": "Герой противника может использовать каждое заклинание только один раз за бой.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_human_magic_1_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертная оборона",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_protection_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная боевая магия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_battlemage_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная арканная магия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_space_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная проницательность",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_enlightenment_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная разведка",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_scouting_3.png&w=96&q=75"
+            }
+          ]
+        },
+        {
+          "name": "Преемник",
+          "description": "Все заклинания героя всегда стоят 0 маны.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_human_magic_2_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертное сопротивление",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_resistance_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертное волшебство",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_sorcery_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная первородная магия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_primal_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная логистика",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_logistic_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная экономика",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_economy_3.png&w=96&q=75"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "death-knight",
       "name": "Рыцарь смерти",
       "castle": "necropolis",
-      "kind": "might"
+      "kind": "might",
+      "subclasses": [
+        {
+          "name": "Глашатай рока",
+          "description": "Существа противника имеют минимальную для них удачу и всегда наносят неудачный удар при атаке.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_undead_might_1_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертная оборона",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_protection_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертное волшебство",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_sorcery_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная первородная магия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_primal_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная удача",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_luck_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная разведка",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_scouting_3.png&w=96&q=75"
+            }
+          ]
+        },
+        {
+          "name": "Гнилостень",
+          "description": "Существа противника всегда имеют минимальный для них боевой дух.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_undead_might_2_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертное сопротивление",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_resistance_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная мудрость",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_mastery_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная магия ночи",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_night_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная дипломатия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_diplomacy_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная тактика",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_tactics_3.png&w=96&q=75"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "necromancer",
       "name": "Некромант",
       "castle": "necropolis",
-      "kind": "magic"
+      "kind": "magic",
+      "subclasses": [
+        {
+          "name": "Ткач душ",
+          "description": "После гибели отряда противника в бою из его трупа появляется временный дружественный отряд призраков.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_undead_magic_1_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертный боевой порядок",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_formation_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертный призыв аватара",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_summoner_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная арканная магия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_space_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная проницательность",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_enlightenment_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная логистика",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_logistic_3.png&w=96&q=75"
+            }
+          ]
+        },
+        {
+          "name": "Хрономант",
+          "description": "Герой ежедневно восполняет запас некротической энергии до максимума.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_undead_magic_2_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертное нападение",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_assault_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная боевая магия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_battlemage_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная магия дня",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_day_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная экономика",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_economy_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная тактика",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_tactics_3.png&w=96&q=75"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "warden",
       "name": "Страж",
       "castle": "grove",
-      "kind": "might"
+      "kind": "might",
+      "subclasses": [
+        {
+          "name": "Источник сил",
+          "description": "В начале каждого раунда, кроме первого , генерирует максимум зарядов концентрации.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_nature_might_1_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертное сопротивление",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_resistance_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная боевая магия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_battlemage_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная магия дня",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_day_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертное лидерство",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_leadership_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная проницательность",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_enlightenment_3.png&w=96&q=75"
+            }
+          ]
+        },
+        {
+          "name": "Любимец судьбы",
+          "description": "Дружественные существа имеют максимальную для них удачу и всегда наносят удачный удар при атаке.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_nature_might_2_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертное нападение",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_assault_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная мудрость",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_mastery_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная первородная магия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_primal_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная удача",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_luck_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная дипломатия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_diplomacy_3.png&w=96&q=75"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "druid",
       "name": "Друид",
       "castle": "grove",
-      "kind": "magic"
+      "kind": "magic",
+      "subclasses": [
+        {
+          "name": "Гнев небес",
+          "description": "Удар героя наносит урон всем отрядам противника в пределах 1 гекса от цели.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_nature_magic_2_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертный боевой порядок",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_formation_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертное волшебство",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_sorcery_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная магия ночи",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_night_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная логистика",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_logistic_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная тактика",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_tactics_3.png&w=96&q=75"
+            }
+          ]
+        },
+        {
+          "name": "Звёздный посланник",
+          "description": "Герой может использовать все заклинания в игре.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_nature_magic_1_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертная оборона",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_protection_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертный призыв аватара",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_summoner_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная арканная магия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_space_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная разведка",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_scouting_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная экономика",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_economy_3.png&w=96&q=75"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "overlord",
       "name": "Повелитель",
       "castle": "dungeon",
-      "kind": "might"
+      "kind": "might",
+      "subclasses": [
+        {
+          "name": "Охрана Бальтазара",
+          "description": "Герой получает +40% к атаке.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_dungeon_might_1_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертное нападение",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_assault_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная мудрость",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_mastery_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная магия ночи",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_night_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертное лидерство",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_leadership_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная дипломатия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_diplomacy_3.png&w=96&q=75"
+            }
+          ]
+        },
+        {
+          "name": "Посланник Златослова",
+          "description": "Герой получает +40% к защите.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_dungeon_might_2_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертная оборона",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_protection_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертное волшебство",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_sorcery_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная магия дня",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_day_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная удача",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_luck_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная разведка",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_scouting_3.png&w=96&q=75"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "warlock",
       "name": "Чернокнижник",
       "castle": "dungeon",
-      "kind": "magic"
+      "kind": "magic",
+      "subclasses": [
+        {
+          "name": "Великий торговец",
+          "description": "Ежедневно приносит +10000 золота.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_dungeon_magic_2_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертное сопротивление",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_resistance_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная боевая магия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_battlemage_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная арканная магия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_space_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная логистика",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_logistic_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная экономика",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_economy_3.png&w=96&q=75"
+            }
+          ]
+        },
+        {
+          "name": "Наследник Амельхии",
+          "description": "Герой получает +40% к силе магии.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_dungeon_magic_1_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертный боевой порядок",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_formation_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертный призыв аватара",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_summoner_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная первородная магия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_primal_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная проницательность",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_enlightenment_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная тактика",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_tactics_3.png&w=96&q=75"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "enforcer",
       "name": "Надзиратель",
       "castle": "hive",
-      "kind": "might"
+      "kind": "might",
+      "subclasses": [
+        {
+          "name": "Пожиратель душ",
+          "description": "Новая способность: герой пожирает выбранный труп, получая бонус к атаке, защите и силе магии до конца боя.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_demons_might_2_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертное сопротивление",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_resistance_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная боевая магия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_battlemage_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная магия дня",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_day_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная проницательность",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_enlightenment_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная логистика",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_logistic_3.png&w=96&q=75"
+            }
+          ]
+        },
+        {
+          "name": "Праматерь",
+          "description": "Удваивает характеристики призываемых огненных личинок.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_demons_might_1_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертный боевой порядок",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_formation_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная мудрость",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_mastery_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная магия ночи",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_night_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертное лидерство",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_leadership_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная экономика",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_economy_3.png&w=96&q=75"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "herald",
       "name": "Глашатай",
       "castle": "hive",
-      "kind": "magic"
+      "kind": "magic",
+      "subclasses": [
+        {
+          "name": "Повелитель хаоса",
+          "description": "Удар героя наносит +2 урона за каждую единицу характеристик героя.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_demons_magic_2_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертное нападение",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_assault_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертное волшебство",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_sorcery_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная первородная магия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_primal_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная удача",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_luck_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная разведка",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_scouting_3.png&w=96&q=75"
+            }
+          ]
+        },
+        {
+          "name": "Прародитель",
+          "description": "+200% к приросту всех существ во всех ваших городах.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_demons_magic_1_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертная оборона",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_protection_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертный призыв аватара",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_summoner_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная арканная магия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_space_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная дипломатия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_diplomacy_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная тактика",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_tactics_3.png&w=96&q=75"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "oathkeeper",
       "name": "Хранитель клятвы",
       "castle": "schism",
-      "kind": "might"
+      "kind": "might",
+      "subclasses": [
+        {
+          "name": "Незримый",
+          "description": "В начале каждого раунда, кроме первого , противник теряет все заряды концентрации.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_unfrozen_might_2_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертное сопротивление",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_resistance_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная мудрость",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_mastery_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная магия ночи",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_night_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная дипломатия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_diplomacy_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная экономика",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_economy_3.png&w=96&q=75"
+            }
+          ]
+        },
+        {
+          "name": "Несвязанный",
+          "description": "Повышает уровень всех заклинаний героя до максимального.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_unfrozen_might_1_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертное нападение",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_assault_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертное волшебство",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_sorcery_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная магия дня",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_day_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертное лидерство",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_leadership_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная разведка",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_scouting_3.png&w=96&q=75"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "riftspeaker",
       "name": "Вестник Разлома",
       "castle": "schism",
-      "kind": "magic"
+      "kind": "magic",
+      "subclasses": [
+        {
+          "name": "Непостижимый",
+          "description": "Все существа противника всегда наносят минимальный и получают максимальный урон.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_unfrozen_magic_2_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертная оборона",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_protection_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертный призыв аватара",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_summoner_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная арканная магия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_space_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная удача",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_luck_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная логистика",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_logistic_3.png&w=96&q=75"
+            }
+          ]
+        },
+        {
+          "name": "Неудержимый",
+          "description": "Герой получает +8 к атаке, защите, силе магии и знаниям.",
+          "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fsubclass%2Ficons%2Fhero_sub_classes%2Fsub_class_unfrozen_magic_1_icon.png&w=96&q=75",
+          "requires": [
+            {
+              "name": "Экспертный боевой порядок",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_formation_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная боевая магия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_battlemage_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная первородная магия",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_magic_primal_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная проницательность",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_enlightenment_3.png&w=96&q=75"
+            },
+            {
+              "name": "Экспертная тактика",
+              "icon": "https://heroes-olden-era.com/_next/image?url=%2Fassets%2Fexplorer%2FRussian%2Fskill%2Ficons%2Fhero_skills%2Fskill_tactics_3.png&w=96&q=75"
+            }
+          ]
+        }
+      ]
     }
   ],
   "heroes": [

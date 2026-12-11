@@ -8,7 +8,7 @@ A picture in public/portraits/, named by hero id (aeos.png) or as the wiki names
 Text on the wiki is CC BY-SA; portraits are the game publisher's art.
 Starting armies and stats, with creature pictures linked at small size, come from heroes-olden-era.com's
 Russian hero list, which holds every hero's in one page; starting spells come from each hero's page
-there, fetched one a second. Heroes that site lacks keep the wiki's spells and their class's stats.
+there, fetched one a second, as do the subclasses each class leads to. Heroes that site lacks keep the wiki's spells and their class's stats.
 """
 
 import difflib
@@ -18,6 +18,7 @@ import re
 import sys
 import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -112,10 +113,17 @@ def call(api, **params):
         return json.load(response)
 
 
-def fetched_text(url):
+def fetched_text(url, waits=(5, 20)):
+    """The page at url; a dropped connection is tried again after each wait in turn."""
     request = urllib.request.Request(url, headers={"User-Agent": "roster-import/1.0"})
-    with urllib.request.urlopen(request, timeout=60) as response:
-        return response.read().decode("utf-8")
+    try:
+        with urllib.request.urlopen(request, timeout=60) as response:
+            return response.read().decode("utf-8")
+    except urllib.error.URLError:
+        if not waits:
+            raise
+        time.sleep(waits[0])
+        return fetched_text(url, waits[1:])
 
 
 def page_payload(html):
@@ -167,9 +175,18 @@ def site_heroes():
     return found
 
 
-def starting_spells(slug):
-    """The spells a hero starts with, as their page on heroes-olden-era.com lists them, each with its icon."""
-    html = re.sub(r"<script.*?</script>", "", fetched_text(f"{HERO_SITE}/ru/hero/{slug}"), flags=re.DOTALL)
+def site_image(path, width=ICON_WIDTH):
+    """A picture from heroes-olden-era.com, resized by the site to width."""
+    return f"{HERO_SITE}/_next/image?{urllib.parse.urlencode({'url': path, 'w': width, 'q': 75})}"
+
+
+def page_html(path):
+    """A page of heroes-olden-era.com as the browser renders it, without its scripts."""
+    return re.sub(r"<script.*?</script>", "", fetched_text(f"{HERO_SITE}{path}"), flags=re.DOTALL)
+
+
+def starting_spells(html):
+    """The spells a hero starts with, as their page lists them, each with its icon."""
     start = html.find("Стартовые заклинания")
     if start < 0:
         return []
@@ -177,8 +194,34 @@ def starting_spells(slug):
     icons = re.findall(r'src="(/_next/image\?url=[^"]*%2Fspell%2F[^"]*)"', section)
     names = re.findall(r'text-accent underline[^>]*>([^<]+)<', section)
     if len(icons) != len(names):
-        raise ValueError(f"{slug}: {len(names)} spell names but {len(icons)} icons")
+        raise ValueError(f"{len(names)} spell names but {len(icons)} icons")
     return [{"name": unescape(name), "icon": HERO_SITE + unescape(icon)} for name, icon in zip(names, icons)]
+
+
+def class_subclasses(html):
+    """The subclasses a hero's class leads to, as their page names them: slug, name and effect."""
+    found = re.findall(
+        r'class="hero-class-subclass-trigger" href="/ru/subclass/([^"]+)">([^<]+)</a><span>:\s*(?:<!-- -->)?(.*?)</span></small>', html
+    )
+    return [{"slug": slug, "name": unescape(name), "description": unescape(re.sub(r"<[^>]+>", "", text)).strip()} for slug, name, text in found]
+
+
+def hero_page(slug):
+    html = page_html(f"/ru/hero/{slug}")
+    return {"spells": starting_spells(html), "subclasses": class_subclasses(html)}
+
+
+def subclass_page(slug):
+    """A subclass's icon and the expert skills it requires, each with its icon."""
+    html = page_html(f"/ru/subclass/{slug}")
+    icon = re.search(r'og:image" content="https://heroes-olden-era\.com(/assets/[^"]+)"', html)
+    start = html.find("Требуемые навыки")
+    section = html[start : html.find("</section>", start)] if start >= 0 else ""
+    skills = re.findall(r'src="/_next/image\?url=([^"&]+)&amp;[^"]*"/></span><span class="min-w-0"><span class="[^"]*">([^<]+)</span>', section)
+    return {
+        "icon": site_image(icon.group(1)) if icon else None,
+        "requires": [{"name": unescape(name), "icon": site_image(urllib.parse.unquote(path))} for path, name in skills],
+    }
 
 
 def politely(fetch, keys, pause=1.0):
@@ -404,14 +447,24 @@ def main(root):
     linked = linked_images([hero["portraitFile"] for hero in heroes if hero["portraitFile"]], PORTRAIT_WIDTH)
     icons = spell_icons()
     listed = site_heroes()
-    site_spells = politely(starting_spells, sorted(hero["slug"] for hero in listed.values()))
+    site_pages = politely(hero_page, sorted(hero["slug"] for hero in listed.values()))
     class_stats_of = {hero_class["id"]: hero_class.pop("stats") for hero_class in classes}
+
+    def subclasses_of(class_id):
+        named = next(
+            (site_pages[site["slug"]]["subclasses"] for hero in translated_heroes if hero["class"] == class_id
+             for site in [listed.get(name_key(ARMY_NAMES.get(hero["name"], hero["name"])))] if site),
+            [],
+        )
+        return [{**{k: v for k, v in sub.items() if k != "slug"}, **subclass_pages[sub["slug"]]} for sub in named]
 
     def translated_hero(hero):
         page = from_russian_page(russian_texts.get(russian.get(titles[hero["id"]])))
         return {**hero, **by_hand.get(hero["id"], {}), **page}
 
     translated_heroes = [translated_hero(hero) for hero in heroes]
+    subclass_slugs = sorted({sub["slug"] for page in site_pages.values() for sub in page["subclasses"]})
+    subclass_pages = politely(subclass_page, subclass_slugs)
     skill_files = {skill_icon_file(skill) for hero in translated_heroes for skill in hero["startingSkills"]} - {None}
     skill_icons = linked_images(sorted(skill_files), ICON_WIDTH)
 
@@ -434,7 +487,7 @@ def main(root):
             **{field: value for field, value in translated.items() if field not in ("englishSpells", "specialtyFile")},
             "specialty": shown_specialty(translated),
             "startingSkills": [shown_skill(skill, skill_icons) for skill in translated["startingSkills"]],
-            "spells": site_spells[site["slug"]] if site else spells(translated, icons),
+            "spells": site_pages[site["slug"]]["spells"] if site else spells(translated, icons),
             "morale": starting_spirit(translated, MORALE_SKILL, "morale"),
             "luck": starting_spirit(translated, LUCK_SKILL, "luck"),
             "army": site.get("army", []),
@@ -445,7 +498,7 @@ def main(root):
     roster = {
         "source": "https://mightandmagic.fandom.com (text CC BY-SA); starting armies: https://heroes-olden-era.com",
         "castles": [{"id": castle_id, "name": name} for castle_id, name, _ in CASTLES],
-        "classes": classes,
+        "classes": [{**hero_class, "subclasses": subclasses_of(hero_class["id"])} for hero_class in classes],
         "heroes": [shown(hero) for hero in translated_heroes],
     }
     (root / "src" / "game" / "roster.json").write_text(json.dumps(roster, ensure_ascii=False, indent=2) + "\n")

@@ -58,6 +58,10 @@ const Session = ({ link, roster, store, steps, saved }: Props & { readonly saved
     classesOf(roster, castle).map((heroClass) => ({ heroClass, heroes: heroesOf(roster, heroClass.id) }));
   const onPrice = (target: Target, amount: number) => play({ kind: "price", target, amount });
   const toBoard = () => steps.up(boardKey);
+  const onPick = (picked: string) => {
+    play({ kind: "pick", hero: picked, salt: crypto.randomUUID() });
+    toBoard();
+  };
   const page = link.open?.view === "page" ? link.open.target : null;
   const hero = page?.kind === "hero" ? findHero(roster, page.id) : undefined;
   const heroClass = hero && findClass(roster, hero.class);
@@ -75,10 +79,7 @@ const Session = ({ link, roster, store, steps, saved }: Props & { readonly saved
         onBack={toBoard}
         castleHref={hrefOf({ kind: "castle", id: castle.id })}
         onPrice={onPrice}
-        onPick={(picked) => {
-          play({ kind: "pick", hero: picked, salt: crypto.randomUUID() });
-          toBoard();
-        }}
+        onPick={onPick}
       />
     );
   if (castle)
@@ -110,6 +111,7 @@ const Session = ({ link, roster, store, steps, saved }: Props & { readonly saved
       onLock={() => play({ kind: "lockPrices", salt: crypto.randomUUID() })}
       onUnlock={() => play({ kind: "unlockPrices" })}
       onPrice={onPrice}
+      onPick={onPick}
     />
   );
 };

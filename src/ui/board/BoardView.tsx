@@ -9,8 +9,8 @@ import { CastleColumn, type ClassGroup } from "./CastleColumn";
 import type { Mark } from "./HeroTile";
 import { HeroTooltip } from "./HeroTooltip";
 import { StatusPanel } from "./StatusPanel";
-import { toneOf } from "./tones";
-import { TradeModal, type Subject } from "./TradeModal";
+import { OpenedDialog } from "./OpenedDialog";
+import { PriceStepper } from "./PriceStepper";
 
 interface Props {
   readonly roster: Roster;
@@ -28,6 +28,7 @@ interface Props {
   readonly onTrade: (target: Target) => void;
   readonly onCloseTrade: () => void;
   readonly onTradeMore: (target: Target) => void;
+  readonly onPick: (hero: string) => void;
 }
 
 type PriceList = "theirs" | "mine";
@@ -54,22 +55,11 @@ const PointedTooltip = ({ roster, pointed }: { readonly roster: Roster; readonly
   ) : null;
 };
 
-const subjectOf = (roster: Roster, target: Target): Subject | null => {
-  if (target.kind === "castle") {
-    const castle = findCastle(roster, target.id);
-    return castle ? { target, name: castle.name, brief: "Замок", picture: null, tone: toneOf(castle.id) } : null;
-  }
-  const hero = findHero(roster, target.id);
-  const heroClass = hero && findClass(roster, hero.class);
-  const castle = hero && findCastle(roster, hero.castle);
-  return hero && heroClass && castle
-    ? { target, name: hero.name, brief: `${heroClass.name}, ${castle.name}`, picture: hero.portrait, tone: toneOf(castle.id) }
-    : null;
-};
+const nameOf = (roster: Roster, target: Target) =>
+  (target.kind === "hero" ? findHero(roster, target.id) : findCastle(roster, target.id))?.name ?? target.id;
 
-export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, hrefOf, onCopyLink, onLock, onUnlock, onPrice, trading, onTrade, onCloseTrade, onTradeMore }: Props) => {
+export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, hrefOf, onCopyLink, onLock, onUnlock, onPrice, trading, onTrade, onCloseTrade, onTradeMore, onPick }: Props) => {
   const [pointed, setPointed] = useState<Pointed | null>(null);
-  const subject = trading && subjectOf(roster, trading);
   const [shown, setShown] = useState<PriceList>("theirs");
   const theirPrices = "theirPrices" in phase ? phase.theirPrices : null;
   const prices = theirPrices && shown === "theirs" ? theirPrices : board.draft;
@@ -138,27 +128,31 @@ export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, href
             heroAmount={(hero) => charge(prices, hero)}
             heroMark={(hero) => markOf(phase, hero)}
             onPoint={(hero, anchor) => setPointed(anchor && { hero, anchor })}
-            onOpen={
+            onOpen={(target) => {
+              setPointed(null);
+              onTrade(target);
+            }}
+            stepperOf={
               phase.kind === "pricing"
-                ? (target) => {
-                    setPointed(null);
-                    onTrade(target);
-                  }
+                ? (target) => (
+                    <PriceStepper label={`Цена: ${nameOf(roster, target)}`} target={target} draft={board.draft} terms={board.terms} steps={[1000]} onPrice={onPrice} />
+                  )
                 : null
             }
           />
         ))}
       </div>
       {pointed && <PointedTooltip roster={roster} pointed={pointed} />}
-      {subject && phase.kind === "pricing" && (
-        <TradeModal
-          subject={subject}
-          draft={board.draft}
-          terms={board.terms}
-          price={priceOf(board.draft, subject.target)}
-          moreHref={hrefOf(subject.target)}
-          onMore={() => onTradeMore(subject.target)}
-          onPrice={(amount) => onPrice(subject.target, amount)}
+      {trading && (
+        <OpenedDialog
+          roster={roster}
+          target={trading}
+          board={board}
+          phase={phase}
+          moreHref={hrefOf(trading)}
+          onMore={() => onTradeMore(trading)}
+          onPrice={onPrice}
+          onPick={onPick}
           onClose={onCloseTrade}
         />
       )}

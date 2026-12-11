@@ -1,8 +1,7 @@
-import { spent, type Prices, type Target, type Terms } from "../../bargain/prices";
-import { Meter } from "../leaf/Meter";
+import type { ReactNode } from "react";
+import type { Target } from "../../bargain/prices";
 import { Modal } from "../leaf/Modal";
 import { Portrait } from "../leaf/Portrait";
-import { SignedInput } from "../leaf/SignedInput";
 import { TomeIcon } from "../leaf/TomeIcon";
 
 export interface Subject {
@@ -15,20 +14,19 @@ export interface Subject {
 
 interface Props {
   readonly subject: Subject;
-  readonly draft: Prices;
-  readonly terms: Terms;
-  readonly price: number;
   readonly moreHref: string;
   /** Leaves the dialog for the page it was opened over. */
   readonly onMore: () => void;
-  readonly onPrice: (amount: number) => void;
+  /** Shown beside the close button, such as the budget while prices are set. */
+  readonly status: ReactNode;
   readonly onClose: () => void;
+  readonly children: ReactNode;
 }
 
-/** Setting one price: a penalty is the opponent's loss, shown as minus; a reward their gain, shown as plus. */
-export const TradeModal = ({ subject, draft, terms, price, moreHref, onMore, onPrice, onClose }: Props) => (
+/** A castle or hero opened over the board: what it is up top, its details and price below. */
+export const DetailDialog = ({ subject, moreHref, onMore, status, onClose, children }: Props) => (
   <Modal
-    label={`Цена: ${subject.name}`}
+    label={subject.name}
     onClose={onClose}
     head={
       <>
@@ -45,29 +43,23 @@ export const TradeModal = ({ subject, draft, terms, price, moreHref, onMore, onP
           onClick={(event) => {
             event.preventDefault();
             onMore();
-          }} title="Подробнее" aria-label={`Подробнее: ${subject.name}`}>
+          }}
+          title="Подробнее"
+          aria-label={`Подробнее: ${subject.name}`}
+        >
           <TomeIcon />
         </a>
       </>
     }
     foot={
       <>
-        <Meter label="Бюджет штрафов" used={spent(draft, terms)} limit={terms.budget} />
+        {status}
         <button type="button" className="primary" onClick={onClose}>
           Готово
         </button>
       </>
     }
   >
-    <SignedInput
-      label="Цена"
-      amount={-price}
-      sides={{ minus: "Штраф", plus: "Награда" }}
-      step={1000}
-      onAmount={(amount) => onPrice(-amount)}
-    />
-    {subject.target.kind === "castle" && (
-      <p className="hint trade-note">Штраф за замок расходует бюджет ×{terms.castleMultiplier} и действует на всех его героев.</p>
-    )}
+    {children}
   </Modal>
 );

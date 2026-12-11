@@ -3,9 +3,8 @@ import type { Phase } from "../../bargain/phase";
 import type { Target } from "../../bargain/prices";
 import type { Castle, Hero, HeroClass } from "../../game/roster";
 import { Portrait } from "../leaf/Portrait";
-import { HeroFacts } from "./HeroFacts";
+import { HeroDetails } from "./HeroDetails";
 import { PriceSection } from "./PriceSection";
-import { StatLine } from "./StatLine";
 import { toneOf } from "./tones";
 
 interface Props {
@@ -42,8 +41,7 @@ export const HeroPage = ({ hero, heroClass, castle, board, phase, boardHref, onB
         <p className="page-kind">
           {heroClass.name}, <a href={castleHref}>{castle.name}</a>
         </p>
-        <StatLine hero={{ ...hero.stats, ...hero }} />
-        <HeroFacts hero={hero} />
+        <HeroDetails hero={hero} heroClass={heroClass} />
         <PriceSection
           title="Цена героя"
           target={{ kind: "hero", id: hero.id }}

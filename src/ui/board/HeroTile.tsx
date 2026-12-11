@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import type { Hero } from "../../game/roster";
 import { Amount } from "../leaf/Amount";
 import { Portrait } from "../leaf/Portrait";
@@ -19,6 +20,8 @@ interface Props {
   readonly onPoint: (anchor: Anchor | null) => void;
   /** Called instead of following the link on a plain click, when set. */
   readonly onOpen: (() => void) | null;
+  /** Sets the price right on the card, in place of the price tag, while prices are being set. */
+  readonly stepper: ReactNode | null;
 }
 
 /** Opens in place on a plain click; a click with a modifier key still follows the link. */
@@ -28,62 +31,70 @@ export const opened = (event: React.MouseEvent, onOpen: (() => void) | null) => 
   onOpen();
 };
 
-export const HeroTile = ({ hero, href, amount, mark, onPoint, onOpen }: Props) => (
-  <a
-    className={mark ? `hero hero-${mark}` : "hero"}
-    href={href}
-    onClick={(event) => opened(event, onOpen)}
-    onMouseEnter={(event) => onPoint(event.currentTarget.getBoundingClientRect())}
-    onMouseLeave={() => onPoint(null)}
-    onFocus={(event) => onPoint(event.currentTarget.getBoundingClientRect())}
-    onBlur={() => onPoint(null)}
-  >
-    <span className="hero-name">{hero.name}</span>
-    <span className="hero-face">
-      <Portrait src={hero.portrait} name={hero.name} tone={toneOf(hero.castle)} />
-      <span className="hero-price">
-        <Amount amount={amount} />
+export const HeroTile = ({ hero, href, amount, mark, onPoint, onOpen, stepper }: Props) => (
+  <div className={mark ? `hero hero-${mark}` : "hero"}>
+    <a
+      className="hero-link"
+      href={href}
+      onClick={(event) => opened(event, onOpen)}
+      onMouseEnter={(event) => onPoint(event.currentTarget.getBoundingClientRect())}
+      onMouseLeave={() => onPoint(null)}
+      onFocus={(event) => onPoint(event.currentTarget.getBoundingClientRect())}
+      onBlur={() => onPoint(null)}
+    >
+      <span className="hero-name">{hero.name}</span>
+      <span className="hero-face">
+        <Portrait src={hero.portrait} name={hero.name} tone={toneOf(hero.castle)} />
+        {stepper === null && (
+          <span className="hero-price">
+            <Amount amount={amount} />
+          </span>
+        )}
+        {(hero.morale !== 0 || hero.luck !== 0) && (
+          <span className="hero-spirit">
+            {hero.morale !== 0 && <span title={`Боевой дух: ${signed(hero.morale)}`}>🚩{signed(hero.morale)}</span>}
+            {hero.luck !== 0 && <span title={`Удача: ${signed(hero.luck)}`}>🍀{signed(hero.luck)}</span>}
+          </span>
+        )}
+        {mark && <span className="hero-mark">{marks[mark]}</span>}
       </span>
-      {(hero.morale !== 0 || hero.luck !== 0) && (
-        <span className="hero-spirit">
-          {hero.morale !== 0 && <span title={`Боевой дух: ${signed(hero.morale)}`}>🚩{signed(hero.morale)}</span>}
-          {hero.luck !== 0 && <span title={`Удача: ${signed(hero.luck)}`}>🍀{signed(hero.luck)}</span>}
-        </span>
-      )}
-      {mark && <span className="hero-mark">{marks[mark]}</span>}
-    </span>
-    <span className="hero-stats" aria-label={`Атака ${hero.stats.attack}, защита ${hero.stats.defence}, сила магии ${hero.stats.spellPower}, знания ${hero.stats.knowledge}`}>
-      <span>⚔️{hero.stats.attack}</span>
-      <span>🛡️{hero.stats.defence}</span>
-      <span>🔮{hero.stats.spellPower}</span>
-      <span>📖{hero.stats.knowledge}</span>
-    </span>
-    <span className="hero-kit">
-      {hero.specialty?.name && (
-        <span className="kit-specialty" title={`Специализация: ${hero.specialty.name}`}>
-          <Portrait src={hero.specialty.icon} name={hero.specialty.name} tone={toneOf(hero.castle)} />
-        </span>
-      )}
-      {hero.startingSkills.map((skill) => (
-        <span key={skill.name} title={`Навык: ${skill.name}`}>
-          <Portrait src={skill.icon} name={skill.name} tone={toneOf(hero.castle)} />
-        </span>
-      ))}
-      {hero.spells.map((spell) => (
-        <span key={spell.name} className="kit-spell" title={`Заклинание: ${spell.name}`}>
-          <Portrait src={spell.icon} name={spell.name} tone={toneOf(hero.castle)} />
-        </span>
-      ))}
-    </span>
-    {hero.army.length > 0 && (
-      <span className="hero-army">
-        {hero.army.map((troop, index) => (
-          <span key={index} className="troop" title={`${troop.name}: ${troop.count}`}>
-            <Portrait src={troop.icon} name={troop.name} tone={toneOf(hero.castle)} />
-            <span className="troop-range">{troop.count}</span>
+      <span
+        className="hero-stats"
+        aria-label={`Атака ${hero.stats.attack}, защита ${hero.stats.defence}, сила магии ${hero.stats.spellPower}, знания ${hero.stats.knowledge}`}
+      >
+        <span>⚔️{hero.stats.attack}</span>
+        <span>🛡️{hero.stats.defence}</span>
+        <span>🔮{hero.stats.spellPower}</span>
+        <span>📖{hero.stats.knowledge}</span>
+      </span>
+      <span className="hero-kit">
+        {hero.specialty?.name && (
+          <span className="kit-specialty" title={`Специализация: ${hero.specialty.name}`}>
+            <Portrait src={hero.specialty.icon} name={hero.specialty.name} tone={toneOf(hero.castle)} />
+          </span>
+        )}
+        {hero.startingSkills.map((skill) => (
+          <span key={skill.name} title={`Навык: ${skill.name}`}>
+            <Portrait src={skill.icon} name={skill.name} tone={toneOf(hero.castle)} />
+          </span>
+        ))}
+        {hero.spells.map((spell) => (
+          <span key={spell.name} className="kit-spell" title={`Заклинание: ${spell.name}`}>
+            <Portrait src={spell.icon} name={spell.name} tone={toneOf(hero.castle)} />
           </span>
         ))}
       </span>
-    )}
-  </a>
+      {hero.army.length > 0 && (
+        <span className="hero-army">
+          {hero.army.map((troop, index) => (
+            <span key={index} className="troop" title={`${troop.name}: ${troop.count}`}>
+              <Portrait src={troop.icon} name={troop.name} tone={toneOf(hero.castle)} />
+              <span className="troop-range">{troop.count}</span>
+            </span>
+          ))}
+        </span>
+      )}
+    </a>
+    {stepper}
+  </div>
 );

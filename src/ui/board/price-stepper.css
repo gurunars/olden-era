@@ -1,0 +1,36 @@
+.hero .stepper {
+  gap: 2px;
+  font-size: clamp(0.6rem, 9cqi, 0.85rem);
+}
+
+.hero .step {
+  padding: 0.15rem 0.2rem;
+  border-radius: 6px;
+  font-size: 1.15rem;
+}
+
+.castle-title .stepper {
+  flex: none;
+  gap: 0.25rem;
+  font-family: system-ui, sans-serif;
+  font-size: 0.85rem;
+}
+
+.castle-title .stepper-amount {
+  min-width: 2.6rem;
+}
+
+.castle-title .step {
+  padding: 0.12rem 0.2rem;
+  border-radius: 6px;
+  font-size: 1.15rem;
+}
+
+.price-editor .stepper {
+  font-size: 1.3rem;
+}
+
+.price-editor .step {
+  min-width: 2.9rem;
+  font-size: 1.6rem;
+}

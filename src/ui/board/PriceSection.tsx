@@ -2,7 +2,7 @@ import type { Board } from "../../bargain/board";
 import type { Phase } from "../../bargain/phase";
 import { priceOf, type Target } from "../../bargain/prices";
 import { gold } from "../leaf/gold";
-import { PriceEditor } from "./PriceEditor";
+import { PriceStepper } from "./PriceStepper";
 
 interface Props {
   readonly title: string;
@@ -21,7 +21,10 @@ export const PriceSection = ({ title, target, note, board, phase, onPrice }: Pro
   <section className="price-section">
     <h2>{title}</h2>
     {phase.kind === "pricing" ? (
-      <PriceEditor price={priceOf(board.draft, target)} note={note} onPrice={(amount) => onPrice(target, amount)} />
+      <div className="price-editor">
+        <PriceStepper label={title} target={target} draft={board.draft} terms={board.terms} steps={[10_000, 1000]} onPrice={onPrice} />
+        {note && <p className="hint">{note}</p>}
+      </div>
     ) : (
       <ul className="price-lines">
         <li>Ваша цена для соперника: {worded(priceOf(board.draft, target))}.</li>

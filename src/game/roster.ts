@@ -14,18 +14,29 @@ export interface Stats {
   readonly knowledge: number;
 }
 
-export interface HeroClass {
-  readonly id: string;
-  readonly name: string;
-  readonly castle: string;
-  readonly kind: ClassKind;
-}
-
 /** A skill or a spell a hero starts with. */
 export interface Ability {
   readonly name: string;
   /** Address of its icon, or null when there is none. */
   readonly icon: string | null;
+}
+
+/** A higher class a hero of the class becomes by learning every skill it requires to expert level. */
+export interface Subclass {
+  readonly name: string;
+  /** What the hero gains. */
+  readonly description: string;
+  readonly icon: string | null;
+  /** The expert skills that unlock it. */
+  readonly requires: readonly Ability[];
+}
+
+export interface HeroClass {
+  readonly id: string;
+  readonly name: string;
+  readonly castle: string;
+  readonly kind: ClassKind;
+  readonly subclasses: readonly Subclass[];
 }
 
 /** One stack of creatures a hero starts with. */

@@ -44,3 +44,9 @@ export const withinBudget = (prices: Prices, terms: Terms): boolean => spent(pri
 /** What playing this hero costs under these prices: the castle's price plus the hero's own. */
 export const charge = (prices: Prices, hero: Hero): number =>
   priceOf(prices, { kind: "castle", id: hero.castle }) + priceOf(prices, { kind: "hero", id: hero.id });
+
+/** Whether a price may be set: it keeps penalties within the budget, or at least spends no more than now. */
+export const affordable = (prices: Prices, terms: Terms, target: Target, amount: number): boolean => {
+  const after = spent(priced(prices, target, amount), terms);
+  return after <= terms.budget || after <= spent(prices, terms);
+};

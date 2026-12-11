@@ -1,0 +1,56 @@
+.stepper {
+  --stepper: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.stepper-up {
+  --stepper: var(--gain);
+}
+
+.stepper-down {
+  --stepper: var(--cost-text);
+}
+
+.stepper-amount {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  color: var(--stepper);
+}
+
+.step {
+  flex: none;
+  display: grid;
+  place-items: center;
+  gap: 0.1rem;
+  padding: 0.3rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 1.5rem;
+  line-height: 1;
+  background: var(--ground);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.step-down {
+  color: var(--cost-text);
+}
+
+.step-up {
+  color: var(--gain);
+}
+
+.step:disabled {
+  opacity: 0.35;
+}
+
+.step-size {
+  font-size: 0.7rem;
+  font-weight: 700;
+}

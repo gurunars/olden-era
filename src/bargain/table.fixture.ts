@@ -23,6 +23,7 @@ const mightClass = (castle: string) => ({
   name: `${castle} might`,
   castle,
   kind: "might" as const,
+  subclasses: [],
 });
 
 export const roster: Roster = {

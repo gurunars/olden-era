@@ -1,5 +1,5 @@
 import { expect, test } from "vitest";
-import { findHero, roster, type Hero } from "./roster";
+import { findClass, findHero, roster, type Hero } from "./roster";
 
 const knows = (hero: Hero, skill: string) => hero.startingSkills.some((known) => known.name.startsWith(skill));
 
@@ -36,4 +36,23 @@ test("every hero but the few no source lists shows a starting army, each stack w
     "Грифон 5–7",
   ]);
   roster.heroes.flatMap((hero) => hero.army).forEach((troop) => expect(troop.icon, troop.name).toMatch(/^https:\/\//));
+});
+
+test("each class shows the two higher classes it leads to, with what each gives and the expert skills that unlock it", () => {
+  roster.classes.forEach((heroClass) => expect(heroClass.subclasses, heroClass.id).toHaveLength(2));
+  const knight = findClass(roster, "knight");
+  expect(knight?.subclasses.map((subclass) => subclass.name).sort()).toEqual(["Идеал", "Сорвиголова"]);
+  const ideal = knight?.subclasses.find((subclass) => subclass.name === "Идеал");
+  expect(ideal?.description).toBe("Все дружественные существа всегда наносят максимальный и получают минимальный урон.");
+  expect(ideal?.requires.map((skill) => skill.name)).toEqual([
+    "Экспертный боевой порядок",
+    "Экспертный призыв аватара",
+    "Экспертная магия дня",
+    "Экспертная дипломатия",
+    "Экспертная тактика",
+  ]);
+  roster.classes
+    .flatMap((heroClass) => heroClass.subclasses)
+    .flatMap((subclass) => [subclass.icon, ...subclass.requires.map((skill) => skill.icon)])
+    .forEach((icon) => expect(icon).toMatch(/^https:\/\//));
 });
