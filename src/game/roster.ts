@@ -55,7 +55,6 @@ export interface Hero extends Spirit {
   readonly spells: readonly Ability[];
   /** Creatures the hero starts with, or none where no source lists them. */
   readonly army: readonly Troop[];
-  readonly background: string | null;
   /** Address of the picture, on this site or another, or null when there is none. */
   readonly portrait: string | null;
 }

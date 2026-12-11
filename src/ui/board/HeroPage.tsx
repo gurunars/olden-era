@@ -57,7 +57,6 @@ export const HeroPage = ({ hero, heroClass, castle, board, phase, boardHref, cas
             {phase.banned.includes(hero.id) ? "Запрещён: вы оба выбрали этого героя" : "Играть этим героем"}
           </button>
         )}
-        {hero.background && <p className="background">{hero.background}</p>}
       </div>
     </div>
   </main>

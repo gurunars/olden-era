@@ -15,7 +15,6 @@ const hero = (id: string, castle: string) => ({
   army: [],
   morale: 0,
   luck: 0,
-  background: null,
   portrait: null,
 });
 

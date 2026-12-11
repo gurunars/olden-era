@@ -175,7 +175,7 @@
   margin: 0;
   padding: 0.5rem;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(5.75rem, 1fr));
   gap: 0.4rem;
 }
 
@@ -434,15 +434,6 @@
   color: var(--muted);
 }
 
-.background {
-  padding-top: 1rem;
-  border-top: 1px solid var(--line);
-  font-size: 0.95rem;
-  color: var(--muted);
-  white-space: pre-line;
-  max-width: 70ch;
-}
-
 .action {
   width: 2rem;
   height: 2rem;
@@ -661,4 +652,21 @@
 .hero-stats span {
   white-space: nowrap;
   text-align: center;
+}
+
+.troop {
+  display: grid;
+  justify-items: center;
+  min-width: 0;
+}
+
+.troop-range {
+  max-width: 100%;
+  overflow: hidden;
+  font-size: clamp(0.45rem, 2.3cqi, 0.72rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+  color: #f1d58a;
 }

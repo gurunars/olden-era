@@ -6,14 +6,17 @@ Portraits are linked from the wiki's image host, which refuses downloads by scri
 A picture in public/portraits/, named by hero id (aeos.png) or as the wiki names it
 (AeosTheExalted.png), is used instead of the link once this is run again.
 Text on the wiki is CC BY-SA; portraits are the game publisher's art.
-Starting armies, with creature pictures linked at small size, come from heroes-olden-era.com's
-Russian hero list, which holds every hero's army in one page.
+Starting armies and stats, with creature pictures linked at small size, come from heroes-olden-era.com's
+Russian hero list, which holds every hero's in one page; starting spells come from each hero's page
+there, fetched one a second. Heroes that site lacks keep the wiki's spells and their class's stats.
 """
 
 import difflib
+from html import unescape
 import json
 import re
 import sys
+import time
 import unicodedata
 import urllib.parse
 import urllib.request
@@ -150,16 +153,40 @@ def site_heroes():
     """Each hero's starting army and stats, keyed by the hero's Russian name as name_key spells it."""
     payload = page_payload(fetched_text(HERO_LIST))
     found = {}
-    for hero in re.finditer(r'\{"id":"[^"]*","slug":"[^"]+","name":"([^"]+)","href":"[^"]+"', payload):
+    for hero in re.finditer(r'\{"id":"[^"]*","slug":"([^"]+)","name":"([^"]+)","href":"[^"]+"', payload):
         army = json_array_at(payload, payload.index("[", payload.index('"startingArmy":', hero.start())))
         stats = json_array_at(payload, payload.index("[", payload.index('"stats":', hero.start())))
-        found.setdefault(name_key(hero.group(1)), {
+        found.setdefault(name_key(hero.group(2)), {
+            "slug": hero.group(1),
             "army": [
                 {"name": troop["name"], "count": troop["count"].replace(" - ", "–"), "icon": creature_picture(troop.get("imageSrc"))}
                 for troop in army
             ],
             "stats": site_stats(stats),
         })
+    return found
+
+
+def starting_spells(slug):
+    """The spells a hero starts with, as their page on heroes-olden-era.com lists them, each with its icon."""
+    html = re.sub(r"<script.*?</script>", "", fetched_text(f"{HERO_SITE}/ru/hero/{slug}"), flags=re.DOTALL)
+    start = html.find("Стартовые заклинания")
+    if start < 0:
+        return []
+    section = html[start : html.find("</section>", start)]
+    icons = re.findall(r'src="(/_next/image\?url=[^"]*%2Fspell%2F[^"]*)"', section)
+    names = re.findall(r'text-accent underline[^>]*>([^<]+)<', section)
+    if len(icons) != len(names):
+        raise ValueError(f"{slug}: {len(names)} spell names but {len(icons)} icons")
+    return [{"name": unescape(name), "icon": HERO_SITE + unescape(icon)} for name, icon in zip(names, icons)]
+
+
+def politely(fetch, keys, pause=1.0):
+    """fetch(key) for each key, a pause apart, so the site is asked one page at a time."""
+    found = {}
+    for key in keys:
+        found[key] = fetch(key)
+        time.sleep(pause)
     return found
 
 
@@ -278,11 +305,6 @@ def english_specialty_file(wikitext):
     return named_argument(traits[0], "file") if traits else None
 
 
-def english_background(wikitext):
-    texts = template_bodies(wikitext, "text")
-    return plain(texts[0]) if texts else None
-
-
 def english_spells(wikitext):
     named = re.findall(r"[Ss]tarts with the [\"“]?(\[\[[^\]]+\]\]|[^\"”]+)[\"”]? spell", wikitext)
     return [plain(name).strip('"“” ').removeprefix("Masterful ") for name in named]
@@ -299,7 +321,6 @@ def english_hero(title, wikitext, castle_id, class_id, class_ids):
         "startingSkills": [],
         "specialty": english_specialty(wikitext),
         "specialtyFile": english_specialty_file(wikitext),
-        "background": english_background(wikitext),
         "portraitFile": infobox_field(wikitext, "image"),
         "englishSpells": english_spells(wikitext),
     }
@@ -329,13 +350,6 @@ def russian_specialty(wikitext):
     return {"name": name, "description": plain(described.group(1))} if described else None
 
 
-def russian_background(wikitext):
-    section = re.search(r"==\s*Описание\s*==\n(.*?)(?=\n==[^=]|\Z)", wikitext, re.DOTALL)
-    if not section:
-        return None
-    return plain(re.sub(r"^===.*===$", "", section.group(1), flags=re.MULTILINE)) or None
-
-
 def from_russian_page(wikitext):
     if wikitext is None:
         return {}
@@ -344,7 +358,6 @@ def from_russian_page(wikitext):
         "name": infobox_field(text, "Имя"),
         "startingSkills": russian_skills(text),
         "specialty": russian_specialty(text),
-        "background": russian_background(text),
     }
     return {field: value for field, value in fields.items() if value}
 
@@ -391,6 +404,7 @@ def main(root):
     linked = linked_images([hero["portraitFile"] for hero in heroes if hero["portraitFile"]], PORTRAIT_WIDTH)
     icons = spell_icons()
     listed = site_heroes()
+    site_spells = politely(starting_spells, sorted(hero["slug"] for hero in listed.values()))
     class_stats_of = {hero_class["id"]: hero_class.pop("stats") for hero_class in classes}
 
     def translated_hero(hero):
@@ -420,7 +434,7 @@ def main(root):
             **{field: value for field, value in translated.items() if field not in ("englishSpells", "specialtyFile")},
             "specialty": shown_specialty(translated),
             "startingSkills": [shown_skill(skill, skill_icons) for skill in translated["startingSkills"]],
-            "spells": spells(translated, icons),
+            "spells": site_spells[site["slug"]] if site else spells(translated, icons),
             "morale": starting_spirit(translated, MORALE_SKILL, "morale"),
             "luck": starting_spirit(translated, LUCK_SKILL, "luck"),
             "army": site.get("army", []),

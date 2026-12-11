@@ -14,6 +14,14 @@ test("a hero's starting morale and luck add up their Leadership and Luck skills 
   expect(findHero(roster, "bulwark")).toMatchObject({ morale: 0, luck: 0 });
 });
 
+test("heroes start with the spells their own page lists, not only those their specialty names", () => {
+  const spells = (id: string) => findHero(roster, id)?.spells.map((spell) => spell.name);
+  expect(spells("adahn")).toEqual(["Покров тьмы", "Воля некроманта"]);
+  expect(spells("aeos")).toEqual([]);
+  expect(spells("thant")).toEqual(["Искусное обращение жизни вспять"]);
+  roster.heroes.flatMap((hero) => hero.spells).forEach((spell) => expect(spell.icon, spell.name).toMatch(/^https:\/\//));
+});
+
 test("no specialty reads with the game's unfilled number slots such as {0}", () => {
   const unfilled = roster.heroes.filter((hero) => /\{\d\}/.test(hero.specialty?.description ?? "")).map((hero) => hero.id);
   expect(unfilled).toEqual([]);

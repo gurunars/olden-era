@@ -78,8 +78,9 @@ export const HeroTile = ({ hero, href, amount, mark, onPoint, onOpen }: Props) =
     {hero.army.length > 0 && (
       <span className="hero-army">
         {hero.army.map((troop, index) => (
-          <span key={index} title={`${troop.name}: ${troop.count}`}>
+          <span key={index} className="troop" title={`${troop.name}: ${troop.count}`}>
             <Portrait src={troop.icon} name={troop.name} tone={toneOf(hero.castle)} />
+            <span className="troop-range">{troop.count}</span>
           </span>
         ))}
       </span>
