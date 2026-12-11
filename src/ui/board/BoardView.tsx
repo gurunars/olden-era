@@ -23,6 +23,11 @@ interface Props {
   readonly onLock: () => void;
   readonly onUnlock: () => void;
   readonly onPrice: (target: Target, amount: number) => void;
+  /** The castle or hero whose pricing dialog is open, or null. */
+  readonly trading: Target | null;
+  readonly onTrade: (target: Target) => void;
+  readonly onCloseTrade: () => void;
+  readonly onTradeMore: (target: Target) => void;
 }
 
 type PriceList = "theirs" | "mine";
@@ -62,9 +67,8 @@ const subjectOf = (roster: Roster, target: Target): Subject | null => {
     : null;
 };
 
-export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, hrefOf, onCopyLink, onLock, onUnlock, onPrice }: Props) => {
+export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, hrefOf, onCopyLink, onLock, onUnlock, onPrice, trading, onTrade, onCloseTrade, onTradeMore }: Props) => {
   const [pointed, setPointed] = useState<Pointed | null>(null);
-  const [trading, setTrading] = useState<Target | null>(null);
   const subject = trading && subjectOf(roster, trading);
   const [shown, setShown] = useState<PriceList>("theirs");
   const theirPrices = "theirPrices" in phase ? phase.theirPrices : null;
@@ -138,7 +142,7 @@ export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, href
               phase.kind === "pricing"
                 ? (target) => {
                     setPointed(null);
-                    setTrading(target);
+                    onTrade(target);
                   }
                 : null
             }
@@ -153,8 +157,9 @@ export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, href
           terms={board.terms}
           price={priceOf(board.draft, subject.target)}
           moreHref={hrefOf(subject.target)}
+          onMore={() => onTradeMore(subject.target)}
           onPrice={(amount) => onPrice(subject.target, amount)}
-          onClose={() => setTrading(null)}
+          onClose={onCloseTrade}
         />
       )}
     </main>

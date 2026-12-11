@@ -19,12 +19,14 @@ interface Props {
   readonly terms: Terms;
   readonly price: number;
   readonly moreHref: string;
+  /** Leaves the dialog for the page it was opened over. */
+  readonly onMore: () => void;
   readonly onPrice: (amount: number) => void;
   readonly onClose: () => void;
 }
 
 /** Setting one price: a penalty is the opponent's loss, shown as minus; a reward their gain, shown as plus. */
-export const TradeModal = ({ subject, draft, terms, price, moreHref, onPrice, onClose }: Props) => (
+export const TradeModal = ({ subject, draft, terms, price, moreHref, onMore, onPrice, onClose }: Props) => (
   <Modal
     label={`Цена: ${subject.name}`}
     onClose={onClose}
@@ -37,7 +39,13 @@ export const TradeModal = ({ subject, draft, terms, price, moreHref, onPrice, on
           <strong>{subject.name}</strong>
           <span>{subject.brief}</span>
         </div>
-        <a className="trade-more" href={moreHref} title="Подробнее" aria-label={`Подробнее: ${subject.name}`}>
+        <a
+          className="trade-more"
+          href={moreHref}
+          onClick={(event) => {
+            event.preventDefault();
+            onMore();
+          }} title="Подробнее" aria-label={`Подробнее: ${subject.name}`}>
           <TomeIcon />
         </a>
       </>

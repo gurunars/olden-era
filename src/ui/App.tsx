@@ -3,19 +3,17 @@ import { boardHash, boardLinkFrom } from "../bargain/link";
 import type { Roster } from "../game/roster";
 import type { BoardStore, SavedBoard } from "../store/boards";
 import { BoardScreen } from "./board/BoardScreen";
+import type { Steps } from "./history";
+import { inAppTarget } from "./history";
 import { HomeView } from "./home/HomeView";
 
 interface Props {
   readonly roster: Roster;
   readonly store: BoardStore;
+  readonly steps: Steps;
 }
 
-const onHashChange = (changed: () => void) => {
-  addEventListener("hashchange", changed);
-  return () => removeEventListener("hashchange", changed);
-};
-
-const Home = ({ roster, store }: Props) => {
+const Home = ({ roster, store, steps }: Props) => {
   const [saved, setSaved] = useState<readonly SavedBoard[]>([]);
   const refresh = useCallback(() => void store.all().then(setSaved), [store]);
   useEffect(refresh, [refresh]);
@@ -24,15 +22,33 @@ const Home = ({ roster, store }: Props) => {
       roster={roster}
       saved={saved}
       onCreate={(terms) => {
-        location.hash = boardHash({ id: crypto.randomUUID(), terms, open: null });
+        steps.open(boardHash({ id: crypto.randomUUID(), terms, open: null }));
       }}
       onForget={(id) => void store.forget(id).then(refresh)}
     />
   );
 };
 
-export const App = ({ roster, store }: Props) => {
-  const hash = useSyncExternalStore(onHashChange, () => location.hash);
+/** Plain clicks on the app's own links become steps that remember where they came from. */
+const useInAppLinks = (steps: Steps) =>
+  useEffect(() => {
+    const follow = (event: MouseEvent) => {
+      const target = inAppTarget(event);
+      if (target === null) return;
+      event.preventDefault();
+      steps.open(target);
+    };
+    document.addEventListener("click", follow);
+    return () => document.removeEventListener("click", follow);
+  }, [steps]);
+
+export const App = ({ roster, store, steps }: Props) => {
+  const hash = useSyncExternalStore(steps.subscribe, steps.current);
+  useInAppLinks(steps);
   const link = boardLinkFrom(hash);
-  return link ? <BoardScreen key={link.id} link={link} roster={roster} store={store} /> : <Home roster={roster} store={store} />;
+  return link ? (
+    <BoardScreen key={link.id} link={link} roster={roster} store={store} steps={steps} />
+  ) : (
+    <Home roster={roster} store={store} steps={steps} />
+  );
 };

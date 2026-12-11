@@ -12,13 +12,23 @@ interface Props {
   readonly board: Board;
   readonly phase: Phase;
   readonly boardHref: string;
+  /** Leaves the page for the board. */
+  readonly onBack: () => void;
   readonly heroHref: (hero: string) => string;
   readonly onPrice: (target: Target, amount: number) => void;
 }
 
-export const CastlePage = ({ castle, groups, board, phase, boardHref, heroHref, onPrice }: Props) => (
+export const CastlePage = ({ castle, groups, board, phase, boardHref, onBack, heroHref, onPrice }: Props) => (
   <main className="page" style={{ "--tone": toneOf(castle.id) } as React.CSSProperties}>
-    <a href={boardHref}>← К доске</a>
+    <a
+      href={boardHref}
+      onClick={(event) => {
+        event.preventDefault();
+        onBack();
+      }}
+    >
+      ← К доске
+    </a>
     <div className="page-main">
       <h1 className="castle-name">{castle.name}</h1>
       <PriceSection

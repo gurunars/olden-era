@@ -8,6 +8,7 @@ import type { Target } from "../../bargain/prices";
 import { classesOf, findCastle, findClass, findHero, heroesOf, type Roster } from "../../game/roster";
 import { takeSeat, type Seat } from "../../net/seat";
 import type { BoardStore } from "../../store/boards";
+import type { Steps } from "../history";
 import { BoardView } from "./BoardView";
 import { CastlePage } from "./CastlePage";
 import { HeroPage } from "./HeroPage";
@@ -17,13 +18,15 @@ interface Props {
   readonly link: BoardLink;
   readonly roster: Roster;
   readonly store: BoardStore;
+  readonly steps: Steps;
 }
 
-const Session = ({ link, roster, store, saved }: Props & { readonly saved: Board }) => {
+const Session = ({ link, roster, store, steps, saved }: Props & { readonly saved: Board }) => {
   const [board, play] = useReducer((current: Board, move: Move) => nextBoard(roster, current, move), saved);
   const [opponentOnline, setOpponentOnline] = useState(false);
   const seat = useRef<Seat | null>(null);
-  const hrefOf = (open: Target | null) => boardHash({ id: link.id, terms: board.terms, open });
+  const hrefOf = (target: Target | null) => boardHash({ id: link.id, terms: board.terms, open: target && { view: "page", target } });
+  const tradeHrefOf = (target: Target) => boardHash({ id: link.id, terms: board.terms, open: { view: "trade", target } });
   const boardKey = hrefOf(null);
   const ledger = useMemo(() => said(board), [board]);
 
@@ -54,9 +57,11 @@ const Session = ({ link, roster, store, saved }: Props & { readonly saved: Board
   const groupsOf = (castle: string) =>
     classesOf(roster, castle).map((heroClass) => ({ heroClass, heroes: heroesOf(roster, heroClass.id) }));
   const onPrice = (target: Target, amount: number) => play({ kind: "price", target, amount });
-  const hero = link.open?.kind === "hero" ? findHero(roster, link.open.id) : undefined;
+  const toBoard = () => steps.up(boardKey);
+  const page = link.open?.view === "page" ? link.open.target : null;
+  const hero = page?.kind === "hero" ? findHero(roster, page.id) : undefined;
   const heroClass = hero && findClass(roster, hero.class);
-  const castle = findCastle(roster, hero?.castle ?? (link.open?.kind === "castle" ? link.open.id : ""));
+  const castle = findCastle(roster, hero?.castle ?? (page?.kind === "castle" ? page.id : ""));
 
   if (hero && heroClass && castle)
     return (
@@ -67,11 +72,12 @@ const Session = ({ link, roster, store, saved }: Props & { readonly saved: Board
         board={board}
         phase={now}
         boardHref={boardKey}
+        onBack={toBoard}
         castleHref={hrefOf({ kind: "castle", id: castle.id })}
         onPrice={onPrice}
         onPick={(picked) => {
           play({ kind: "pick", hero: picked, salt: crypto.randomUUID() });
-          location.hash = boardKey;
+          toBoard();
         }}
       />
     );
@@ -83,6 +89,7 @@ const Session = ({ link, roster, store, saved }: Props & { readonly saved: Board
         board={board}
         phase={now}
         boardHref={boardKey}
+        onBack={toBoard}
         heroHref={(id) => hrefOf({ kind: "hero", id })}
         onPrice={onPrice}
       />
@@ -95,6 +102,10 @@ const Session = ({ link, roster, store, saved }: Props & { readonly saved: Board
       phase={now}
       opponentOnline={opponentOnline}
       hrefOf={hrefOf}
+      trading={link.open?.view === "trade" ? link.open.target : null}
+      onTrade={(target) => steps.open(tradeHrefOf(target))}
+      onCloseTrade={toBoard}
+      onTradeMore={(target) => steps.swap(hrefOf(target))}
       onCopyLink={() => void navigator.clipboard.writeText(`${location.origin}${location.pathname}${boardKey}`)}
       onLock={() => play({ kind: "lockPrices", salt: crypto.randomUUID() })}
       onUnlock={() => play({ kind: "unlockPrices" })}
@@ -104,10 +115,10 @@ const Session = ({ link, roster, store, saved }: Props & { readonly saved: Board
 };
 
 /** Opens the board from this browser's database, or starts it on the link's terms, and keeps it saved and in touch with the opponent. */
-export const BoardScreen = ({ link, roster, store }: Props) => {
+export const BoardScreen = ({ link, roster, store, steps }: Props) => {
   const [saved, setSaved] = useState<Board | null>(null);
   useEffect(() => {
     void store.load(link.id).then((found) => setSaved(found ? upgradedBoard(found.board) : newBoard(link.terms)));
   }, [store, link.id, link.terms]);
-  return saved ? <Session link={link} roster={roster} store={store} saved={saved} /> : <p className="opening">Открываем доску…</p>;
+  return saved ? <Session link={link} roster={roster} store={store} steps={steps} saved={saved} /> : <p className="opening">Открываем доску…</p>;
 };

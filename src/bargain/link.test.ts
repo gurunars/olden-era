@@ -10,10 +10,18 @@ test("the link a player shares opens the same board with the same terms for the 
 
 test("a hero's or a castle's page has its own address on the board", () => {
   const terms = { budget: 200_000, castleMultiplier: 3, goldCap: null };
-  const hero = { id: "a1b2c3d4-e5f6", terms, open: { kind: "hero", id: "leon-sticky-fingers" } as const };
-  const castle = { id: "a1b2c3d4-e5f6", terms, open: { kind: "castle", id: "temple" } as const };
+  const hero = { id: "a1b2c3d4-e5f6", terms, open: { view: "page", target: { kind: "hero", id: "leon-sticky-fingers" } } as const };
+  const castle = { id: "a1b2c3d4-e5f6", terms, open: { view: "page", target: { kind: "castle", id: "temple" } } as const };
   expect(boardLinkFrom(boardHash(hero))).toEqual(hero);
   expect(boardLinkFrom(boardHash(castle))).toEqual(castle);
+});
+
+test("the dialog for pricing a hero or castle has an address of its own, apart from its page", () => {
+  const terms = { budget: 200_000, castleMultiplier: 3, goldCap: null };
+  const trade = { id: "a1b2c3d4-e5f6", terms, open: { view: "trade", target: { kind: "hero", id: "aeos" } } as const };
+  expect(boardHash(trade)).toContain("/trade/hero/aeos");
+  expect(boardLinkFrom(boardHash(trade))).toEqual(trade);
+  expect(boardLinkFrom(boardHash({ ...trade, open: { ...trade.open, view: "page" } }))?.open?.view).toBe("page");
 });
 
 test("an address that is not a board link opens no board", () => {

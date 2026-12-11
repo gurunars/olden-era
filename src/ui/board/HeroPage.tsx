@@ -15,14 +15,24 @@ interface Props {
   readonly board: Board;
   readonly phase: Phase;
   readonly boardHref: string;
+  /** Leaves the page for the board. */
+  readonly onBack: () => void;
   readonly castleHref: string;
   readonly onPrice: (target: Target, amount: number) => void;
   readonly onPick: (hero: string) => void;
 }
 
-export const HeroPage = ({ hero, heroClass, castle, board, phase, boardHref, castleHref, onPrice, onPick }: Props) => (
+export const HeroPage = ({ hero, heroClass, castle, board, phase, boardHref, onBack, castleHref, onPrice, onPick }: Props) => (
   <main className="page">
-    <a href={boardHref}>← К доске</a>
+    <a
+      href={boardHref}
+      onClick={(event) => {
+        event.preventDefault();
+        onBack();
+      }}
+    >
+      ← К доске
+    </a>
     <div className="page-body">
       <div className="page-portrait">
         <Portrait src={hero.portrait} name={hero.name} tone={toneOf(castle.id)} />
