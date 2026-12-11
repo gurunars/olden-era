@@ -3,7 +3,7 @@ import { pricesDue, pricesEditable, type Board } from "./board";
 import { merged, type Ledger } from "./ledger";
 import { allowedHero, phase } from "./phase";
 import { specialtyKinds } from "../game/specialties";
-import { noPrices, priced, withinBudget, type Target } from "./prices";
+import { affordable, noPrices, priced, withinBudget, type Target } from "./prices";
 
 export type Move =
   | { readonly kind: "price"; readonly target: Target; readonly amount: number }
@@ -34,7 +34,10 @@ const heard = (board: Board, from: string, ledger: Ledger): Board => {
 export const nextBoard = (roster: Roster, board: Board, move: Move): Board => {
   switch (move.kind) {
     case "price":
-      return board.pricesSalt === null && Number.isSafeInteger(move.amount) && exists(roster, move.target)
+      return board.pricesSalt === null &&
+        Number.isSafeInteger(move.amount) &&
+        exists(roster, move.target) &&
+        affordable(roster, board.draft, board.terms, move.target, move.amount)
         ? { ...board, draft: priced(board.draft, move.target, move.amount) }
         : board;
     case "lockPrices":

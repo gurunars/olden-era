@@ -74,10 +74,17 @@ test("an opponent who changes their prices seal after the prices were opened to 
   expect(phase(roster, resealed)).toEqual({ kind: "broken", breach: "pricesResealed" });
 });
 
-test("prices that overspend the budget cannot be locked", () => {
+test("a price that would overspend the budget is refused, so it can never be locked", () => {
   const overspent = moved(table(), "anna", price(castle("hive"), 34), lock("a"));
-  expect(overspent.anna.pricesSalt).toBeNull();
-  expect(phases(overspent).anna.kind).toBe("pricing");
+  expect(overspent.anna.draft.castles).toEqual({});
+  expect(overspent.anna.pricesSalt).toBe("a");
+});
+
+test("a penalty that would cost a hero more than the starting gold is refused", () => {
+  const capped = table({ ...terms, goldCap: 10 });
+  const tried = moved(capped, "anna", price(castle("temple"), 6), price(aHero("aeos"), 5));
+  expect(tried.anna.draft.heroes).toEqual({});
+  expect(moved(tried, "anna", price(aHero("aeos"), 4)).anna.draft.heroes).toEqual({ aeos: 4 });
 });
 
 test("nobody can pick before both sets of prices are open", () => {
@@ -107,8 +114,10 @@ test("a player who takes a rewarded pick is paid for it", () => {
   expect(settled(phases(done).anna).settlement.net).toBe(20);
 });
 
-test("nobody owes more than the gold the game starts them with", () => {
-  const capped = pricedTable({ ...terms, goldCap: 10 });
+test("nobody owes more than the gold the game starts them with, even when a penalty and a reward add up past it", () => {
+  const agreed = { ...terms, goldCap: 10 };
+  const annaPriced = moved(table(agreed), "anna", price(aHero("stinger"), 10), lock("a"));
+  const capped = moved(annaPriced, "boris", price(aHero("aeos"), -10), lock("b"));
   const done = moved(moved(capped, "anna", pick("aeos", "p1")), "boris", pick("stinger", "p2"));
   expect(settled(phases(done).boris).settlement.net).toBe(10);
   expect(settled(phases(done).anna).settlement.net).toBe(-10);

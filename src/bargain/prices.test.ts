@@ -52,3 +52,18 @@ test("a hero of a penalised kind pays the meta price on top of castle and own pr
   expect(charge(prices, aeos!)).toBe(9);
   expect(charge(prices, stinger!)).toBe(0);
 });
+
+test("no hero can be penalised past the starting gold, counting castle, own and meta price together", () => {
+  const capped = { ...terms, budget: 1000, goldCap: 50 };
+  const castled = priced(noPrices, castle("temple"), 30);
+  expect(affordable(roster, castled, capped, aHero("aeos"), 20)).toBe(true);
+  expect(affordable(roster, castled, capped, aHero("aeos"), 21)).toBe(false);
+  expect(affordable(roster, castled, capped, specialty("logistics"), 21)).toBe(false);
+  expect(affordable(roster, priced(castled, aHero("aeos"), 20), capped, castle("temple"), 31)).toBe(false);
+});
+
+test("rewards are not limited by the starting gold, and an uncapped game has no such limit", () => {
+  const capped = { ...terms, budget: 1000, goldCap: 50 };
+  expect(affordable(roster, noPrices, capped, aHero("aeos"), -500)).toBe(true);
+  expect(affordable(roster, noPrices, { ...terms, budget: 1000 }, aHero("aeos"), 500)).toBe(true);
+});

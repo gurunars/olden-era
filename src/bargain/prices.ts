@@ -62,8 +62,23 @@ export const charge = (prices: Prices, hero: Hero): number =>
   priceOf(prices, { kind: "hero", id: hero.id }) +
   metaPrice(prices, specialtyKindOf(hero));
 
-/** Whether a price may be set: it keeps penalties within the budget, or at least spends no more than now. */
+/** The most any one hero would cost to play under these prices. */
+const dearest = (roster: Roster, prices: Prices): number => Math.max(0, ...roster.heroes.map((hero) => charge(prices, hero)));
+
+const keepsBudget = (roster: Roster, before: Prices, after: Prices, terms: Terms) => {
+  const spending = spent(roster, after, terms);
+  return spending <= terms.budget || spending <= spent(roster, before, terms);
+};
+
+/** Nobody can pay more than the gold they start with, so no hero's penalty may pass it. */
+const keepsCap = (roster: Roster, before: Prices, after: Prices, terms: Terms) =>
+  terms.goldCap === null || dearest(roster, after) <= terms.goldCap || dearest(roster, after) <= dearest(roster, before);
+
+/**
+ * Whether a price may be set: penalties stay within the budget and no hero costs more than the starting gold, or at least
+ * the price makes neither worse than it is now.
+ */
 export const affordable = (roster: Roster, prices: Prices, terms: Terms, target: Target, amount: number): boolean => {
-  const after = spent(roster, priced(prices, target, amount), terms);
-  return after <= terms.budget || after <= spent(roster, prices, terms);
+  const after = priced(prices, target, amount);
+  return keepsBudget(roster, prices, after, terms) && keepsCap(roster, prices, after, terms);
 };
