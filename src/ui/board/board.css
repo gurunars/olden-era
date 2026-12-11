@@ -517,3 +517,9 @@
     font-size: 0.78rem;
   }
 }
+
+.fab-quiet {
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  background: var(--panel);
+}

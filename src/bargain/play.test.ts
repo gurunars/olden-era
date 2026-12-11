@@ -3,7 +3,7 @@ import { said } from "./board";
 import { phase, type Phase } from "./phase";
 import { nextBoard } from "./play";
 import { seal } from "./seal";
-import { aHero, castle, lock, moved, pick, price, pricedTable, roster, synced, table, terms, type Table } from "./table.fixture";
+import { aHero, castle, lock, moved, unlock, pick, price, pricedTable, roster, synced, table, terms, type Table } from "./table.fixture";
 
 const phases = (table: Table) => ({ anna: phase(roster, table.anna), boris: phase(roster, table.boris) });
 
@@ -15,7 +15,7 @@ const settled = (now: Phase) => {
 test("a player's prices stay hidden from the opponent until both have locked", () => {
   const annaLocked = moved(table(), "anna", price(aHero("stinger"), 30), lock("a"));
   expect(annaLocked.boris.theirs.prices).toBeNull();
-  expect(phases(annaLocked)).toEqual({ anna: { kind: "awaitingPrices" }, boris: { kind: "pricing", opponentLocked: true } });
+  expect(phases(annaLocked)).toEqual({ anna: { kind: "awaitingPrices", editable: true }, boris: { kind: "pricing", opponentLocked: true } });
 
   const bothLocked = moved(annaLocked, "boris", lock("b"));
   expect(bothLocked.boris.theirs.prices?.value.heroes).toEqual({ stinger: 30 });
@@ -23,11 +23,55 @@ test("a player's prices stay hidden from the opponent until both have locked", (
   expect(phases(bothLocked).boris.kind).toBe("picking");
 });
 
-test("locked prices are final", () => {
+test("locked prices cannot be changed without unlocking them first", () => {
   const locked = moved(table(), "anna", price(aHero("stinger"), 30), lock("a"));
   const retried = moved(locked, "anna", price(aHero("stinger"), 0), price(castle("hive"), 5), lock("again"));
   expect(retried.anna.draft).toEqual(locked.anna.draft);
   expect(retried.anna.pricesSalt).toBe("a");
+});
+
+test("a player can unlock and change their prices until the opponent locks theirs, and the opponent gets the new ones", () => {
+  const locked = moved(table(), "anna", price(aHero("stinger"), 30), lock("a"));
+  const changed = moved(locked, "anna", unlock, price(aHero("stinger"), 10), lock("a2"));
+  expect(phases(moved(locked, "anna", unlock))).toEqual({
+    anna: { kind: "pricing", opponentLocked: false },
+    boris: { kind: "pricing", opponentLocked: false },
+  });
+
+  const bothLocked = moved(changed, "boris", lock("b"));
+  expect(bothLocked.boris.theirs.prices?.value.heroes).toEqual({ stinger: 10 });
+  expect(phases(bothLocked).anna.kind).toBe("picking");
+});
+
+test("once the opponent has locked their prices, a player's locked prices stay as they are", () => {
+  const bothLocked = moved(moved(table(), "anna", price(aHero("stinger"), 30), lock("a")), "boris", lock("b"));
+  const tried = moved(bothLocked, "anna", unlock, price(aHero("stinger"), 0));
+  expect(tried.anna).toEqual(bothLocked.anna);
+});
+
+test("prices locked by both at once open only after each has seen the other's final prices seal", () => {
+  const annaLocked = moved(table(), "anna", price(aHero("stinger"), 30), lock("a"));
+  const borisLocks = nextBoard(roster, annaLocked.boris, { kind: "lockPrices", salt: "b" });
+  const annaUnlocksUnaware = nextBoard(roster, annaLocked.anna, { kind: "unlockPrices" });
+  const crossed = synced({ anna: annaUnlocksUnaware, boris: borisLocks });
+  expect(crossed.anna.theirs.prices).toBeNull();
+  expect(crossed.boris.theirs.prices).toBeNull();
+  expect(phases(crossed).boris).toEqual({ kind: "awaitingPrices", editable: true });
+
+  const relocked = moved(crossed, "anna", price(aHero("stinger"), 15), lock("a2"));
+  expect(relocked.boris.theirs.prices?.value.heroes).toEqual({ stinger: 15 });
+  expect(phases(relocked).anna.kind).toBe("picking");
+  expect(phases(relocked).boris.kind).toBe("picking");
+});
+
+test("an opponent who changes their prices seal after the prices were opened to them is caught", () => {
+  const bothLocked = pricedTable();
+  const resealed = nextBoard(roster, bothLocked.anna, {
+    kind: "hear",
+    from: "boris",
+    ledger: { ...said(bothLocked.boris), pricesSeal: "another" },
+  });
+  expect(phase(roster, resealed)).toEqual({ kind: "broken", breach: "pricesResealed" });
 });
 
 test("prices that overspend the budget cannot be locked", () => {
@@ -91,7 +135,7 @@ test("an opponent who opens different prices than they sealed is caught", () => 
   const cheated = nextBoard(roster, annaLocked.anna, {
     kind: "hear",
     from: "boris",
-    ledger: { pricesSeal: seal({ value: { castles: {}, heroes: {} }, salt: "b" }), prices: { value: { castles: {}, heroes: { aeos: 90 } }, salt: "b" }, picks: [] },
+    ledger: { sawSeal: null, pricesSeal: seal({ value: { castles: {}, heroes: {} }, salt: "b" }), prices: { value: { castles: {}, heroes: { aeos: 90 } }, salt: "b" }, picks: [] },
   });
   expect(phase(roster, cheated)).toEqual({ kind: "broken", breach: "pricesDoNotMatchSeal" });
 });
@@ -101,7 +145,7 @@ test("an opponent whose opened prices overspend the budget is caught", () => {
   const heard = nextBoard(roster, moved(table(), "anna", lock("a")).anna, {
     kind: "hear",
     from: "boris",
-    ledger: { pricesSeal: seal(greedy), prices: greedy, picks: [] },
+    ledger: { sawSeal: null, pricesSeal: seal(greedy), prices: greedy, picks: [] },
   });
   expect(phase(roster, heard)).toEqual({ kind: "broken", breach: "pricesOverBudget" });
 });

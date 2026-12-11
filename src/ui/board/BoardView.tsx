@@ -18,6 +18,7 @@ interface Props {
   readonly hrefOf: (target: Target | null) => string;
   readonly onCopyLink: () => void;
   readonly onLock: () => void;
+  readonly onUnlock: () => void;
 }
 
 type PriceList = "theirs" | "mine";
@@ -44,7 +45,7 @@ const PointedTooltip = ({ roster, pointed }: { readonly roster: Roster; readonly
   ) : null;
 };
 
-export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, hrefOf, onCopyLink, onLock }: Props) => {
+export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, hrefOf, onCopyLink, onLock, onUnlock }: Props) => {
   const [pointed, setPointed] = useState<Pointed | null>(null);
   const [shown, setShown] = useState<PriceList>("theirs");
   const theirPrices = "theirPrices" in phase ? phase.theirPrices : null;
@@ -78,6 +79,11 @@ export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, href
           onClick={onLock}
         >
           ✓
+        </button>
+      )}
+      {phase.kind === "awaitingPrices" && phase.editable && (
+        <button type="button" className="fab fab-quiet" title="Изменить цены" aria-label="Изменить цены" onClick={onUnlock}>
+          ✎
         </button>
       )}
       <StatusPanel roster={roster} board={board} phase={phase} />

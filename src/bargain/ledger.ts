@@ -6,18 +6,24 @@ export interface SealedPick {
   readonly opened: Opened<string> | null;
 }
 
-/** Everything one player has told the other so far. A seal comes first; what it hides follows once the other side has sealed too. */
+/**
+ * Everything one player has told the other so far. A seal comes first; what it hides follows once the other side has sealed too.
+ * A prices seal may be withdrawn or replaced until its player has seen the other's seal; `sawSeal` says which one they saw,
+ * and prices are opened only to a player who has seen the seal they are opened under.
+ */
 export interface Ledger {
   readonly pricesSeal: string | null;
+  readonly sawSeal: string | null;
   readonly prices: Opened<Prices> | null;
   readonly picks: readonly SealedPick[];
 }
 
-export const emptyLedger: Ledger = { pricesSeal: null, prices: null, picks: [] };
+export const emptyLedger: Ledger = { pricesSeal: null, sawSeal: null, prices: null, picks: [] };
 
-/** What was said first stands: a later ledger can add to an earlier one and never change it. */
+/** The latest word on prices seals; anything opened stands as it was first said: a later ledger can add to it and never change it. */
 export const merged = (known: Ledger, incoming: Ledger): Ledger => ({
-  pricesSeal: known.pricesSeal ?? incoming.pricesSeal,
+  pricesSeal: incoming.pricesSeal,
+  sawSeal: incoming.sawSeal,
   prices: known.prices ?? incoming.prices,
   picks: incoming.picks.length > known.picks.length
     ? incoming.picks.map((pick, round) => mergedPick(known.picks[round], pick))
@@ -50,8 +56,9 @@ const isSealedPick = (value: unknown): value is SealedPick =>
 export const ledgerFrom = (message: unknown): Ledger | null =>
   isRecord(message) &&
   (message.pricesSeal === null || isString(message.pricesSeal)) &&
+  (message.sawSeal === undefined || message.sawSeal === null || isString(message.sawSeal)) &&
   (message.prices === null || isOpened(message.prices, isPrices)) &&
   Array.isArray(message.picks) &&
   message.picks.every(isSealedPick)
-    ? { pricesSeal: message.pricesSeal, prices: message.prices, picks: message.picks }
+    ? { pricesSeal: message.pricesSeal, sawSeal: isString(message.sawSeal) ? message.sawSeal : null, prices: message.prices, picks: message.picks }
     : null;

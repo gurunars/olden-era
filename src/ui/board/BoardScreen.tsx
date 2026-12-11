@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useReducer, useRef, useState } from "react";
-import { newBoard, said, type Board } from "../../bargain/board";
+import { newBoard, said, upgradedBoard, type Board } from "../../bargain/board";
 import { ledgerFrom } from "../../bargain/ledger";
 import { boardHash, type BoardLink } from "../../bargain/link";
 import { phase } from "../../bargain/phase";
@@ -97,6 +97,7 @@ const Session = ({ link, roster, store, saved }: Props & { readonly saved: Board
       hrefOf={hrefOf}
       onCopyLink={() => void navigator.clipboard.writeText(`${location.origin}${location.pathname}${boardKey}`)}
       onLock={() => play({ kind: "lockPrices", salt: crypto.randomUUID() })}
+      onUnlock={() => play({ kind: "unlockPrices" })}
     />
   );
 };
@@ -105,7 +106,7 @@ const Session = ({ link, roster, store, saved }: Props & { readonly saved: Board
 export const BoardScreen = ({ link, roster, store }: Props) => {
   const [saved, setSaved] = useState<Board | null>(null);
   useEffect(() => {
-    void store.load(link.id).then((found) => setSaved(found?.board ?? newBoard(link.terms)));
+    void store.load(link.id).then((found) => setSaved(found ? upgradedBoard(found.board) : newBoard(link.terms)));
   }, [store, link.id, link.terms]);
   return saved ? <Session link={link} roster={roster} store={store} saved={saved} /> : <p className="opening">Открываем доску…</p>;
 };

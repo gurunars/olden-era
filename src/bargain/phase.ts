@@ -1,14 +1,14 @@
 import { findHero, type Hero, type Roster } from "../game/roster";
-import type { Board } from "./board";
+import { pricesEditable, type Board } from "./board";
 import { withinBudget, type Prices } from "./prices";
 import { opens } from "./seal";
 import { settle, type Settlement } from "./settlement";
 
-export type Breach = "pricesDoNotMatchSeal" | "pricesOverBudget" | "pickDoesNotMatchSeal" | "pickNotAllowed";
+export type Breach = "pricesResealed" | "pricesDoNotMatchSeal" | "pricesOverBudget" | "pickDoesNotMatchSeal" | "pickNotAllowed";
 
 export type Phase =
   | { readonly kind: "pricing"; readonly opponentLocked: boolean }
-  | { readonly kind: "awaitingPrices" }
+  | { readonly kind: "awaitingPrices"; readonly editable: boolean }
   | { readonly kind: "picking"; readonly theirPrices: Prices; readonly banned: readonly string[]; readonly opponentPicked: boolean }
   | { readonly kind: "awaitingPick"; readonly theirPrices: Prices; readonly banned: readonly string[]; readonly myPick: string }
   | {
@@ -49,9 +49,10 @@ const round = (roster: Roster, board: Board, theirPrices: Prices, index: number,
 /** Where the bargain stands, worked out from the board alone. */
 export const phase = (roster: Roster, board: Board): Phase => {
   const { pricesSeal, prices } = board.theirs;
+  if (board.pricesShownFor !== null && pricesSeal !== board.pricesShownFor) return broken("pricesResealed");
   if (prices && !(pricesSeal && opens(pricesSeal, prices))) return broken("pricesDoNotMatchSeal");
   if (prices && !withinBudget(prices.value, board.terms)) return broken("pricesOverBudget");
   if (board.pricesSalt === null) return { kind: "pricing", opponentLocked: pricesSeal !== null };
-  if (!prices) return { kind: "awaitingPrices" };
+  if (!prices) return { kind: "awaitingPrices", editable: pricesEditable(board) };
   return round(roster, board, prices.value, 0, []);
 };
