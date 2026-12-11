@@ -28,12 +28,6 @@ export const HeroFacts = ({ hero, heroClass }: Props) => (
         <dd>{heroClass.stats.knowledge}</dd>
       </div>
     </dl>
-    {hero.specialty?.name && (
-      <section>
-        <h3>Специализация: {hero.specialty.name}</h3>
-        <p>{hero.specialty.description}</p>
-      </section>
-    )}
     {hero.startingSkills && (
       <section>
         <h3>Начальные навыки</h3>
@@ -53,6 +47,12 @@ export const HeroFacts = ({ hero, heroClass }: Props) => (
             </li>
           ))}
         </ul>
+      </section>
+    )}
+    {hero.specialty?.name && (
+      <section>
+        <h3>Специализация: {hero.specialty.name}</h3>
+        <p>{hero.specialty.description}</p>
       </section>
     )}
   </div>
