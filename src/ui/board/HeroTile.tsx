@@ -34,5 +34,22 @@ export const HeroTile = ({ hero, href, amount, mark, onPoint }: Props) => (
       {mark && <span className="hero-mark">{marks[mark]}</span>}
     </span>
     <span className="hero-name">{hero.name}</span>
+    <span className="hero-kit">
+      {hero.specialty?.name && (
+        <span className="kit-specialty" title={`Специализация: ${hero.specialty.name}`}>
+          <Portrait src={hero.specialty.icon} name={hero.specialty.name} tone={toneOf(hero.castle)} />
+        </span>
+      )}
+      {hero.startingSkills.map((skill) => (
+        <span key={skill.name} title={`Навык: ${skill.name}`}>
+          <Portrait src={skill.icon} name={skill.name} tone={toneOf(hero.castle)} />
+        </span>
+      ))}
+      {hero.spells.map((spell) => (
+        <span key={spell.name} className="kit-spell" title={`Заклинание: ${spell.name}`}>
+          <Portrait src={spell.icon} name={spell.name} tone={toneOf(hero.castle)} />
+        </span>
+      ))}
+    </span>
   </a>
 );

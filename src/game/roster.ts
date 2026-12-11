@@ -36,7 +36,7 @@ export interface Hero {
   readonly castle: string;
   readonly class: string;
   readonly startingSkills: readonly Ability[];
-  readonly specialty: { readonly name: string | null; readonly description: string | null } | null;
+  readonly specialty: { readonly name: string | null; readonly description: string | null; readonly icon: string | null } | null;
   /** Spells the hero knows from the start. */
   readonly spells: readonly Ability[];
   readonly background: string | null;

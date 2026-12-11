@@ -182,6 +182,11 @@ def english_specialty(wikitext):
     return {"name": named_argument(traits[0], "name"), "description": named_argument(traits[0], "desc")}
 
 
+def english_specialty_file(wikitext):
+    traits = template_bodies(wikitext, "traitOE")
+    return named_argument(traits[0], "file") if traits else None
+
+
 def english_background(wikitext):
     texts = template_bodies(wikitext, "text")
     return plain(texts[0]) if texts else None
@@ -200,6 +205,7 @@ def english_hero(title, wikitext, castle_id, class_id):
         "class": class_id,
         "startingSkills": [],
         "specialty": english_specialty(wikitext),
+        "specialtyFile": english_specialty_file(wikitext),
         "background": english_background(wikitext),
         "portraitFile": infobox_field(wikitext, "image"),
         "englishSpells": english_spells(wikitext),
@@ -299,12 +305,20 @@ def main(root):
     skill_files = {skill_icon_file(skill) for hero in translated_heroes for skill in hero["startingSkills"]} - {None}
     skill_icons = linked_images(sorted(skill_files), ICON_WIDTH)
 
+    specialty_files = sorted({hero["specialtyFile"] for hero in heroes if hero["specialtyFile"]})
+    specialty_icons = linked_images(specialty_files, ICON_WIDTH)
+
+    def shown_specialty(hero):
+        icon = specialty_icons.get((hero["specialtyFile"] or "").replace("_", " "))
+        return {**hero["specialty"], "icon": icon} if hero["specialty"] else None
+
     def shown(translated):
         hero = translated
         wiki_file = hero["portraitFile"]
         portrait = local_portrait(portraits, hero["id"], wiki_file) or linked.get((wiki_file or "").replace("_", " "))
         return {
-            **{field: value for field, value in translated.items() if field != "englishSpells"},
+            **{field: value for field, value in translated.items() if field not in ("englishSpells", "specialtyFile")},
+            "specialty": shown_specialty(translated),
             "startingSkills": [shown_skill(skill, skill_icons) for skill in translated["startingSkills"]],
             "spells": spells(translated, icons),
             "portrait": portrait,

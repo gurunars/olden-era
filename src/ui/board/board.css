@@ -433,3 +433,36 @@
   border-color: var(--accent);
   background: var(--accent);
 }
+
+.class-group > .stat-line {
+  margin: 0.2rem 0.75rem 0;
+  gap: 0.6rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.hero-kit {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+  font-size: 0.4rem;
+}
+
+.hero-kit .portrait {
+  border-radius: 3px;
+}
+
+.kit-specialty .portrait {
+  outline: 1px solid var(--accent);
+  outline-offset: -1px;
+}
+
+.kit-spell .portrait {
+  border-radius: 50%;
+}
+
+.specialty-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}

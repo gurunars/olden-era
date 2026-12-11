@@ -26,7 +26,12 @@ export const HeroFacts = ({ hero }: { readonly hero: Hero }) => (
     <Abilities title="Заклинания" abilities={hero.spells} tone={toneOf(hero.castle)} />
     {hero.specialty?.name && (
       <section>
-        <h3>Специализация: {hero.specialty.name}</h3>
+        <h3 className="specialty-title">
+          <span className="ability-icon">
+            <Portrait src={hero.specialty.icon} name={hero.specialty.name} tone={toneOf(hero.castle)} />
+          </span>
+          Специализация: {hero.specialty.name}
+        </h3>
         <p>{hero.specialty.description}</p>
       </section>
     )}
