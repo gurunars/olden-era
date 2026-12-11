@@ -70,6 +70,7 @@ const Session = ({ link, roster, store, steps, saved }: Props & { readonly saved
   if (hero && heroClass && castle)
     return (
       <HeroPage
+        roster={roster}
         hero={hero}
         heroClass={heroClass}
         castle={castle}
@@ -85,6 +86,7 @@ const Session = ({ link, roster, store, steps, saved }: Props & { readonly saved
   if (castle)
     return (
       <CastlePage
+        roster={roster}
         castle={castle}
         groups={groupsOf(castle.id)}
         board={board}
@@ -112,6 +114,8 @@ const Session = ({ link, roster, store, steps, saved }: Props & { readonly saved
       onUnlock={() => play({ kind: "unlockPrices" })}
       onPrice={onPrice}
       onPick={onPick}
+      meta={link.open?.view === "meta"}
+      onMeta={() => steps.open(boardHash({ id: link.id, terms: board.terms, open: { view: "meta" } }))}
     />
   );
 };

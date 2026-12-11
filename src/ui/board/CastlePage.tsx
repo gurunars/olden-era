@@ -1,12 +1,13 @@
 import type { Board } from "../../bargain/board";
 import type { Phase } from "../../bargain/phase";
 import type { Target } from "../../bargain/prices";
-import type { Castle } from "../../game/roster";
+import type { Castle, Roster } from "../../game/roster";
 import type { ClassGroup } from "./CastleColumn";
 import { PriceSection } from "./PriceSection";
 import { toneOf } from "./tones";
 
 interface Props {
+  readonly roster: Roster;
   readonly castle: Castle;
   readonly groups: readonly ClassGroup[];
   readonly board: Board;
@@ -18,7 +19,7 @@ interface Props {
   readonly onPrice: (target: Target, amount: number) => void;
 }
 
-export const CastlePage = ({ castle, groups, board, phase, boardHref, onBack, heroHref, onPrice }: Props) => (
+export const CastlePage = ({ roster, castle, groups, board, phase, boardHref, onBack, heroHref, onPrice }: Props) => (
   <main className="page" style={{ "--tone": toneOf(castle.id) } as React.CSSProperties}>
     <a
       href={boardHref}
@@ -32,6 +33,7 @@ export const CastlePage = ({ castle, groups, board, phase, boardHref, onBack, he
     <div className="page-main">
       <h1 className="castle-name">{castle.name}</h1>
       <PriceSection
+          roster={roster}
         title="Цена замка"
         target={{ kind: "castle", id: castle.id }}
         note={`Штраф за замок расходует бюджет с множителем ×${board.terms.castleMultiplier} и действует на всех героев замка.`}

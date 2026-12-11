@@ -42,7 +42,7 @@ const isAmounts = (value: unknown): value is Record<string, number> =>
   isRecord(value) && Object.values(value).every((amount) => Number.isSafeInteger(amount));
 
 const isPrices = (value: unknown): value is Prices =>
-  isRecord(value) && isAmounts(value.castles) && isAmounts(value.heroes);
+  isRecord(value) && isAmounts(value.castles) && isAmounts(value.heroes) && isAmounts(value.specialties);
 
 const isOpened = <T>(value: unknown, isValue: (inner: unknown) => inner is T): value is Opened<T> =>
   isRecord(value) && typeof value.salt === "string" && isValue(value.value);

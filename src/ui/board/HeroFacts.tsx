@@ -1,4 +1,5 @@
 import type { Ability, Hero, Troop } from "../../game/roster";
+import { specialtyKindOfHero } from "../../game/specialties";
 import { Portrait } from "../leaf/Portrait";
 import { toneOf } from "./tones";
 
@@ -51,6 +52,7 @@ export const HeroFacts = ({ hero }: { readonly hero: Hero }) => (
           </span>
           Специализация: {hero.specialty.name}
         </h3>
+        <span className="specialty-kind">Тип: {specialtyKindOfHero(hero).name}</span>
         <p>{hero.specialty.description}</p>
       </section>
     )}

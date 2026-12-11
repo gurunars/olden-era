@@ -9,6 +9,7 @@ import { CastleColumn, type ClassGroup } from "./CastleColumn";
 import type { Mark } from "./HeroTile";
 import { HeroTooltip } from "./HeroTooltip";
 import { StatusPanel } from "./StatusPanel";
+import { MetaDialog } from "./MetaDialog";
 import { OpenedDialog } from "./OpenedDialog";
 import { PriceStepper } from "./PriceStepper";
 
@@ -29,6 +30,9 @@ interface Props {
   readonly onCloseTrade: () => void;
   readonly onTradeMore: (target: Target) => void;
   readonly onPick: (hero: string) => void;
+  /** Whether the meta prices dialog is open. */
+  readonly meta: boolean;
+  readonly onMeta: () => void;
 }
 
 type PriceList = "theirs" | "mine";
@@ -58,7 +62,7 @@ const PointedTooltip = ({ roster, pointed }: { readonly roster: Roster; readonly
 const nameOf = (roster: Roster, target: Target) =>
   (target.kind === "hero" ? findHero(roster, target.id) : findCastle(roster, target.id))?.name ?? target.id;
 
-export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, hrefOf, onCopyLink, onLock, onUnlock, onPrice, trading, onTrade, onCloseTrade, onTradeMore, onPick }: Props) => {
+export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, hrefOf, onCopyLink, onLock, onUnlock, onPrice, trading, onTrade, onCloseTrade, onTradeMore, onPick, meta, onMeta }: Props) => {
   const [pointed, setPointed] = useState<Pointed | null>(null);
   const [shown, setShown] = useState<PriceList>("theirs");
   const theirPrices = "theirPrices" in phase ? phase.theirPrices : null;
@@ -70,7 +74,7 @@ export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, href
           Olden Era: торг
         </a>
         {(phase.kind === "pricing" || phase.kind === "awaitingPrices") && (
-          <Meter label="Бюджет" used={spent(board.draft, board.terms)} limit={board.terms.budget} />
+          <Meter label="Бюджет" used={spent(roster, board.draft, board.terms)} limit={board.terms.budget} />
         )}
         <span
           className={opponentOnline ? "presence presence-on" : "presence"}
@@ -78,6 +82,9 @@ export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, href
           title={opponentOnline ? "Соперник на связи" : "Соперник не на связи"}
           aria-label={opponentOnline ? "Соперник на связи" : "Соперник не на связи"}
         />
+        <button type="button" className="action" title="Мета-штрафы по типу специализации" aria-label="Мета-штрафы" onClick={onMeta}>
+          🎯
+        </button>
         <button
           type="button"
           className="action"
@@ -94,7 +101,7 @@ export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, href
           className="fab"
           title="Зафиксировать цены"
           aria-label="Зафиксировать цены"
-          disabled={!withinBudget(board.draft, board.terms)}
+          disabled={!withinBudget(roster, board.draft, board.terms)}
           onClick={onLock}
         >
           ✓
@@ -135,7 +142,7 @@ export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, href
             stepperOf={
               phase.kind === "pricing"
                 ? (target) => (
-                    <PriceStepper label={`Цена: ${nameOf(roster, target)}`} target={target} draft={board.draft} terms={board.terms} steps={[1000]} onPrice={onPrice} />
+                    <PriceStepper roster={roster} label={`Цена: ${nameOf(roster, target)}`} target={target} draft={board.draft} terms={board.terms} steps={[1000]} onPrice={onPrice} />
                   )
                 : null
             }
@@ -143,6 +150,7 @@ export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, href
         ))}
       </div>
       {pointed && <PointedTooltip roster={roster} pointed={pointed} />}
+      {meta && <MetaDialog roster={roster} board={board} phase={phase} onPrice={onPrice} onClose={onCloseTrade} />}
       {trading && (
         <OpenedDialog
           roster={roster}

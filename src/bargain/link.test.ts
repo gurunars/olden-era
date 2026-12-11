@@ -31,3 +31,9 @@ test("an address that is not a board link opens no board", () => {
   expect(boardLinkFrom("#/board/a1b2c3d4?budget=100&castle=3&cap=-5")).toBeNull();
   expect(boardLinkFrom("#/board/a1b2c3d4/spell/fireball?budget=100&castle=3")).toBeNull();
 });
+
+test("the meta penalty dialog has its own address, so Back closes it", () => {
+  const meta = { id: "a1b2c3d4-e5f6", terms: { budget: 200_000, castleMultiplier: 3, goldCap: null }, open: { view: "meta" } as const };
+  expect(boardHash(meta)).toContain("/meta?");
+  expect(boardLinkFrom(boardHash(meta))).toEqual(meta);
+});

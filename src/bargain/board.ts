@@ -59,6 +59,7 @@ export const pricesDue = (board: Board): boolean =>
 /** A board saved before prices could be unlocked: its prices were opened as soon as the opponent's seal arrived. */
 export const upgradedBoard = (saved: Board): Board => ({
   ...saved,
+  draft: { ...saved.draft, specialties: saved.draft.specialties ?? {} },
   pricesShownFor: saved.pricesShownFor ?? (saved.pricesSalt !== null ? saved.theirs.pricesSeal : null),
   theirs: { ...saved.theirs, sawSeal: saved.theirs.sawSeal ?? null },
 });

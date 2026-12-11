@@ -8,9 +8,9 @@ test("a pick the opponent sealed first cannot be swapped for something else late
 });
 
 test("prices the opponent opened first cannot be swapped for others later", () => {
-  const opened = { value: { castles: {}, heroes: { aeos: 5 } }, salt: "s" };
+  const opened = { value: { castles: {}, heroes: { aeos: 5 }, specialties: {} }, salt: "s" };
   const first: Ledger = { ...emptyLedger, pricesSeal: "seal", prices: opened };
-  const rewritten: Ledger = { ...first, prices: { value: { castles: {}, heroes: {} }, salt: "s" } };
+  const rewritten: Ledger = { ...first, prices: { value: { castles: {}, heroes: {}, specialties: {} }, salt: "s" } };
   expect(merged(first, rewritten).prices).toEqual(opened);
 });
 
@@ -27,7 +27,7 @@ test("a message that is not a ledger is not taken for one", () => {
   expect(ledgerFrom(null)).toBeNull();
   expect(ledgerFrom({ pricesSeal: null, sawSeal: 7, prices: null, picks: [] })).toBeNull();
   expect(ledgerFrom({ pricesSeal: 7, prices: null, picks: [] })).toBeNull();
-  expect(ledgerFrom({ pricesSeal: null, prices: { salt: "s", value: { castles: {}, heroes: { aeos: "lots" } } }, picks: [] })).toBeNull();
+  expect(ledgerFrom({ pricesSeal: null, prices: { salt: "s", value: { castles: {}, heroes: { aeos: "lots" }, specialties: {} } }, picks: [] })).toBeNull();
   expect(ledgerFrom({ pricesSeal: null, prices: null, picks: [{ seal: "x" }] })).toBeNull();
 });
 
@@ -35,7 +35,7 @@ test("a ledger sent by the other browser is read as it was sent", () => {
   const sent: Ledger = {
     pricesSeal: "seal",
     sawSeal: "theirs",
-    prices: { salt: "s", value: { castles: { temple: 10 }, heroes: { aeos: -5 } } },
+    prices: { salt: "s", value: { castles: { temple: 10 }, heroes: { aeos: -5 }, specialties: {} } },
     picks: [{ seal: "p", opened: null }],
   };
   expect(ledgerFrom(JSON.parse(JSON.stringify(sent)))).toEqual(sent);

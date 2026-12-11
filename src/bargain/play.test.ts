@@ -3,7 +3,7 @@ import { said } from "./board";
 import { phase, type Phase } from "./phase";
 import { nextBoard } from "./play";
 import { seal } from "./seal";
-import { aHero, castle, lock, moved, unlock, pick, price, pricedTable, roster, synced, table, terms, type Table } from "./table.fixture";
+import { aHero, castle, lock, moved, unlock, pick, price, pricedTable, roster, specialty, synced, table, terms, type Table } from "./table.fixture";
 
 const phases = (table: Table) => ({ anna: phase(roster, table.anna), boris: phase(roster, table.boris) });
 
@@ -135,13 +135,13 @@ test("an opponent who opens different prices than they sealed is caught", () => 
   const cheated = nextBoard(roster, annaLocked.anna, {
     kind: "hear",
     from: "boris",
-    ledger: { sawSeal: null, pricesSeal: seal({ value: { castles: {}, heroes: {} }, salt: "b" }), prices: { value: { castles: {}, heroes: { aeos: 90 } }, salt: "b" }, picks: [] },
+    ledger: { sawSeal: null, pricesSeal: seal({ value: { castles: {}, heroes: {}, specialties: {} }, salt: "b" }), prices: { value: { castles: {}, heroes: { aeos: 90 }, specialties: {} }, salt: "b" }, picks: [] },
   });
   expect(phase(roster, cheated)).toEqual({ kind: "broken", breach: "pricesDoNotMatchSeal" });
 });
 
 test("an opponent whose opened prices overspend the budget is caught", () => {
-  const greedy = { value: { castles: { temple: 90 }, heroes: {} }, salt: "b" };
+  const greedy = { value: { castles: { temple: 90 }, heroes: {}, specialties: {} }, salt: "b" };
   const heard = nextBoard(roster, moved(table(), "anna", lock("a")).anna, {
     kind: "hear",
     from: "boris",
@@ -176,4 +176,11 @@ test("a board saved in the browser mid-bargain carries on where it stopped", () 
   const reopened: Table = JSON.parse(JSON.stringify(annaPicked));
   expect(phases(reopened)).toEqual(phases(annaPicked));
   expect(settled(phases(moved(synced(reopened), "boris", pick("stinger", "p2"))).anna).settlement.net).toBe(-15);
+});
+
+test("a meta price on a specialty kind reaches the opponent and is charged to their logistics hero", () => {
+  const both = moved(moved(table(), "anna", price(specialty("logistics"), 10), price(specialty("flying"), 10), lock("a")), "boris", lock("b"));
+  expect(both.boris.theirs.prices?.value.specialties).toEqual({ logistics: 10 });
+  const ended = moved(moved(both, "anna", pick("stinger", "s1")), "boris", pick("aeos", "s2"));
+  expect(settled(phase(roster, ended.anna)).settlement.theyPay).toBe(10);
 });

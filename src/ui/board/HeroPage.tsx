@@ -1,13 +1,14 @@
 import type { Board } from "../../bargain/board";
 import type { Phase } from "../../bargain/phase";
 import type { Target } from "../../bargain/prices";
-import type { Castle, Hero, HeroClass } from "../../game/roster";
+import type { Castle, Roster, Hero, HeroClass } from "../../game/roster";
 import { Portrait } from "../leaf/Portrait";
 import { HeroDetails } from "./HeroDetails";
 import { PriceSection } from "./PriceSection";
 import { toneOf } from "./tones";
 
 interface Props {
+  readonly roster: Roster;
   readonly hero: Hero;
   readonly heroClass: HeroClass;
   readonly castle: Castle;
@@ -21,7 +22,7 @@ interface Props {
   readonly onPick: (hero: string) => void;
 }
 
-export const HeroPage = ({ hero, heroClass, castle, board, phase, boardHref, onBack, castleHref, onPrice, onPick }: Props) => (
+export const HeroPage = ({ roster, hero, heroClass, castle, board, phase, boardHref, onBack, castleHref, onPrice, onPick }: Props) => (
   <main className="page">
     <a
       href={boardHref}
@@ -43,6 +44,7 @@ export const HeroPage = ({ hero, heroClass, castle, board, phase, boardHref, onB
         </p>
         <HeroDetails hero={hero} heroClass={heroClass} />
         <PriceSection
+          roster={roster}
           title="Цена героя"
           target={{ kind: "hero", id: hero.id }}
           note={`Играя этим героем, соперник платит ещё и цену замка «${castle.name}».`}
@@ -52,6 +54,7 @@ export const HeroPage = ({ hero, heroClass, castle, board, phase, boardHref, onB
         />
         {phase.kind !== "pricing" && (
           <PriceSection
+          roster={roster}
             title={`Цена замка «${castle.name}»`}
             target={{ kind: "castle", id: castle.id }}
             note=""

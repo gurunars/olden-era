@@ -2,6 +2,7 @@ import type { Board } from "../../bargain/board";
 import type { Phase } from "../../bargain/phase";
 import { spent, type Target } from "../../bargain/prices";
 import { findCastle, findClass, findHero, type Roster } from "../../game/roster";
+import { specialtyKindOfHero } from "../../game/specialties";
 import { Meter } from "../leaf/Meter";
 import { DetailDialog } from "./DetailDialog";
 import { HeroDetails } from "./HeroDetails";
@@ -33,8 +34,8 @@ export const OpenedDialog = ({ roster, target, board, phase, moreHref, onMore, o
   const heroClass = hero && findClass(roster, hero.class);
   const castle = findCastle(roster, hero?.castle ?? target.id);
   if (!castle || (target.kind === "hero" && !heroClass)) return null;
-  const status = phase.kind === "pricing" && <Meter label="Бюджет штрафов" used={spent(board.draft, board.terms)} limit={board.terms.budget} />;
-  const shared = { board, phase, onPrice };
+  const status = phase.kind === "pricing" && <Meter label="Бюджет штрафов" used={spent(roster, board.draft, board.terms)} limit={board.terms.budget} />;
+  const shared = { roster, board, phase, onPrice };
   return hero && heroClass ? (
     <DetailDialog
       subject={{ target, name: hero.name, brief: `${heroClass.name}, ${castle.name}`, picture: hero.portrait, tone: toneOf(castle.id) }}
@@ -44,7 +45,7 @@ export const OpenedDialog = ({ roster, target, board, phase, moreHref, onMore, o
       onClose={onClose}
     >
       <HeroDetails hero={hero} heroClass={heroClass} />
-      <PriceSection title="Цена героя" target={target} note={`Играя им, соперник платит ещё и цену замка «${castle.name}».`} {...shared} />
+      <PriceSection title="Цена героя" target={target} note={`Играя им, соперник платит ещё цену замка «${castle.name}» и мета-цену «${specialtyKindOfHero(hero).name}».`} {...shared} />
       <PickButton phase={phase} hero={hero.id} onPick={onPick} />
     </DetailDialog>
   ) : (

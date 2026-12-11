@@ -3,13 +3,13 @@ import { newBoard, said, type Board } from "./board";
 import { nextBoard, type Move } from "./play";
 import type { Target, Terms } from "./prices";
 
-const hero = (id: string, castle: string) => ({
+const hero = (id: string, castle: string, says: string) => ({
   id,
   name: id,
   castle,
   class: `${castle}-might`,
   startingSkills: [],
-  specialty: null,
+  specialty: { name: id, description: says, icon: null },
   spells: [],
   stats: { attack: 1, defence: 1, spellPower: 1, knowledge: 1 },
   army: [],
@@ -32,13 +32,18 @@ export const roster: Roster = {
     { id: "hive", name: "Hive" },
   ],
   classes: [mightClass("temple"), mightClass("hive")],
-  heroes: [hero("aeos", "temple"), hero("ister", "temple"), hero("stinger", "hive")],
+  heroes: [
+    hero("aeos", "temple", "Получает +10% очков движения."),
+    hero("ister", "temple", "Всегда передвигается по пересечённой местности без штрафа."),
+    hero("stinger", "hive", "Её удар героя наносит +40 базового урона."),
+  ],
 };
 
 export const terms: Terms = { budget: 100, castleMultiplier: 3, goldCap: null };
 
 export const castle = (id: string): Target => ({ kind: "castle", id });
 export const aHero = (id: string): Target => ({ kind: "hero", id });
+export const specialty = (id: string): Target => ({ kind: "specialty", id });
 
 /** Two players at one board, each with their own side of it. */
 export interface Table {

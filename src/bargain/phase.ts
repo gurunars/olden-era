@@ -51,7 +51,7 @@ export const phase = (roster: Roster, board: Board): Phase => {
   const { pricesSeal, prices } = board.theirs;
   if (board.pricesShownFor !== null && pricesSeal !== board.pricesShownFor) return broken("pricesResealed");
   if (prices && !(pricesSeal && opens(pricesSeal, prices))) return broken("pricesDoNotMatchSeal");
-  if (prices && !withinBudget(prices.value, board.terms)) return broken("pricesOverBudget");
+  if (prices && !withinBudget(roster, prices.value, board.terms)) return broken("pricesOverBudget");
   if (board.pricesSalt === null) return { kind: "pricing", opponentLocked: pricesSeal !== null };
   if (!prices) return { kind: "awaitingPrices", editable: pricesEditable(board) };
   return round(roster, board, prices.value, 0, []);

@@ -2,6 +2,7 @@ import { findCastle, findHero, type Roster } from "../game/roster";
 import { pricesDue, pricesEditable, type Board } from "./board";
 import { merged, type Ledger } from "./ledger";
 import { allowedHero, phase } from "./phase";
+import { specialtyKinds } from "../game/specialties";
 import { priced, withinBudget, type Target } from "./prices";
 
 export type Move =
@@ -12,7 +13,11 @@ export type Move =
   | { readonly kind: "hear"; readonly from: string; readonly ledger: Ledger };
 
 const exists = (roster: Roster, target: Target): boolean =>
-  target.kind === "castle" ? findCastle(roster, target.id) !== undefined : findHero(roster, target.id) !== undefined;
+  target.kind === "castle"
+    ? findCastle(roster, target.id) !== undefined
+    : target.kind === "hero"
+      ? findHero(roster, target.id) !== undefined
+      : specialtyKinds.some((kind) => kind.id === target.id);
 
 const canPick = (roster: Roster, board: Board, hero: string): boolean => {
   const now = phase(roster, board);
@@ -32,7 +37,7 @@ export const nextBoard = (roster: Roster, board: Board, move: Move): Board => {
         ? { ...board, draft: priced(board.draft, move.target, move.amount) }
         : board;
     case "lockPrices":
-      return board.pricesSalt === null && withinBudget(board.draft, board.terms)
+      return board.pricesSalt === null && withinBudget(roster, board.draft, board.terms)
         ? { ...board, pricesSalt: move.salt }
         : board;
     case "unlockPrices":
