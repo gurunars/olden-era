@@ -160,18 +160,21 @@
 }
 
 .hero {
-  border: 2px solid transparent;
+  padding: 0.25rem;
+  border: 1px solid var(--line);
   border-radius: 8px;
   text-decoration: none;
   display: grid;
-  gap: 0.15rem;
+  gap: 0.2rem;
+  background: color-mix(in oklab, var(--ground) 45%, var(--panel));
 }
 
 .hero:hover {
-  border-color: var(--line);
+  border-color: color-mix(in oklab, var(--tone) 60%, white);
 }
 
 .hero-name {
+  text-align: center;
   font-size: 0.68rem;
   line-height: 1.2;
   color: var(--muted);

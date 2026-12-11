@@ -26,6 +26,7 @@ export const HeroTile = ({ hero, href, amount, mark, onPoint }: Props) => (
     onFocus={(event) => onPoint(event.currentTarget.getBoundingClientRect())}
     onBlur={() => onPoint(null)}
   >
+    <span className="hero-name">{hero.name}</span>
     <span className="hero-face">
       <Portrait src={hero.portrait} name={hero.name} tone={toneOf(hero.castle)} />
       <span className="hero-price">
@@ -33,7 +34,6 @@ export const HeroTile = ({ hero, href, amount, mark, onPoint }: Props) => (
       </span>
       {mark && <span className="hero-mark">{marks[mark]}</span>}
     </span>
-    <span className="hero-name">{hero.name}</span>
     <span className="hero-kit">
       {hero.specialty?.name && (
         <span className="kit-specialty" title={`Специализация: ${hero.specialty.name}`}>
