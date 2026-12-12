@@ -44,8 +44,7 @@ export const OpenedDialog = ({ roster, target, board, phase, moreHref, onMore, o
   return hero && heroClass ? (
     <DetailDialog
       subject={{ target, name: hero.name, brief: `${heroClass.name}, ${castle.name}`, picture: hero.portrait, tone: toneOf(castle.id) }}
-      moreHref={moreHref}
-      onMore={onMore}
+      more={{ href: moreHref, onOpen: onMore }}
       status={status}
       onClose={onClose}
     >
@@ -56,8 +55,7 @@ export const OpenedDialog = ({ roster, target, board, phase, moreHref, onMore, o
   ) : (
     <DetailDialog
       subject={{ target, name: castle.name, brief: "Замок", picture: null, tone: toneOf(castle.id) }}
-      moreHref={moreHref}
-      onMore={onMore}
+      more={{ href: moreHref, onOpen: onMore }}
       status={status}
       onClose={onClose}
     >

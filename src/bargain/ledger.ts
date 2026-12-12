@@ -30,12 +30,12 @@ export const merged = (known: Ledger, incoming: Ledger): Ledger => ({
     : known.picks.map((pick, round) => mergedPick(pick, incoming.picks[round])),
 });
 
-const mergedPick = (known: SealedPick | undefined, incoming: SealedPick | undefined): SealedPick => ({
+export const mergedPick = (known: SealedPick | undefined, incoming: SealedPick | undefined): SealedPick => ({
   seal: (known ?? incoming)!.seal,
   opened: known?.opened ?? incoming?.opened ?? null,
 });
 
-const isRecord = (value: unknown): value is Record<string, unknown> =>
+export const isRecord = (value: unknown): value is Record<string, unknown> =>
   value !== null && typeof value === "object" && !Array.isArray(value);
 
 const isAmounts = (value: unknown): value is Record<string, number> =>
@@ -44,12 +44,12 @@ const isAmounts = (value: unknown): value is Record<string, number> =>
 const isPrices = (value: unknown): value is Prices =>
   isRecord(value) && isAmounts(value.castles) && isAmounts(value.heroes) && isAmounts(value.specialties);
 
-const isOpened = <T>(value: unknown, isValue: (inner: unknown) => inner is T): value is Opened<T> =>
+export const isOpened = <T>(value: unknown, isValue: (inner: unknown) => inner is T): value is Opened<T> =>
   isRecord(value) && typeof value.salt === "string" && isValue(value.value);
 
-const isString = (value: unknown): value is string => typeof value === "string";
+export const isString = (value: unknown): value is string => typeof value === "string";
 
-const isSealedPick = (value: unknown): value is SealedPick =>
+export const isSealedPick = (value: unknown): value is SealedPick =>
   isRecord(value) && isString(value.seal) && (value.opened === null || isOpened(value.opened, isString));
 
 /** The ledger in a message from the other browser, or null when the message is not one. */

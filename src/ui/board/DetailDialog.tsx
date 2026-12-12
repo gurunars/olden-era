@@ -14,9 +14,8 @@ export interface Subject {
 
 interface Props {
   readonly subject: Subject;
-  readonly moreHref: string;
-  /** Leaves the dialog for the page it was opened over. */
-  readonly onMore: () => void;
+  /** The page with more about the subject, and how to leave the dialog for it; null when there is no such page. */
+  readonly more: { readonly href: string; readonly onOpen: () => void } | null;
   /** Shown beside the close button, such as the budget while prices are set. */
   readonly status: ReactNode;
   readonly onClose: () => void;
@@ -24,7 +23,7 @@ interface Props {
 }
 
 /** A castle or hero opened over the board: what it is up top, its details and price below. */
-export const DetailDialog = ({ subject, moreHref, onMore, status, onClose, children }: Props) => (
+export const DetailDialog = ({ subject, more, status, onClose, children }: Props) => (
   <Modal
     label={subject.name}
     onClose={onClose}
@@ -37,18 +36,20 @@ export const DetailDialog = ({ subject, moreHref, onMore, status, onClose, child
           <strong>{subject.name}</strong>
           <span>{subject.brief}</span>
         </div>
-        <a
-          className="trade-more"
-          href={moreHref}
-          onClick={(event) => {
-            event.preventDefault();
-            onMore();
-          }}
-          title="Подробнее"
-          aria-label={`Подробнее: ${subject.name}`}
-        >
-          <TomeIcon />
-        </a>
+        {more && (
+          <a
+            className="trade-more"
+            href={more.href}
+            onClick={(event) => {
+              event.preventDefault();
+              more.onOpen();
+            }}
+            title="Подробнее"
+            aria-label={`Подробнее: ${subject.name}`}
+          >
+            <TomeIcon />
+          </a>
+        )}
       </>
     }
     foot={

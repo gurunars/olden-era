@@ -143,6 +143,7 @@ export const BoardView = ({ roster, groupsOf, board, phase, opponentOnline, href
           <CastleColumn
             key={castle.id}
             castle={castle}
+            closed={false}
             groups={groupsOf(castle.id)}
             castleHref={hrefOf({ kind: "castle", id: castle.id })}
             castleAmount={priceOf(prices, { kind: "castle", id: castle.id })}

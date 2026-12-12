@@ -1,9 +1,9 @@
 import { joinRoom } from "trystero";
-import type { Ledger } from "../bargain/ledger";
 
 /** This browser's place at a board shared with one other browser. */
 export interface Seat {
-  readonly say: (ledger: Ledger) => void;
+  /** Tells the other browser everything said so far; it replaces what was said before. */
+  readonly say: (ledger: object) => void;
   readonly leave: () => void;
 }
 

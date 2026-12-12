@@ -24,12 +24,14 @@ interface Props {
   readonly onOpen: ((target: Target) => void) | null;
   /** Buttons that set a castle's or hero's price in place, while prices are being set. */
   readonly stepperOf: ((target: Target) => ReactNode) | null;
+  /** Whether the whole castle is out of play. */
+  readonly closed: boolean;
 }
 
 const kinds: Readonly<Record<ClassKind, string>> = { might: "Воины", magic: "Маги" };
 
-export const CastleColumn = ({ castle, groups, castleHref, castleAmount, heroHref, heroAmount, heroMark, onPoint, onOpen, stepperOf }: Props) => (
-  <section className="castle" style={{ "--tone": toneOf(castle.id) } as React.CSSProperties}>
+export const CastleColumn = ({ castle, groups, castleHref, castleAmount, heroHref, heroAmount, heroMark, onPoint, onOpen, stepperOf, closed }: Props) => (
+  <section className={closed ? "castle castle-closed" : "castle"} style={{ "--tone": toneOf(castle.id) } as React.CSSProperties}>
     <div className="castle-title">
       <a href={castleHref} onClick={(event) => opened(event, onOpen && (() => onOpen({ kind: "castle", id: castle.id })))}>
         {castle.name}

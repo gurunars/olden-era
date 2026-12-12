@@ -1,0 +1,83 @@
+.draft-title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--display);
+  color: var(--accent);
+}
+
+.draft-toss {
+  margin: 0.4rem 0;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  color: var(--text);
+}
+
+.ban-toggle {
+  padding: 0.25rem 0.4rem;
+  border: 1px solid color-mix(in oklab, var(--cost) 60%, var(--line));
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+  color: var(--cost-text);
+  background: var(--ground);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.ban-toggle[aria-pressed="true"] {
+  color: #fff;
+  background: var(--cost);
+}
+
+.ban-toggle:disabled {
+  opacity: 0.35;
+}
+
+.hero .ban-toggle {
+  font-size: clamp(0.6rem, 9cqi, 0.78rem);
+}
+
+.castle-bans {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: system-ui, sans-serif;
+}
+
+.castle-bans .hint {
+  font-size: 0.75rem;
+}
+
+.castle-closed .castle-title a {
+  text-decoration: line-through;
+}
+
+.castle-closed .class-group {
+  opacity: 0.3;
+}
+
+/* A banned card is dimmed, yet its toggle must stay readable so the ban can be taken back. */
+.hero-banned:has(.ban-toggle) {
+  opacity: 1;
+}
+
+.hero-banned:has(.ban-toggle) .hero-link {
+  opacity: 0.35;
+}
+
+.draft-action {
+  margin-top: 1rem;
+  display: grid;
+  justify-items: start;
+}
+
+.draft-action .ban-toggle {
+  padding: 0.55rem 1.1rem;
+  font-size: 1rem;
+}
