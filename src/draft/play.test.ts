@@ -19,29 +19,30 @@ const borisSalt = (annaHero: string, borisHero: string, annaKeeps: boolean) =>
   )!;
 
 test("a player's bans stay hidden from the opponent until both are ready", () => {
-  const annaReady = moved(table(), "anna", ban("castle", "grove"), ban("hero", "temple-5"), ready("a"));
+  const annaReady = moved(table(), "anna", ban("temple-5"), ban("grove-1"), ready("a"));
   expect(annaReady.boris.theirs.bans).toBeNull();
   expect(phases(annaReady)).toEqual({ anna: { kind: "awaitingBans" }, boris: { kind: "banning", opponentReady: true } });
 
-  const both = moved(annaReady, "boris", ban("hero", "hive-5"), ready("b"));
-  expect(both.boris.theirs.bans?.value).toEqual({ castles: ["grove"], heroes: ["temple-5"] });
+  const both = moved(annaReady, "boris", ban("hive-5"), ready("b"));
+  expect(both.boris.theirs.bans?.value).toEqual({ heroes: ["temple-5", "grove-1"] });
   expect(phases(both).anna.kind).toBe("picking");
 });
 
 test("bans cannot be changed once a player is ready", () => {
-  const changed = moved(table(), "anna", ban("castle", "grove"), ready("a"), ban("castle", "hive"), ready("again"));
-  expect(changed.anna.bans.castles).toEqual(["grove"]);
+  const changed = moved(table(), "anna", ban("grove-1"), ready("a"), ban("hive-1"), ready("again"));
+  expect(changed.anna.bans.heroes).toEqual(["grove-1"]);
   expect(changed.anna.bansSalt).toBe("a");
 });
 
-test("the two players' bans may overlap, and together they close castles and heroes for both", () => {
+test("the two players' bans may overlap, and together they close those heroes for both, never a whole castle", () => {
   const now = phases(bannedTable()).anna;
-  expect(now).toMatchObject({ kind: "picking", closed: { castles: ["grove"], heroes: ["temple-5", "hive-5"] } });
+  expect(now).toMatchObject({ kind: "picking", closed: { castles: [], heroes: ["temple-5", "grove-1", "hive-5"] } });
 });
 
-test("a banned hero, or any hero of a banned castle, cannot be picked", () => {
+test("a banned hero cannot be picked, while the rest of its castle can", () => {
   const tried = moved(bannedTable(), "anna", pick("grove-1", "p"), pick("hive-5", "p"), pick("temple-5", "p"));
   expect(tried.anna.picks).toEqual([]);
+  expect(moved(tried, "anna", pick("grove-2", "p")).anna.picks.map((made) => made.hero)).toEqual(["grove-2"]);
 });
 
 test("a pick stays hidden until the other player has picked too", () => {
@@ -81,8 +82,8 @@ test("the toss can go either way: here Anna loses it and is the one to pick agai
 
 test("an opponent who opens bans other than those sealed, or more than allowed, breaks the draft", () => {
   const annaReady = moved(table(), "anna", ready("a"));
-  const said = saidInDraft(moved(table(), "boris", ban("castle", "hive"), ready("b")).boris);
-  const swapped = { ...said, bans: { value: { castles: ["grove"], heroes: [] }, salt: "b" } };
+  const said = saidInDraft(moved(table(), "boris", ban("hive-1"), ready("b")).boris);
+  const swapped = { ...said, bans: { value: { heroes: ["grove-2"] }, salt: "b" } };
   expect(draftPhase(roster, nextDraft(roster, annaReady.anna, { kind: "hear", from: "boris", ledger: swapped }))).toEqual({
     kind: "broken",
     breach: "bansDoNotMatchSeal",

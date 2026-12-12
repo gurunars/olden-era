@@ -10,7 +10,7 @@ interface Props {
 
 const breaches: Readonly<Record<DraftBreach, string>> = {
   bansDoNotMatchSeal: "Соперник открыл не те баны, которые зафиксировал.",
-  bansNotAllowed: "Баны соперника нарушают правила: их больше, чем можно, или таких замков и героев нет.",
+  bansNotAllowed: "Баны соперника нарушают правила: их больше, чем можно, или таких героев нет.",
   pickDoesNotMatchSeal: "Соперник открыл не тот выбор, который зафиксировал.",
   pickNotAllowed: "Соперник выбрал забаненного или несуществующего героя.",
 };
@@ -35,7 +35,7 @@ export const DraftStatus = ({ roster, rules, phase }: Props) => {
           <div>
             <h2>Шаг 1: баны</h2>
             <p>
-              Забаньте замков: {rules.castleBans}, и до {rules.heroBansPerCastle} героев в каждом замке. Соперник делает то же
+              Забаньте до {rules.heroBansPerCastle} героев в каждом замке. Соперник делает то же
               самое и ваших банов не видит. Когда закончите, нажмите ✓ внизу: баны обоих откроются одновременно и могут
               совпасть. {phase.opponentReady && <strong>Соперник уже готов.</strong>}
             </p>

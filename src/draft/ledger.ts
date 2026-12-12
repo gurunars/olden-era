@@ -23,7 +23,7 @@ export const mergedDraft = (known: DraftLedger, incoming: DraftLedger): DraftLed
 
 const isIds = (value: unknown): value is readonly string[] => Array.isArray(value) && value.every(isString);
 
-const isBans = (value: unknown): value is Bans => isRecord(value) && isIds(value.castles) && isIds(value.heroes);
+const isBans = (value: unknown): value is Bans => isRecord(value) && isIds(value.heroes);
 
 /** The draft ledger in a message from the other browser, or null when the message is not one. */
 export const draftLedgerFrom = (message: unknown): DraftLedger | null =>

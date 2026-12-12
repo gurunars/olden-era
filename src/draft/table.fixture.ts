@@ -1,5 +1,5 @@
 import type { Roster } from "../game/roster";
-import { defaultRules, type Banned, type Rules } from "./bans";
+import { defaultRules, type Rules } from "./bans";
 import { newDraft, saidInDraft, type Draft } from "./draft";
 import { nextDraft, type DraftMove } from "./play";
 
@@ -48,12 +48,12 @@ const synced = (table: Table): Table => {
 export const moved = (table: Table, who: keyof Table, ...moves: DraftMove[]): Table =>
   synced({ ...table, [who]: moves.reduce((draft, move) => nextDraft(roster, draft, move), table[who]) });
 
-export const ban = (kind: Banned["kind"], id: string): DraftMove => ({ kind: "toggleBan", target: { kind, id } });
+export const ban = (hero: string): DraftMove => ({ kind: "toggleBan", hero });
 export const ready = (salt: string): DraftMove => ({ kind: "ready", salt });
 export const pick = (hero: string, salt: string): DraftMove => ({ kind: "pick", hero, salt });
 
-/** Both are ready: Anna banned the grove and temple-5, Boris banned the grove too and hive-5. */
+/** Both are ready: Anna banned temple-5 and grove-1, Boris banned grove-1 too and hive-5. */
 export const bannedTable = (): Table => {
-  const anna = moved(table(), "anna", ban("castle", "grove"), ban("hero", "temple-5"), ready("a"));
-  return moved(anna, "boris", ban("castle", "grove"), ban("hero", "hive-5"), ready("b"));
+  const anna = moved(table(), "anna", ban("temple-5"), ban("grove-1"), ready("a"));
+  return moved(anna, "boris", ban("grove-1"), ban("hive-5"), ready("b"));
 };

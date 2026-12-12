@@ -1,4 +1,4 @@
-import { heroBansLeft, pickable, type Banned, type Bans, type Closed } from "../../draft/bans";
+import { heroBansLeft, pickable, type Bans, type Closed } from "../../draft/bans";
 import type { Draft } from "../../draft/draft";
 import type { DraftPhase } from "../../draft/phase";
 import { classesOf, findCastle, findClass, findHero, heroesOf, type Hero, type Roster } from "../../game/roster";
@@ -19,13 +19,13 @@ interface Props {
   readonly onOpen: (hero: string) => void;
   readonly onClose: () => void;
   readonly onCopyLink: () => void;
-  readonly onToggleBan: (target: Banned) => void;
+  readonly onToggleBan: (hero: string) => void;
   readonly onReady: () => void;
   readonly onPick: (hero: string) => void;
 }
 
 /** What is out of play as this player sees it now: their own bans while banning, everyone's once they are open. */
-const closedNow = (draft: Draft, phase: DraftPhase): Closed => ("closed" in phase ? phase.closed : draft.bans);
+const closedNow = (draft: Draft, phase: DraftPhase): Closed => ("closed" in phase ? phase.closed : { castles: [], heroes: draft.bans.heroes });
 
 const markOf = (phase: DraftPhase, closed: Closed, hero: Hero): Mark | null =>
   "myPick" in phase && phase.myPick === hero.id
@@ -44,15 +44,12 @@ const BanToggle = ({ banned, full, label, onToggle }: { readonly banned: boolean
   </button>
 );
 
-const banToggle = (roster: Roster, draft: Draft, bans: Bans, target: Banned, onToggleBan: (target: Banned) => void) => {
+/** A castle shows how many of its heroes are banned; a hero, its ban toggle. Castles themselves are never banned. */
+const banToggle = (roster: Roster, draft: Draft, bans: Bans, target: { readonly kind: "castle" | "hero"; readonly id: string }, onToggleBan: (hero: string) => void) => {
   if (target.kind === "castle") {
-    const name = findCastle(roster, target.id)?.name ?? target.id;
     return (
-      <span className="castle-bans">
-        <span className="hint" title="Сколько героев этого замка ещё можно забанить">
-          герои: {draft.rules.heroBansPerCastle - heroBansLeft(roster, draft.rules, bans, target.id)}/{draft.rules.heroBansPerCastle}
-        </span>
-        <BanToggle banned={bans.castles.includes(target.id)} full={false} label={`Бан замка: ${name}`} onToggle={() => onToggleBan(target)} />
+      <span className="castle-bans hint" title="Сколько героев этого замка вы забанили">
+        герои: {draft.rules.heroBansPerCastle - heroBansLeft(roster, draft.rules, bans, target.id)}/{draft.rules.heroBansPerCastle}
       </span>
     );
   }
@@ -62,7 +59,7 @@ const banToggle = (roster: Roster, draft: Draft, bans: Bans, target: Banned, onT
       banned={bans.heroes.includes(target.id)}
       full={hero !== undefined && heroBansLeft(roster, draft.rules, bans, hero.castle) <= 0}
       label={`Бан героя: ${hero?.name ?? target.id}`}
-      onToggle={() => onToggleBan(target)}
+      onToggle={() => onToggleBan(target.id)}
     />
   );
 };
@@ -73,7 +70,7 @@ const pickAction = (roster: Roster, closed: Closed, hero: Hero, onPick: (hero: s
       Играть этим героем
     </button>
   ) : (
-    <p className="hint">Этот герой недоступен: он или его замок забанен либо остался за соперником.</p>
+    <p className="hint">Этот герой недоступен: он забанен или его замок остался за соперником.</p>
   );
 
 export const DraftView = ({ roster, draft, phase, opponentOnline, opened, hrefOf, onOpen, onClose, onCopyLink, onToggleBan, onReady, onPick }: Props) => {

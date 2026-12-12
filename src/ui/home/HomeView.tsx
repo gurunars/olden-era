@@ -81,7 +81,7 @@ export const HomeView = ({ roster, saved, onCreate, onForget, savedDrafts, onCre
       <section className="new-board">
         <h2>Баны и выбор</h2>
         <p className="hint">
-          Без золота. Каждый тайно банит замков: {defaultRules.castleBans}, и до {defaultRules.heroBansPerCastle} героев в каждом замке;
+          Без золота. Каждый тайно банит до {defaultRules.heroBansPerCastle} героев в каждом замке (замки не банятся);
           баны открываются одновременно. Затем оба тайно выбирают героя из оставшихся. Если выбрали один замок, монета решает,
           кто его оставит, а второй выбирает заново.
         </p>

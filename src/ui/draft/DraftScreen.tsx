@@ -61,7 +61,7 @@ const Session = ({ link, roster, store, steps, saved }: Props & { readonly saved
       onOpen={(hero) => steps.open(hrefOf(hero))}
       onClose={toDraft}
       onCopyLink={() => void navigator.clipboard.writeText(`${location.origin}${location.pathname}${draftKey}`)}
-      onToggleBan={(target) => play({ kind: "toggleBan", target })}
+      onToggleBan={(hero) => play({ kind: "toggleBan", hero })}
       onReady={() => play({ kind: "ready", salt: crypto.randomUUID() })}
       onPick={(hero) => {
         play({ kind: "pick", hero, salt: crypto.randomUUID() });
