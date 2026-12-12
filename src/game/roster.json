@@ -1211,39 +1211,6 @@
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/9/9a/OldLordMandall.png/revision/latest/scale-to-width-down/256?cb=20251018190011&path-prefix=en"
     },
     {
-      "id": "valentina",
-      "name": "Валентина",
-      "castle": "temple",
-      "class": "knight",
-      "startingSkills": [
-        {
-          "name": "Вознесение",
-          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/4/40/OE_RighteousnessBasic.png/revision/latest/scale-to-width-down/96?cb=20260617225114&path-prefix=en"
-        },
-        {
-          "name": "Лидерство",
-          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/e/e5/OE_LeadershipBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202606&path-prefix=en"
-        }
-      ],
-      "specialty": {
-        "name": "Прирождённый лидер",
-        "description": "Увеличивает боевой дух и удачу дружественных существ на 1. Каждая единица боевого духа и удачи существ этого героя даёт дополнительные +2% к вероятности срабатывания боевого духа или удачи. Этот бонус увеличивается на 1% за уровни героя: каждые 6.",
-        "icon": "https://static.wikia.nocookie.net/mightandmagic/images/8/81/Rousing_Presence_Temple_OE.png/revision/latest/scale-to-width-down/96?cb=20260620152549&path-prefix=en"
-      },
-      "portraitFile": "Valentina.png",
-      "spells": [],
-      "morale": 2,
-      "luck": 1,
-      "army": [],
-      "stats": {
-        "attack": 2,
-        "defence": 3,
-        "spellPower": 1,
-        "knowledge": 1
-      },
-      "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/9/90/Valentina.png/revision/latest/scale-to-width-down/256?cb=20260502014900&path-prefix=en"
-    },
-    {
       "id": "anastasia",
       "name": "Смиренная Анастасия",
       "castle": "temple",
@@ -1782,39 +1749,6 @@
         "knowledge": 2
       },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/8/82/Bulwark.png/revision/latest?cb=20241102190526&path-prefix=en"
-    },
-    {
-      "id": "galthran",
-      "name": "Галтран",
-      "castle": "necropolis",
-      "class": "death-knight",
-      "startingSkills": [
-        {
-          "name": "Некромантия",
-          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/5/57/OE_NecromancyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200120&path-prefix=en"
-        },
-        {
-          "name": "Оборона",
-          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/f/f1/OE_DefenceBasic.png/revision/latest/scale-to-width-down/96?cb=20251023202126&path-prefix=en"
-        }
-      ],
-      "specialty": {
-        "name": "Сверх нормы",
-        "description": "Может превращать большинство существ в скелетов. Под его командованием скелеты получают +2 к скорости, +2 к инициативе и +100% к здоровью. Их атака и защита увеличиваются на 2 за каждые 2 уровня героя, а вражеские скелеты теряют столько же атаки и защиты.",
-        "icon": "https://static.wikia.nocookie.net/mightandmagic/images/b/b5/Perfect_Puppets_Necropolis_OE.png/revision/latest/scale-to-width-down/96?cb=20260620160630&path-prefix=en"
-      },
-      "portraitFile": "HeroGalthranOE.png",
-      "spells": [],
-      "morale": 0,
-      "luck": 0,
-      "army": [],
-      "stats": {
-        "attack": 3,
-        "defence": 1,
-        "spellPower": 1,
-        "knowledge": 2
-      },
-      "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/1/15/HeroGalthranOE.png/revision/latest/scale-to-width-down/256?cb=20260502013431&path-prefix=en"
     },
     {
       "id": "kel-ghul",
@@ -2595,44 +2529,6 @@
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/3/31/LordRufus.png/revision/latest?cb=20241102190730&path-prefix=en"
     },
     {
-      "id": "thant",
-      "name": "Тант",
-      "castle": "necropolis",
-      "class": "necromancer",
-      "startingSkills": [
-        {
-          "name": "Некромантия",
-          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/5/57/OE_NecromancyBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200120&path-prefix=en"
-        },
-        {
-          "name": "Мистицизм",
-          "icon": null
-        }
-      ],
-      "specialty": {
-        "name": "Тоскливая ностальгия",
-        "description": "Владеет заклинанием «Искусное обращение жизни вспять». Эта версия заклинания может воскрешать существ сверх их изначального количества. На время использования этого заклинания герой получает +1 к силе магии за уровни героя: каждые 2.",
-        "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/69/Wistful_Nostalgia_Necropolis_OE.png/revision/latest/scale-to-width-down/96?cb=20260620161537&path-prefix=en"
-      },
-      "portraitFile": "HeroThantOE.png",
-      "spells": [
-        {
-          "name": "Искусное обращение жизни вспять",
-          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/1/1c/Spell_Rewind_Life_OE.png/revision/latest/scale-to-width-down/96?cb=20251027212220&path-prefix=en"
-        }
-      ],
-      "morale": 0,
-      "luck": 0,
-      "army": [],
-      "stats": {
-        "attack": 1,
-        "defence": 0,
-        "spellPower": 2,
-        "knowledge": 4
-      },
-      "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/a/a2/HeroThantOE.png/revision/latest/scale-to-width-down/256?cb=20260502013522&path-prefix=en"
-    },
-    {
       "id": "daliar",
       "name": "Тётушка Далиар",
       "castle": "grove",
@@ -3255,39 +3151,6 @@
         "knowledge": 2
       },
       "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/9/90/Halon_OE.png/revision/latest/scale-to-width-down/256?cb=20260509030413&path-prefix=en"
-    },
-    {
-      "id": "lafiur",
-      "name": "Лафиур",
-      "castle": "grove",
-      "class": "druid",
-      "startingSkills": [
-        {
-          "name": "Шёпот стихий",
-          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/6/6f/OE_MurmuringBasic.png/revision/latest/scale-to-width-down/96?cb=20251023200224&path-prefix=en"
-        },
-        {
-          "name": "Первородная магия",
-          "icon": "https://static.wikia.nocookie.net/mightandmagic/images/e/ea/OE_PrimalMagicBasic.png/revision/latest/scale-to-width-down/96?cb=20251023203056&path-prefix=en"
-        }
-      ],
-      "specialty": {
-        "name": "Магическая двойственность",
-        "description": "Может использовать книгу заклинаний на 1 раз больше за раунд боя и ещё на 1 раз больше за каждые 10 уровней героя.",
-        "icon": "https://static.wikia.nocookie.net/mightandmagic/images/8/8b/Spiritual_Vigor_Grove_OE.png/revision/latest/scale-to-width-down/96?cb=20260620164932&path-prefix=en"
-      },
-      "portraitFile": "Lafiur.png",
-      "spells": [],
-      "morale": 0,
-      "luck": 0,
-      "army": [],
-      "stats": {
-        "attack": 1,
-        "defence": 2,
-        "spellPower": 2,
-        "knowledge": 2
-      },
-      "portrait": "https://static.wikia.nocookie.net/mightandmagic/images/4/4d/Lafiur.png/revision/latest/scale-to-width-down/256?cb=20260502013725&path-prefix=en"
     },
     {
       "id": "minstrel",

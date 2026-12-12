@@ -8,7 +8,8 @@ A picture in public/portraits/, named by hero id (aeos.png) or as the wiki names
 Text on the wiki is CC BY-SA; portraits are the game publisher's art.
 Starting armies and stats, with creature pictures linked at small size, come from heroes-olden-era.com's
 Russian hero list, which holds every hero's in one page; starting spells come from each hero's page
-there, fetched one a second, as do the subclasses each class leads to. Heroes that site lacks keep the wiki's spells and their class's stats.
+there, fetched one a second, as do the subclasses each class leads to.
+Campaign-only heroes, which the wiki lists in one category, are left out. Heroes that site lacks keep the wiki's spells and their class's stats.
 """
 
 import difflib
@@ -34,6 +35,8 @@ CREATURE_WIDTH = 96
 # Heroes heroes-olden-era.com names differently from the wiki's Russian pages.
 ARMY_NAMES = {"Букет глаз": "Сонм Очей"}
 # Starting skills that raise morale or luck: +1 per skill level, from 0 otherwise.
+# Heroes met only in the campaign: no multiplayer template, Jebus Outcast included, offers them.
+CAMPAIGN_ONLY = "Olden Era campaign characters"
 MORALE_SKILL = "Лидерство"
 LUCK_SKILL = "Удача"
 # Specialty texts whose Russian page left the game's {0} placeholders unfilled, with the numbers from the English page.
@@ -54,7 +57,6 @@ SPECIALTY_TEXTS = {
 SPECIALTY_SPIRIT = {
     "aeos": {"morale": 1},
     "goldentongue": {"morale": 1},
-    "valentina": {"morale": 1, "luck": 1},
     "octavia": {"luck": 1},
     "rhea": {"luck": 1},
 }
@@ -431,11 +433,12 @@ def hero_classes():
 
 def main(root):
     classes = hero_classes()
+    campaign_only = set(category_pages(CAMPAIGN_ONLY))
     heroes, titles = [], {}
     for hero_class in classes:
         category = category_pages(f"Olden Era {hero_class.pop('english')}s")
         texts = wikitexts(ENGLISH, category)
-        playable = [title for title in category if "==Gameplay==" in texts[title]]
+        playable = [title for title in category if "==Gameplay==" in texts[title] and title not in campaign_only]
         class_ids = {known["id"] for known in classes}
         heroes += [english_hero(title, texts[title], hero_class["castle"], hero_class["id"], class_ids) for title in playable]
         titles.update({slug(title): title for title in playable})
@@ -503,7 +506,7 @@ def main(root):
     }
     (root / "src" / "game" / "roster.json").write_text(json.dumps(roster, ensure_ascii=False, indent=2) + "\n")
     print(f"{len(roster['heroes'])} heroes, {sum(1 for hero in roster['heroes'] if hero['portrait'])} portraits")
-    print("no starting army:", [hero["name"] for hero in roster["heroes"] if not hero["army"]])
+    print("no starting army (expected none):", [hero["name"] for hero in roster["heroes"] if not hero["army"]])
     print("stats unlike their class:", [hero["name"] for hero in roster["heroes"] if hero["stats"] != class_stats_of[hero["class"]]])
 
 

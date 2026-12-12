@@ -10,7 +10,7 @@ test("a hero's starting morale and luck add up their Leadership and Luck skills 
   });
   expect(findHero(roster, "rhea")).toMatchObject({ morale: 0, luck: 2 });
   expect(findHero(roster, "aeos")).toMatchObject({ morale: 2, luck: 0 });
-  expect(findHero(roster, "valentina")).toMatchObject({ morale: 2, luck: 1 });
+  expect(findHero(roster, "goldentongue")).toMatchObject({ morale: 1 });
   expect(findHero(roster, "bulwark")).toMatchObject({ morale: 0, luck: 0 });
 });
 
@@ -18,7 +18,7 @@ test("heroes start with the spells their own page lists, not only those their sp
   const spells = (id: string) => findHero(roster, id)?.spells.map((spell) => spell.name);
   expect(spells("adahn")).toEqual(["Покров тьмы", "Воля некроманта"]);
   expect(spells("aeos")).toEqual([]);
-  expect(spells("thant")).toEqual(["Искусное обращение жизни вспять"]);
+  expect(spells("rufus")).toContain("Искусная перемотка жизни");
   roster.heroes.flatMap((hero) => hero.spells).forEach((spell) => expect(spell.icon, spell.name).toMatch(/^https:\/\//));
 });
 
@@ -27,9 +27,14 @@ test("no specialty reads with the game's unfilled number slots such as {0}", () 
   expect(unfilled).toEqual([]);
 });
 
-test("every hero but the few no source lists shows a starting army, each stack with its count and picture", () => {
+test("campaign-only heroes, which no multiplayer template offers, are not on the board", () => {
+  ["valentina", "galthran", "thant", "lafiur"].forEach((id) => expect(findHero(roster, id), id).toBeUndefined());
+  expect(roster.heroes).toHaveLength(105);
+});
+
+test("every hero shows a starting army, each stack with its count and picture", () => {
   const armyless = roster.heroes.filter((hero) => hero.army.length === 0).map((hero) => hero.id);
-  expect(armyless).toEqual(["valentina", "galthran", "thant", "lafiur"]);
+  expect(armyless).toEqual([]);
   expect(findHero(roster, "aeos")?.army.map((troop) => `${troop.name} ${troop.count}`)).toEqual([
     "Мечник 14–20",
     "Арбалетчик 10–14",

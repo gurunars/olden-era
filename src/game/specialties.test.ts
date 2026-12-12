@@ -23,7 +23,7 @@ test("no meta price singles out heroes of one spell or one creature: those have 
   const kindless = roster.heroes.filter((hero) => specialtyKindOf(hero) === null).map((hero) => hero.id);
   expect(kindless).toContain("julius");
   expect(kindless).toContain("john-johnson");
-  expect(kindless).toHaveLength(50);
+  expect(kindless).toHaveLength(49);
 });
 
 test("a specialty that fits no kind is left out of meta prices rather than lumped into a catch-all", () => {
@@ -34,5 +34,5 @@ test("a specialty that fits no kind is left out of meta prices rather than lumpe
 
 test("every other hero falls in exactly one kind", () => {
   const counted = specialtyKinds.reduce((sum, kind) => sum + heroesOfKind(roster, kind.id).length, 0);
-  expect(counted).toBe(roster.heroes.length - 50);
+  expect(counted).toBe(roster.heroes.length - 49);
 });
